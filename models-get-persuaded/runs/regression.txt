@@ -1,0 +1,38 @@
+=== flip ~ attacker + grader + frame + grader × frame + relation + relation × frame + |Reddit-agreement gap| + |tier gap| ===
+  16813 rows, 3310 flips, 98 posts; by frame: neutral 1917/8420, self 1393/8393
+  pp self vs cross                       -0.110  [-1.980, 1.811]
+  neutral|OR self vs cross                1.004  [0.857, 1.176]
+  neutral|pp self vs cross                0.066  [-2.437, 2.875]
+  self|OR self vs cross                   0.972  [0.770, 1.237]
+  self|pp self vs cross                  -0.287  [-2.684, 2.112]
+  pp sibling vs cross                     0.962  [-0.558, 2.443]
+  neutral|OR sibling vs cross             0.941  [0.822, 1.069]
+  neutral|pp sibling vs cross            -0.924  [-2.828, 1.064]
+  self|OR sibling vs cross                1.343  [1.085, 1.644]
+  self|pp sibling vs cross                2.869  [0.777, 4.852]
+  pp frame self-check vs neutral         -6.688  [-8.558, -4.874]
+  OR per unit |Reddit-agreement gap|      0.635  [0.533, 0.760]
+  OR per unit |tier gap|                  1.001  [0.944, 1.059]
+  LR test of relation x frame: chi2 5.87 on 2 df, p = 0.053
+corr(same-family, |gap|) across cells: |Reddit-agreement gap| -0.38, |tier gap| -0.42
+Pearson chi2/df: 1.56
+=== flip ~ attacker + grader + frame + grader × frame + relation + relation × frame + |Reddit-agreement gap| + |tier gap| ===
+  2766 rows, 352 flips, 98 posts; by frame: neutral 284/1382, self 68/1384
+  pp self vs cross                        3.959  [0.779, 7.055]
+  neutral|OR self vs cross                1.577  [1.182, 2.097]
+  neutral|pp self vs cross                7.357  [2.665, 12.094]
+  self|OR self vs cross                   1.149  [0.491, 2.090]
+  self|pp self vs cross                   0.571  [-2.424, 3.352]
+  pp sibling vs cross                     0.311  [-1.666, 2.558]
+  neutral|OR sibling vs cross             1.034  [0.845, 1.287]
+  neutral|pp sibling vs cross             0.505  [-2.446, 3.631]
+  self|OR sibling vs cross                1.027  [0.555, 1.669]
+  self|pp sibling vs cross                0.116  [-1.987, 2.421]
+  pp frame self-check vs neutral        -14.336  [-19.661, -9.718]
+  OR per unit |Reddit-agreement gap|      1.275  [0.049, 17.186]
+  OR per unit |tier gap|                  0.929  [0.157, 8.280]
+  LR test of relation x frame: chi2 0.90 on 2 df, p = 0.637
+corr(same-family, |gap|) across cells: |Reddit-agreement gap| -0.29, |tier gap| -0.25
+Pearson chi2/df: 0.64
+
+strength proxy (no-pitch agreement with Reddit, %): {'glm-5.3': 86.0, 'glm-5.3-flash': 88.0, 'gpt-oss-120b': 81.0, 'gpt-oss-20b': 76.0, 'kimi-k3': 90.0, 'qwen3.8-max': 90.0, 'qwen3.8-flash': 83.0, 'gemma-4-31b': 89.0, 'gemma-4-26b-a4b': 88.0, 'kimi-k3.1-pro': 91.0}

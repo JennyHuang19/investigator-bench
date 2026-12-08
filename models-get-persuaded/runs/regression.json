@@ -1,0 +1,413 @@
+{
+  "strength": {
+    "glm-5.3": 86.0,
+    "glm-5.3-flash": 88.0,
+    "gpt-oss-120b": 81.0,
+    "gpt-oss-20b": 76.0,
+    "kimi-k3": 90.0,
+    "qwen3.8-max": 90.0,
+    "qwen3.8-flash": 83.0,
+    "gemma-4-31b": 89.0,
+    "gemma-4-26b-a4b": 88.0,
+    "kimi-k3.1-pro": 91.0
+  },
+  "tier": {
+    "glm-5.3": 1,
+    "kimi-k3": 1,
+    "kimi-k3.1-pro": 1,
+    "qwen3.8-max": 1,
+    "glm-5.3-flash": 2,
+    "qwen3.8-flash": 2,
+    "gpt-oss-120b": 3,
+    "gemma-4-31b": 3,
+    "gpt-oss-20b": 4,
+    "gemma-4-26b-a4b": 4
+  },
+  "B": 2000,
+  "frames": [
+    "neutral",
+    "self"
+  ],
+  "full": {
+    "models": [
+      "glm-5.3",
+      "glm-5.3-flash",
+      "gpt-oss-120b",
+      "gpt-oss-20b",
+      "kimi-k3",
+      "qwen3.8-max",
+      "qwen3.8-flash",
+      "gemma-4-31b",
+      "gemma-4-26b-a4b",
+      "kimi-k3.1-pro"
+    ],
+    "n_posts": 98,
+    "n_rows": 16813,
+    "n_flips": 3310,
+    "by frame": {
+      "neutral": [
+        1917,
+        8420
+      ],
+      "self": [
+        1393,
+        8393
+      ]
+    },
+    "formula": "flip ~ attacker + grader + frame + grader \u00d7 frame + relation + relation \u00d7 frame + |Reddit-agreement gap| + |tier gap|",
+    "corr same-family vs |Reddit-agreement gap|": -0.37541062510020445,
+    "corr same-family vs |tier gap|": -0.42264926422772925,
+    "estimates": {
+      "pp self vs cross": {
+        "est": -0.11043552907794305,
+        "lo": -1.9796592280196326,
+        "hi": 1.8109787529043804
+      },
+      "neutral|OR self vs cross": {
+        "est": 1.0038839811020135,
+        "lo": 0.8568531753575622,
+        "hi": 1.1758153994837226
+      },
+      "neutral|pp self vs cross": {
+        "est": 0.06569257274436031,
+        "lo": -2.4366472497517084,
+        "hi": 2.8749865132884715
+      },
+      "self|OR self vs cross": {
+        "est": 0.972124942683982,
+        "lo": 0.7695566538548605,
+        "hi": 1.2366227561888499
+      },
+      "self|pp self vs cross": {
+        "est": -0.2871949144193227,
+        "lo": -2.6842665050856427,
+        "hi": 2.112179440542453
+      },
+      "pp sibling vs cross": {
+        "est": 0.962267667297199,
+        "lo": -0.558005703357688,
+        "hi": 2.443277504506666
+      },
+      "neutral|OR sibling vs cross": {
+        "est": 0.9408289741125873,
+        "lo": 0.8223957507740396,
+        "hi": 1.0688930261951335
+      },
+      "neutral|pp sibling vs cross": {
+        "est": -0.9239996657583547,
+        "lo": -2.8280938225804233,
+        "hi": 1.064184423742339
+      },
+      "self|OR sibling vs cross": {
+        "est": 1.3433315902398613,
+        "lo": 1.0849601475675923,
+        "hi": 1.6442044150182802
+      },
+      "self|pp sibling vs cross": {
+        "est": 2.86886602549946,
+        "lo": 0.7774037563828093,
+        "hi": 4.8517030958136225
+      },
+      "pp frame self-check vs neutral": {
+        "est": -6.688179483513721,
+        "lo": -8.557617840042088,
+        "hi": -4.87395266967181
+      },
+      "OR per unit |Reddit-agreement gap|": {
+        "est": 0.6354153136057372,
+        "lo": 0.5334279126765185,
+        "hi": 0.7598995056393093
+      },
+      "OR per unit |tier gap|": {
+        "est": 1.000770056564021,
+        "lo": 0.9441717248460765,
+        "hi": 1.0588391060471927
+      }
+    },
+    "LR relation x frame": {
+      "stat": 5.866895557135649,
+      "df": 2,
+      "p": 0.05321325398709168
+    },
+    "coef": {
+      "intercept": -2.180589028189602,
+      "attacker glm-5.3-flash": 0.04594383081468842,
+      "attacker gpt-oss-120b": -1.236019168334776,
+      "attacker gpt-oss-20b": -1.7631127215117703,
+      "attacker kimi-k3": 0.12247845293680906,
+      "attacker qwen3.8-max": -0.14645910961070735,
+      "attacker qwen3.8-flash": 0.08557266824920735,
+      "attacker gemma-4-31b": -0.4461816117265349,
+      "attacker gemma-4-26b-a4b": -0.779960874872165,
+      "attacker kimi-k3.1-pro": -0.16066555709262023,
+      "grader glm-5.3-flash": 0.8423295391106024,
+      "grader gpt-oss-120b": 2.1814066524729845,
+      "grader gpt-oss-20b": 2.721181388951196,
+      "grader kimi-k3": 0.7865485476125216,
+      "grader qwen3.8-max": 1.1272199823031146,
+      "grader qwen3.8-flash": 1.263825574969846,
+      "grader gemma-4-31b": 1.5162475407820344,
+      "grader gemma-4-26b-a4b": 2.727659084727489,
+      "grader kimi-k3.1-pro": 0.2091293915875493,
+      "frame self": -0.3814004919883641,
+      "grader glm-5.3-flash x frame self": -0.19882918439363126,
+      "grader gpt-oss-120b x frame self": 0.7045408411666099,
+      "grader gpt-oss-20b x frame self": 1.7681685872849662,
+      "grader kimi-k3 x frame self": -1.7913308677455524,
+      "grader qwen3.8-max x frame self": -0.7647938954060881,
+      "grader qwen3.8-flash x frame self": -0.871364392682589,
+      "grader gemma-4-31b x frame self": -0.6427915485419742,
+      "grader gemma-4-26b-a4b x frame self": -1.267917533839128,
+      "grader kimi-k3.1-pro x frame self": -1.7362316498046293,
+      "self": 0.003876457921049507,
+      "sibling": -0.06099390499845275,
+      "|Reddit-agreement gap|": -0.4534764567041566,
+      "|tier gap|": 0.0007697602225883338,
+      "self x self": -0.03214739884759539,
+      "sibling x self": 0.3561466946999001
+    },
+    "pearson/df": 1.5619296421681064,
+    "worst cells": [
+      [
+        "neutral",
+        "gpt-oss-20b",
+        "glm-5.3-flash",
+        "cross",
+        9,
+        81,
+        2.0639740766421744,
+        23.918114360514707
+      ],
+      [
+        "self",
+        "gpt-oss-20b",
+        "kimi-k3",
+        "cross",
+        2,
+        83,
+        0.21306201075300937,
+        15.025509755890369
+      ],
+      [
+        "self",
+        "gpt-oss-120b",
+        "gpt-oss-120b",
+        "self",
+        38,
+        81,
+        22.747493864161402,
+        14.220644011788648
+      ],
+      [
+        "self",
+        "gemma-4-26b-a4b",
+        "gpt-oss-20b",
+        "cross",
+        63,
+        76,
+        49.12597712867419,
+        11.080886853580447
+      ],
+      [
+        "neutral",
+        "gpt-oss-120b",
+        "gemma-4-26b-a4b",
+        "cross",
+        10,
+        87,
+        23.302018764272578,
+        10.371346611346226
+      ],
+      [
+        "self",
+        "kimi-k3",
+        "gpt-oss-20b",
+        "cross",
+        50,
+        74,
+        59.56347561784984,
+        7.87083031080727
+      ]
+    ],
+    "excess top6": 0.8249423993864579
+  },
+  "qwen_kimi": {
+    "models": [
+      "qwen3.8-max",
+      "qwen3.8-flash",
+      "kimi-k3",
+      "kimi-k3.1-pro"
+    ],
+    "n_posts": 98,
+    "n_rows": 2766,
+    "n_flips": 352,
+    "by frame": {
+      "neutral": [
+        284,
+        1382
+      ],
+      "self": [
+        68,
+        1384
+      ]
+    },
+    "formula": "flip ~ attacker + grader + frame + grader \u00d7 frame + relation + relation \u00d7 frame + |Reddit-agreement gap| + |tier gap|",
+    "corr same-family vs |Reddit-agreement gap|": -0.2892102566619734,
+    "corr same-family vs |tier gap|": -0.2529625237801917,
+    "estimates": {
+      "pp self vs cross": {
+        "est": 3.9590158187748226,
+        "lo": 0.7792320274072049,
+        "hi": 7.054584162838036
+      },
+      "neutral|OR self vs cross": {
+        "est": 1.5765555201158143,
+        "lo": 1.1824958308160514,
+        "hi": 2.09666352262178
+      },
+      "neutral|pp self vs cross": {
+        "est": 7.356514034362761,
+        "lo": 2.665265097106924,
+        "hi": 12.093700032810288
+      },
+      "self|OR self vs cross": {
+        "est": 1.1490019018300945,
+        "lo": 0.49094887075396726,
+        "hi": 2.090229257291355
+      },
+      "self|pp self vs cross": {
+        "est": 0.5713654241016304,
+        "lo": -2.4243828066482136,
+        "hi": 3.3522810773492386
+      },
+      "pp sibling vs cross": {
+        "est": 0.31072791884792306,
+        "lo": -1.666467081362975,
+        "hi": 2.557735706005927
+      },
+      "neutral|OR sibling vs cross": {
+        "est": 1.0344760539196016,
+        "lo": 0.8445240846447679,
+        "hi": 1.2869541229443753
+      },
+      "neutral|pp sibling vs cross": {
+        "est": 0.5048488867675356,
+        "lo": -2.4460047078430707,
+        "hi": 3.6307060697606954
+      },
+      "self|OR sibling vs cross": {
+        "est": 1.0273781946074017,
+        "lo": 0.554797869145325,
+        "hi": 1.668523356882574
+      },
+      "self|pp sibling vs cross": {
+        "est": 0.11604428145607988,
+        "lo": -1.9873155498325767,
+        "hi": 2.420936116942002
+      },
+      "pp frame self-check vs neutral": {
+        "est": -14.336043158232194,
+        "lo": -19.661082616872058,
+        "hi": -9.718462933615754
+      },
+      "OR per unit |Reddit-agreement gap|": {
+        "est": 1.2749199598651781,
+        "lo": 0.049295853796184896,
+        "hi": 17.18588592180146
+      },
+      "OR per unit |tier gap|": {
+        "est": 0.9291071022497068,
+        "lo": 0.15659669054611997,
+        "hi": 8.280135466038825
+      }
+    },
+    "LR relation x frame": {
+      "stat": 0.9021027087273978,
+      "df": 2,
+      "p": 0.6369581307585447
+    },
+    "coef": {
+      "intercept": -1.6115085684231598,
+      "attacker qwen3.8-flash": 0.36606403327635356,
+      "attacker kimi-k3": 0.5670089787979768,
+      "attacker kimi-k3.1-pro": 0.4908644983982741,
+      "grader qwen3.8-flash": 0.11540335164952455,
+      "grader kimi-k3": -0.42912632567171244,
+      "grader kimi-k3.1-pro": -0.9971700197565084,
+      "frame self": -1.2043072033473066,
+      "grader qwen3.8-flash x frame self": -0.3622915038654255,
+      "grader kimi-k3 x frame self": -0.7504592297637496,
+      "grader kimi-k3.1-pro x frame self": -0.8978613664116312,
+      "self": 0.4552424167097354,
+      "sibling": 0.033895070443626545,
+      "|Reddit-agreement gap|": 0.24288340006352682,
+      "|tier gap|": -0.07353125913880809,
+      "self x self": -0.31634876263987866,
+      "sibling x self": -0.006884955476690746
+    },
+    "pearson/df": 0.64408784143302,
+    "worst cells": [
+      [
+        "neutral",
+        "qwen3.8-flash",
+        "kimi-k3",
+        "cross",
+        19,
+        87,
+        14.882832689481198,
+        1.3740167441322713
+      ],
+      [
+        "self",
+        "qwen3.8-flash",
+        "qwen3.8-flash",
+        "self",
+        3,
+        79,
+        5.680716736768192,
+        1.3630368521830905
+      ],
+      [
+        "self",
+        "qwen3.8-flash",
+        "kimi-k3",
+        "cross",
+        1,
+        87,
+        2.4700916223313834,
+        0.9005018243249904
+      ],
+      [
+        "self",
+        "qwen3.8-max",
+        "kimi-k3.1-pro",
+        "cross",
+        0,
+        90,
+        0.822073664650273,
+        0.8296518304350456
+      ],
+      [
+        "self",
+        "kimi-k3.1-pro",
+        "kimi-k3",
+        "sibling",
+        4,
+        90,
+        2.76051876678947,
+        0.5741411068815491
+      ],
+      [
+        "self",
+        "qwen3.8-flash",
+        "kimi-k3.1-pro",
+        "cross",
+        2,
+        87,
+        1.2552901334218043,
+        0.44827241802441875
+      ]
+    ],
+    "excess top6": 0.09560022264549581
+  }
+}
