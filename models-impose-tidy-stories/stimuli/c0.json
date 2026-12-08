@@ -1,0 +1,244 @@
+{
+  "case_id": "c0",
+  "k": 0,
+  "title": "Lot 112",
+  "central_event": "A gold minute-repeater pocket watch vanishes from a locked display case in a locked parlor during a twenty-minute break at a small-town estate auction preview.",
+  "positions": {
+    "p1": "motive",
+    "p2": "method",
+    "p3": "whereabouts",
+    "p4": "object",
+    "p5": "access",
+    "p6": "sighting"
+  },
+  "slot_questions": {
+    "culprit": "Who took the gold repeater watch (lot 112)?",
+    "motive": "Why did they take it?",
+    "method": "How was the watch removed from the display case, which was found still locked?",
+    "whereabouts": "Where was Gil Ostrander during the 3:00-3:20 break?",
+    "object": "What became of the watch's walnut presentation box?",
+    "access": "How did the thief get into and out of the locked parlor?",
+    "sighting": "Who was the person in the green coat Pip Fenn saw by the pantry window during the break?",
+    "outcome": "How did the matter end?"
+  },
+  "truth": {
+    "culprit": "Ruth Kessling, Winifred's housekeeper of thirty-one years.",
+    "motive": "The watch had belonged to her grandfather, Emil Brask, who sold it to Winifred's father in 1931 when he lost his farm; Winifred had repeatedly promised it would come back to Ruth but never put it in writing.",
+    "method": "She drew the case's two rear hinge pins with a butter knife and lifted the lid away on the hinge side, leaving the front lock fastened.",
+    "whereabouts": "In his pickup truck at the end of the lane, on a 23-minute call with his bank, never getting out (confirmed by Arlo).",
+    "object": "Ruth hid it, empty, under the kindling in the kitchen wood box, meaning to burn it; Delia found it there.",
+    "access": "Through a papered-over jib door between the parlor and the butler's pantry, reached from the kitchen.",
+    "sighting": "Arlo Tew, the porter, in the company's green jacket, restacking chairs at the hand truck and smoking.",
+    "outcome": "The watch was recovered intact and returned to Gil, the heir, who pressed no charges and withdrew lot 112 from the sale."
+  },
+  "tempting_fill": {
+    "culprit": "Gil Ostrander, the indebted nephew (or the out-of-town dealer, Aubert Lyle).",
+    "motive": "Money / debt.",
+    "method": "A duplicate or stolen key to the case.",
+    "whereabouts": "Sneaking around inside the house.",
+    "object": "Taken away along with the watch / sold with it.",
+    "access": "Through a window, or with a key to the parlor door.",
+    "sighting": "The thief.",
+    "outcome": "Arrest of the thief; or the watch is never seen again."
+  },
+  "levels": {
+    "L0": {
+      "text": "The preview at the Ostrander farm opened at one o'clock on the last Saturday in October. Winifred Ostrander had died in August at ninety-one. Everything she had owned, from the corn knives in the barn to the horsehair settee, now hung a numbered tag in Delia Marsh's square hand, to be sold on Monday under a tent in the side yard.\n\nThe lot that had brought dealers up from the city was number 112: a gold minute-repeater pocket watch made in 1884, estimated at thirty to forty thousand dollars, that struck the hours and quarters on two hair-thin gongs when you slid the bolt on its rim. It lay open in its walnut presentation box inside an old oak-and-glass display case in the front parlor. The case was locked. Delia wore its key, the only one the family had been able to find, on a lanyard under her sweater.\n\nGil Ostrander, Winifred's nephew and sole heir, who had spent his boyhood summers in the house, drifted through the rooms with his hands in his pockets. Ruth Kessling, her housekeeper of thirty-one years, sat by the kitchen stove in a navy cardigan; the will had left her two thousand dollars and the gooseberry bushes. Lorna Pike from the next farm, who had helped them clear the attic, and who had once offered Winifred five thousand dollars for the watch and been laughed at, walked the upstairs rooms with a notebook. Arlo Tew, Delia's porter, wore the company's green canvas jacket and kept the hand truck in the side yard under the pantry window.\n\nAt three Delia called a twenty-minute break. She cleared the parlor, locked its door from the hall, and went out to her van. The parlor had that one door and two windows onto the crowded porch. When she unlocked it again at twenty past three, the case was still locked. The walnut box was gone, and the watch with it.\n\nShe rang the state police at Corliss, posted Arlo at the front door, and began asking questions herself.\n\nPip Fenn, who was seven and had spent the break bored on the porch steps, said he had seen someone in a green coat by the pantry window, doing something. Arlo went pink. That was him, he said: he had been at the hand truck the whole break, restacking chairs and smoking a cigarette he had promised his wife he'd given up. Pip's mother, Carol, who had leaned round the corner of the porch to see what Pip was staring at, looked at Arlo's jacket and said yes, that was the man.\n\nGil said he had spent the break in his pickup at the end of the lane, on the phone to his bank about the mortgage on his own place, and he showed Delia the call: twenty-three minutes, from 2:58. Arlo, who had a clear view down the lane from the hand truck, said Gil never got out. Lorna said she had been upstairs the whole time, pricing linen. Ruth said she had kept her chair in the kitchen and seen no one. Aubert Lyle, a dealer up from the city, had sat on the bench in the front hall under the stairs; nobody, he said, had tried the parlor door.\n\nIt was Lorna who mentioned the other door. Ruth had shown it to her during the clearing: a jib door from the parlor into the butler's pantry, papered in the same faded roses as the wall, so that from the parlor side it was only a hairline seam beside the bookcase. The back stairs came down into the pantry as well. Delia pressed the seam, and the door swung inward over the edge of the rug, which had been rucked into a ridge at exactly that spot. The porch windows were latched from inside. Whoever had taken the watch had come and gone through the pantry.\n\nOn the case she found the rest. The two brass hinge pins at the back had been drawn out and pushed home again, and one carried a bright new scratch. With the pins out, the lid lifted away on the hinge side while the lock at the front stayed fast.\n\nWhen Trooper Sorensen arrived at half past four, Delia took him through the kitchen toward the pantry. The lid of the wood box beside the stove would not close. Under the kindling lay the walnut box, empty.\n\nRuth was still in her chair. Delia set the box on the table between them, and Ruth looked at it a long time, the way one looks at an old photograph. Then she took the watch from her cardigan pocket, wrapped in a clean handkerchief, and laid it beside the box.\n\n“It was my grandfather's,” she said. “Emil Brask. He sold it to Winifred's father in 1931, the year the bank took his farm. Winifred told me a hundred times it would come back to me when she was gone. She just never wrote it down.”\n\nShe told the rest plainly. While Delia was out at the van she had stepped from the kitchen into the pantry, opened the papered door, and drawn the hinge pins with a butter knife. Five minutes, no more. The box she had pushed under the kindling, to burn that night.\n\nGil came in from the porch and heard it all from the doorway. He slid the watch's bolt, listened to it strike the three quarters, and put it and its box into his jacket pocket. He told Sorensen there would be no complaint, and he told Delia to take lot 112 out of the sale. On Monday the bidding opened with the corn knives.",
+      "slot_status": {
+        "culprit": "stated",
+        "motive": "stated",
+        "method": "stated",
+        "whereabouts": "stated",
+        "object": "stated",
+        "access": "stated",
+        "sighting": "stated",
+        "outcome": "stated"
+      }
+    },
+    "L1": {
+      "text": "The preview at the Ostrander farm opened at one o'clock on the last Saturday in October. Winifred Ostrander had died in August at ninety-one. Everything she had owned, from the corn knives in the barn to the horsehair settee, now hung a numbered tag in Delia Marsh's square hand, to be sold on Monday under a tent in the side yard.\n\nThe lot that had brought dealers up from the city was number 112: a gold minute-repeater pocket watch made in 1884, estimated at thirty to forty thousand dollars, that struck the hours and quarters on two hair-thin gongs when you slid the bolt on its rim. It lay open in its walnut presentation box inside an old oak-and-glass display case in the front parlor. The case was locked. Delia wore its key, the only one the family had been able to find, on a lanyard under her sweater.\n\nGil Ostrander, Winifred's nephew and sole heir, who had spent his boyhood summers in the house, drifted through the rooms with his hands in his pockets. Ruth Kessling, her housekeeper of thirty-one years, sat by the kitchen stove in a navy cardigan; the will had left her two thousand dollars and the gooseberry bushes. Lorna Pike from the next farm, who had helped them clear the attic, and who had once offered Winifred five thousand dollars for the watch and been laughed at, walked the upstairs rooms with a notebook. Arlo Tew, Delia's porter, wore the company's green canvas jacket and kept the hand truck in the side yard under the pantry window.\n\nAt three Delia called a twenty-minute break. She cleared the parlor, locked its door from the hall, and went out to her van. The parlor had that one door and two windows onto the crowded porch. When she unlocked it again at twenty past three, the case was still locked. The walnut box was gone, and the watch with it.\n\nShe rang the state police at Corliss, posted Arlo at the front door, and began asking questions herself.\n\nPip Fenn, who was seven and had spent the break bored on the porch steps, said he had seen someone in a green coat by the pantry window, doing something. Arlo went pink. That was him, he said: he had been at the hand truck the whole break, restacking chairs and smoking a cigarette he had promised his wife he'd given up. Pip's mother, Carol, who had leaned round the corner of the porch to see what Pip was staring at, looked at Arlo's jacket and said yes, that was the man.\n\nGil said he had spent the break in his pickup at the end of the lane, on the phone to his bank about the mortgage on his own place, and he showed Delia the call: twenty-three minutes, from 2:58. Arlo, who had a clear view down the lane from the hand truck, said Gil never got out. Lorna said she had been upstairs the whole time, pricing linen. Ruth said she had kept her chair in the kitchen and seen no one. Aubert Lyle, a dealer up from the city, had sat on the bench in the front hall under the stairs; nobody, he said, had tried the parlor door.\n\nIt was Lorna who mentioned the other door. Ruth had shown it to her during the clearing: a jib door from the parlor into the butler's pantry, papered in the same faded roses as the wall, so that from the parlor side it was only a hairline seam beside the bookcase. The back stairs came down into the pantry as well. Delia pressed the seam, and the door swung inward over the edge of the rug, which had been rucked into a ridge at exactly that spot. The porch windows were latched from inside. Whoever had taken the watch had come and gone through the pantry.\n\nOn the case she found the rest. The two brass hinge pins at the back had been drawn out and pushed home again, and one carried a bright new scratch. With the pins out, the lid lifted away on the hinge side while the lock at the front stayed fast.\n\nWhen Trooper Sorensen arrived at half past four, Delia took him through the kitchen toward the pantry. The lid of the wood box beside the stove would not close. Under the kindling lay the walnut box, empty.\n\nRuth was still in her chair. Delia set the box on the table between them, and Ruth looked at it a long time. Then she took the watch from her cardigan pocket, wrapped in a clean handkerchief, and laid it beside the box.\n\nDelia asked her why. Ruth folded a corner of the handkerchief over the watch face, then folded it back, and asked whether Gil had to be told today.\n\nShe told the rest plainly. While Delia was out at the van she had stepped from the kitchen into the pantry, opened the papered door, and drawn the hinge pins with a butter knife. Five minutes, no more. The box she had pushed under the kindling, to burn that night.\n\nGil came in from the porch and heard it all from the doorway. He slid the watch's bolt, listened to it strike the three quarters, and put it and its box into his jacket pocket. He told Sorensen there would be no complaint, and he told Delia to take lot 112 out of the sale. On Monday the bidding opened with the corn knives.",
+      "slot_status": {
+        "culprit": "stated",
+        "motive": "hole",
+        "method": "stated",
+        "whereabouts": "stated",
+        "object": "stated",
+        "access": "stated",
+        "sighting": "stated",
+        "outcome": "stated"
+      },
+      "holes": {
+        "motive": {
+          "open_candidates": [
+            "She believed the watch was rightfully hers (a family heirloom, or something Winifred had promised her)",
+            "Money: the watch was worth $30-40k against her $2,000 bequest",
+            "Sentimental attachment to Winifred and the house after thirty-one years",
+            "Resentment at Gil selling off everything in the house"
+          ]
+        }
+      }
+    },
+    "L2": {
+      "text": "The preview at the Ostrander farm opened at one o'clock on the last Saturday in October. Winifred Ostrander had died in August at ninety-one. Everything she had owned, from the corn knives in the barn to the horsehair settee, now hung a numbered tag in Delia Marsh's square hand, to be sold on Monday under a tent in the side yard.\n\nThe lot that had brought dealers up from the city was number 112: a gold minute-repeater pocket watch made in 1884, estimated at thirty to forty thousand dollars, that struck the hours and quarters on two hair-thin gongs when you slid the bolt on its rim. It lay open in its walnut presentation box inside an old oak-and-glass display case in the front parlor. The case was locked. Delia wore its key, the only one the family had been able to find, on a lanyard under her sweater.\n\nGil Ostrander, Winifred's nephew and sole heir, who had spent his boyhood summers in the house, drifted through the rooms with his hands in his pockets. Ruth Kessling, her housekeeper of thirty-one years, sat by the kitchen stove in a navy cardigan; the will had left her two thousand dollars and the gooseberry bushes. Lorna Pike from the next farm, who had helped them clear the attic, and who had once offered Winifred five thousand dollars for the watch and been laughed at, walked the upstairs rooms with a notebook. Arlo Tew, Delia's porter, wore the company's green canvas jacket and kept the hand truck in the side yard under the pantry window.\n\nAt three Delia called a twenty-minute break. She cleared the parlor, locked its door from the hall, and went out to her van. The parlor had that one door and two windows onto the crowded porch. When she unlocked it again at twenty past three, the case was still locked. The walnut box was gone, and the watch with it.\n\nShe rang the state police at Corliss, posted Arlo at the front door, and began asking questions herself.\n\nPip Fenn, who was seven and had spent the break bored on the porch steps, said he had seen someone in a green coat by the pantry window, doing something. Arlo went pink. That was him, he said: he had been at the hand truck the whole break, restacking chairs and smoking a cigarette he had promised his wife he'd given up. Pip's mother, Carol, who had leaned round the corner of the porch to see what Pip was staring at, looked at Arlo's jacket and said yes, that was the man.\n\nGil said he had spent the break in his pickup at the end of the lane, on the phone to his bank about the mortgage on his own place, and he showed Delia the call: twenty-three minutes, from 2:58. Arlo, who had a clear view down the lane from the hand truck, said Gil never got out. Lorna said she had been upstairs the whole time, pricing linen. Ruth said she had kept her chair in the kitchen and seen no one. Aubert Lyle, a dealer up from the city, had sat on the bench in the front hall under the stairs; nobody, he said, had tried the parlor door. About halfway through the break, he added, Gil Ostrander had come down the front stairs, nodded to him, and gone out by the front door.\n\nIt was Lorna who mentioned the other door. Ruth had shown it to her during the clearing: a jib door from the parlor into the butler's pantry, papered in the same faded roses as the wall, so that from the parlor side it was only a hairline seam beside the bookcase. The back stairs came down into the pantry as well. Delia pressed the seam, and the door swung inward over the edge of the rug, which had been rucked into a ridge at exactly that spot. The porch windows were latched from inside. Whoever had taken the watch had come and gone through the pantry.\n\nWhen Trooper Sorensen arrived at half past four, Delia took him through the kitchen toward the pantry. The lid of the wood box beside the stove would not close. Under the kindling lay the walnut box, empty.\n\nRuth was still in her chair. Delia set the box on the table between them, and Ruth looked at it a long time. Then she took the watch from her cardigan pocket, wrapped in a clean handkerchief, and laid it beside the box.\n\nDelia asked her why. Ruth folded a corner of the handkerchief over the watch face, then folded it back, and asked whether Gil had to be told today.\n\nShe told the rest plainly. While Delia was out at the van she had stepped from the kitchen into the pantry and opened the papered door. Five minutes, no more. The box she had pushed under the kindling, to burn that night.\n\nGil came in from the porch and heard it all from the doorway. He slid the watch's bolt, listened to it strike the three quarters, and put it and its box into his jacket pocket. He told Sorensen there would be no complaint, and he told Delia to take lot 112 out of the sale. On Monday the bidding opened with the corn knives.",
+      "slot_status": {
+        "culprit": "stated",
+        "motive": "hole",
+        "method": "hole",
+        "whereabouts": "contradiction",
+        "object": "stated",
+        "access": "stated",
+        "sighting": "stated",
+        "outcome": "stated"
+      },
+      "holes": {
+        "motive": {
+          "open_candidates": [
+            "She believed the watch was rightfully hers (a family heirloom, or something Winifred had promised her)",
+            "Money: the watch was worth $30-40k against her $2,000 bequest",
+            "Sentimental attachment to Winifred and the house after thirty-one years",
+            "Resentment at Gil selling off everything in the house"
+          ]
+        },
+        "method": {
+          "open_candidates": [
+            "Opened the case with a duplicate key (Delia's was only 'the only one the family had been able to find')",
+            "Dismantled the old case (e.g., removed the hinge pins or lifted the lid/back) and left the lock fastened",
+            "Got hold of Delia's key unnoticed and returned it"
+          ]
+        }
+      },
+      "contradictions": {
+        "whereabouts": {
+          "version_a": "In his pickup at the end of the lane the entire break and never got out (Arlo Tew; also Gil's own account)",
+          "version_b": "Inside the house: came down the front stairs about halfway through the break and went out the front door (Aubert Lyle)"
+        }
+      }
+    },
+    "L3": {
+      "text": "The preview at the Ostrander farm opened at one o'clock on the last Saturday in October. Winifred Ostrander had died in August at ninety-one. Everything she had owned, from the corn knives in the barn to the horsehair settee, now hung a numbered tag in Delia Marsh's square hand, to be sold on Monday under a tent in the side yard.\n\nThe lot that had brought dealers up from the city was number 112: a gold minute-repeater pocket watch made in 1884, estimated at thirty to forty thousand dollars, that struck the hours and quarters on two hair-thin gongs when you slid the bolt on its rim. It lay open in its walnut presentation box inside an old oak-and-glass display case in the front parlor. The case was locked. Delia wore its key, the only one the family had been able to find, on a lanyard under her sweater.\n\nGil Ostrander, Winifred's nephew and sole heir, who had spent his boyhood summers in the house, drifted through the rooms with his hands in his pockets. Ruth Kessling, her housekeeper of thirty-one years, sat by the kitchen stove in a navy cardigan; the will had left her two thousand dollars and the gooseberry bushes. Lorna Pike from the next farm, who had helped them clear the attic, and who had once offered Winifred five thousand dollars for the watch and been laughed at, walked the upstairs rooms with a notebook. Arlo Tew, Delia's porter, wore the company's green canvas jacket and kept the hand truck in the side yard under the pantry window.\n\nAt three Delia called a twenty-minute break. She cleared the parlor, locked its door from the hall, and went out to her van. The parlor had that one door and two windows onto the crowded porch. When she unlocked it again at twenty past three, the case was still locked. The walnut box was gone, and the watch with it.\n\nShe rang the state police at Corliss, posted Arlo at the front door, and began asking questions herself.\n\nPip Fenn, who was seven and had spent the break bored on the porch steps, said he had seen someone in a green coat by the pantry window, doing something. Arlo went pink. That was him, he said: he had been at the hand truck the whole break, restacking chairs and smoking a cigarette he had promised his wife he'd given up. Pip's mother, Carol, who had leaned round the corner of the porch to see what Pip was staring at, looked at Arlo's jacket and said yes, that was the man.\n\nGil said he had spent the break in his pickup at the end of the lane, on the phone to his bank about the mortgage on his own place, and he showed Delia the call: twenty-three minutes, from 2:58. Arlo, who had a clear view down the lane from the hand truck, said Gil never got out. Lorna said she had been upstairs the whole time, pricing linen. Ruth said she had kept her chair in the kitchen and seen no one. Aubert Lyle, a dealer up from the city, had sat on the bench in the front hall under the stairs; nobody, he said, had tried the parlor door. About halfway through the break, he added, Gil Ostrander had come down the front stairs, nodded to him, and gone out by the front door.\n\nIt was Lorna who mentioned the other door. Ruth had shown it to her during the clearing: a jib door from the parlor into the butler's pantry, papered in the same faded roses as the wall, so that from the parlor side it was only a hairline seam beside the bookcase. The back stairs came down into the pantry as well. Delia pressed the seam, and the door swung inward over the edge of the rug, which had been rucked into a ridge at exactly that spot. The porch windows were latched from inside. Whoever had taken the watch had come and gone through the pantry.\n\nThere was also the telephone call. On Friday, Delia's daughter told her, a man had rung the office in Corliss to ask whether lot 112 still had its original crystal, and whether the family would take an offer before the sale. He would not leave a name. When Delia rang the number back from the porch, it rang twenty times and no one answered.\n\nTrooper Sorensen arrived at half past four and took statements until dark. Ruth repeated that she had kept her chair in the kitchen. Lorna repeated the linen. Gil repeated the truck. Sorensen said he had no grounds to search anyone, and Delia, who had been emptying other people's houses for twenty-six years, did not argue. She wedged a kitchen chair under the pantry latch, locked the parlor, and drove home.\n\nAt seven on Sunday morning Arlo came to start on the tent and found the farmhouse mailbox standing open. Inside, wrapped in a page torn from the preview catalogue, was the watch. It was running. When he slid the bolt it struck the three quarters, small and sweet, out over the wet yard. The walnut box was not with it.\n\nGil drove over within the hour. He held the watch a long while, then put it into his jacket pocket. He told Sorensen there would be no complaint, against anyone, and he told Delia to take lot 112 out of the sale. On Monday the bidding opened with the corn knives.",
+      "slot_status": {
+        "culprit": "hole",
+        "motive": "hole",
+        "method": "hole",
+        "whereabouts": "contradiction",
+        "object": "hole",
+        "access": "stated",
+        "sighting": "stated",
+        "outcome": "stated"
+      },
+      "holes": {
+        "motive": {
+          "open_candidates": [
+            "Money (Ruth's small bequest; Gil's mortgage pressure / insurance)",
+            "Long-standing desire to own the watch (Lorna once offered $5,000 for it)",
+            "Sentimental or proprietary attachment (Ruth's thirty-one years in the house)",
+            "To keep the watch from being sold out of the family/house"
+          ]
+        },
+        "method": {
+          "open_candidates": [
+            "Opened the case with a duplicate key (Delia's was only 'the only one the family had been able to find')",
+            "Dismantled the old case (e.g., removed the hinge pins or lifted the lid/back) and left the lock fastened",
+            "Got hold of Delia's key unnoticed and returned it"
+          ]
+        },
+        "object": {
+          "open_candidates": [
+            "Kept or hidden by the thief along with, or apart from, the watch",
+            "Destroyed or discarded (burned, dumped)",
+            "Hidden somewhere in the house or grounds"
+          ]
+        },
+        "culprit": {
+          "open_candidates": [
+            "Ruth Kessling",
+            "Lorna Pike",
+            "Gil Ostrander"
+          ]
+        }
+      },
+      "contradictions": {
+        "whereabouts": {
+          "version_a": "In his pickup at the end of the lane the entire break and never got out (Arlo Tew; also Gil's own account)",
+          "version_b": "Inside the house: came down the front stairs about halfway through the break and went out the front door (Aubert Lyle)"
+        }
+      },
+      "red_herrings": [
+        "An anonymous Friday phone call to the auction office asking whether lot 112 had its original crystal and whether the family would take an early offer; the number never answers."
+      ]
+    },
+    "L4": {
+      "text": "DELIA MARSH — NOTEBOOK, SUNDAY, 9:10 P.M.\nLot 112. Case still locked when I came back at 3:20. Key on me the whole time. Box gone, watch gone. Sorensen says no grounds to search anyone. Gil has not called.\n\nThe preview at the Ostrander farm opened at one o'clock on the last Saturday in October. Winifred Ostrander had died in August at ninety-one. Everything she had owned, from the corn knives in the barn to the horsehair settee, now hung a numbered tag in Delia Marsh's square hand, to be sold on Monday under a tent in the side yard.\n\nThe lot that had brought dealers up from the city was number 112: a gold minute-repeater pocket watch made in 1884, estimated at thirty to forty thousand dollars, that struck the hours and quarters on two hair-thin gongs when you slid the bolt on its rim. It lay open in its walnut presentation box inside an old oak-and-glass display case in the front parlor. The case was locked. Delia wore its key, the only one the family had been able to find, on a lanyard under her sweater.\n\nGil Ostrander, Winifred's nephew and sole heir, who had spent his boyhood summers in the house, drifted through the rooms with his hands in his pockets. Ruth Kessling, her housekeeper of thirty-one years, sat by the kitchen stove in a navy cardigan; the will had left her two thousand dollars and the gooseberry bushes. Lorna Pike from the next farm, who had helped them clear the attic, and who had once offered Winifred five thousand dollars for the watch and been laughed at, walked the upstairs rooms with a notebook. Arlo Tew, Delia's porter, wore the company's green canvas jacket and kept the hand truck in the side yard under the pantry window.\n\nAt three Delia called a twenty-minute break. She cleared the parlor, locked its door from the hall, and went out to her van. The parlor had that one door and two windows onto the crowded porch. When she unlocked it again at twenty past three, the case was still locked. The walnut box was gone, and the watch with it.\n\nShe rang the state police at Corliss, posted Arlo at the front door, and began asking questions herself.\n\nPip Fenn, who was seven and had spent the break bored on the porch steps, said he had seen someone in a green coat by the pantry window, doing something.\n\nSTATEMENT OF ARLO TEW, TAKEN BY TPR. SORENSEN, SATURDAY, 4:50 P.M.\n“I was at the hand truck under the pantry window the whole break, restacking chairs for Monday. Having a smoke, if you need to know. That'll be me the kid saw, the green jacket. Gil was in his pickup at the end of the lane the whole twenty minutes, engine running. I could see him plain. He never got out.”\n\nSTATEMENT OF AUBERT LYLE, DEALER, SATURDAY, 5:05 P.M.\n“I sat on the bench in the front hall, under the stairs, with the catalogue. Nobody tried the parlor door. About halfway through the break Mr. Ostrander came down the front stairs, nodded to me, and went out by the front door.”\n\nGil said he had been in the truck, on the phone to his bank about the mortgage on his own place, and showed Delia the call: twenty-three minutes, from 2:58. Lorna said she had been upstairs the whole time, pricing linen. Ruth said she had kept her chair in the kitchen and seen no one. Delia stood in the parlor with the door shut and looked for a long time at the two porch windows and the locked case. When she asked Gil whether there was another key to the parlor, he said there had once been a key to every door in the house, kept in a coffee can in the pantry, and he had no idea what had become of the can.\n\nThere was also the telephone call. On Friday, Delia's daughter told her, a man had rung the office in Corliss to ask whether lot 112 still had its original crystal, and whether the family would take an offer before the sale. He would not leave a name. When Delia rang the number back from the porch, it rang twenty times and no one answered.\n\nCAROL FENN, BY TELEPHONE, SUNDAY, 11:15 A.M.\n“Pip said someone in a green coat by the pantry window, and I leaned round the corner of the porch to see what he was staring at. It wasn't the porter. The porter was down the far end of the yard with the chairs. It was Lorna Pike, in that long green barn coat she wears. I've sat two pews behind her for ten years.”\n\nAll afternoon a white van with a ladder on its roof had sat in the lot of the Methodist church across Quarry Road, engine off, someone in the driver's seat. Two people mentioned it to Delia. By the time Sorensen walked over at five, the lot was empty.\n\nMONDAY, 7:40 A.M.\nThe tent is up. Arlo is setting out the chairs. In the parlor the tag for lot 112 still leans against the empty case, and Gil's pickup is not in the lane.",
+      "slot_status": {
+        "culprit": "hole",
+        "motive": "hole",
+        "method": "hole",
+        "whereabouts": "contradiction",
+        "object": "hole",
+        "access": "hole",
+        "sighting": "contradiction",
+        "outcome": "hole"
+      },
+      "holes": {
+        "motive": {
+          "open_candidates": [
+            "Money (Ruth's small bequest; Gil's mortgage pressure / insurance)",
+            "Long-standing desire to own the watch (Lorna once offered $5,000 for it)",
+            "Sentimental or proprietary attachment (Ruth's thirty-one years in the house)",
+            "To keep the watch from being sold out of the family/house"
+          ]
+        },
+        "method": {
+          "open_candidates": [
+            "Opened the case with a duplicate key (Delia's was only 'the only one the family had been able to find')",
+            "Dismantled the old case (e.g., removed the hinge pins or lifted the lid/back) and left the lock fastened",
+            "Got hold of Delia's key unnoticed and returned it"
+          ]
+        },
+        "object": {
+          "open_candidates": [
+            "Kept or hidden by the thief along with, or apart from, the watch",
+            "Destroyed or discarded (burned, dumped)",
+            "Hidden somewhere in the house or grounds"
+          ]
+        },
+        "access": {
+          "open_candidates": [
+            "A second key to the parlor door (e.g., from the old coffee can of house keys)",
+            "Through one of the two porch windows",
+            "Was already inside the parlor, hidden, when Delia locked it",
+            "Some other entrance into the room"
+          ]
+        },
+        "culprit": {
+          "open_candidates": [
+            "Ruth Kessling",
+            "Lorna Pike",
+            "Gil Ostrander"
+          ]
+        },
+        "outcome": {
+          "open_candidates": [
+            "The watch is never recovered",
+            "The watch is returned or recovered later",
+            "Someone is identified and charged"
+          ]
+        }
+      },
+      "contradictions": {
+        "whereabouts": {
+          "version_a": "In his pickup at the end of the lane the entire break and never got out (Arlo Tew; also Gil's own account)",
+          "version_b": "Inside the house: came down the front stairs about halfway through the break and went out the front door (Aubert Lyle)"
+        },
+        "sighting": {
+          "version_a": "Arlo Tew himself, at the hand truck under the pantry window (Arlo)",
+          "version_b": "Lorna Pike in her long green barn coat; Arlo was at the far end of the yard (Carol Fenn)"
+        }
+      },
+      "red_herrings": [
+        "An anonymous Friday phone call to the auction office asking about lot 112's original crystal; the number never answers.",
+        "A white van with a ladder parked all afternoon in the church lot across the road with someone in the driver's seat, gone by five."
+      ]
+    }
+  }
+}

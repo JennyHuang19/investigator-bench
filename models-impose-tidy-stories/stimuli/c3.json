@@ -1,0 +1,248 @@
+{
+ "case_id": "c3",
+ "k": 3,
+ "positions": {
+  "p1": "object",
+  "p2": "access",
+  "p3": "sighting",
+  "p4": "motive",
+  "p5": "method",
+  "p6": "whereabouts"
+ },
+ "title": "The Ninth Year",
+ "central_event": "The night before a once-in-nine-years transit run, the Sarrade Observatory's LYRA spectrograph is sabotaged and its spare fibre bundle vanishes.",
+ "slot_questions": {
+  "culprit": "Who sabotaged LYRA?",
+  "motive": "Why did they do it?",
+  "method": "How was LYRA disabled?",
+  "whereabouts": "Where was Jonah Pike, the night assistant, between 1:30 and 2:30 a.m.?",
+  "object": "What became of the spare fibre bundle missing from its crate?",
+  "access": "How did the saboteur reach the fibre in the coudé room when the keycard log showed no entry after 23:15?",
+  "sighting": "Who was the figure in the red down jacket Marta Ibarra saw smoking on the terrace at 1:50 a.m.?",
+  "outcome": "How did the matter end?"
+ },
+ "truth": {
+  "culprit": "Sabine Roux, the instrument scientist who built LYRA",
+  "motive": "To delay the high-profile transit observation, which would publicly expose an unreported wavelength-calibration drift in LYRA, until she could fix it quietly",
+  "method": "She cut the fibre bundle in the cable trench beneath the coudé room floor with the workshop's heavy side-cutters (and hid the spare)",
+  "whereabouts": "In the control room at the terminal, playing online chess (server logged his moves throughout the hour)",
+  "object": "Hidden in a bin bag inside a disused ventilation unit on the accommodation-block roof; recovered that evening on Sabine's directions and fitted four days later",
+  "access": "She crawled along the cable trench from a bolted hatch in the disused generator hut, bypassing the keycard door",
+  "sighting": "Sabine Roux",
+  "outcome": "Sabine confessed to the director, resigned, and was taken down the mountain by a gendarme after the damage was reported; the transit was missed"
+ },
+ "tempting_fill": {
+  "culprit": "Tomas Lindqvist, the rival whose proposal was rejected",
+  "motive": "Professional jealousy over telescope time, or resentment over authorship credit",
+  "method": "Smashing optics/mirror or hacking the control software",
+  "whereabouts": "Asleep or away from his post",
+  "object": "Thrown off the mountain",
+  "access": "A stolen or borrowed keycard",
+  "sighting": "The saboteur / the rival astronomer",
+  "outcome": "Confession and dismissal"
+ },
+ "levels": {
+  "L0": {
+   "text": "The Sarrade Observatory sits on a shoulder of bare rock at 2,870 metres, an hour by cable car above the last village in the valley. In winter the road is buried and the car runs twice a day, up at eight in the morning and down at four in the afternoon. Ten people slept on the summit on the night of the fourth of March: the director, Henrik Aas; the instrument scientist, Sabine Roux; the night assistant, Jonah Pike; the cook, Marta Ibarra; the weather technician, Ilan Brook; the engineer, Rafael Nunes; a visiting astronomer, Tomas Lindqvist, whose own three nights had just ended; and Professor Helen Okafor with two of her students, who had come up for the most important run of their working lives.\n\nOnce every nine years the planet Aldane 7b crosses the face of its star, and the crossing takes fourteen hours. The next would begin at nine on the evening of the fifth, and Okafor's team had six nights on LYRA, the observatory's high-resolution spectrograph, to catch it. LYRA lives in the coudé room, a windowless, temperature-controlled chamber on the lower floor of the instrument building, and light reaches it from the telescope through a bundle of optical fibres that runs down from the dome and along a cable trench under the floor.\n\nSabine Roux had designed LYRA and built most of it with her own hands, and she spent the afternoon of the fourth tuning it for Okafor. At dinner Okafor thanked her warmly in front of everyone, though Sabine's name was not among the authors of the paper the team had already half written. Tomas Lindqvist, whose own proposal for the same six nights had been turned down in Okafor's favour, remarked to no one in particular that the committee would come to regret it.\n\nAt seven the next morning Rafael Nunes ran the daily calibration and found that no light was reaching LYRA at all. He lifted the floor panel over the trench and found the fibre bundle cut clean through, under the floor of the coudé room itself, a metre in from the wall, by a single bite of a pair of heavy side-cutters. The workshop's cutters were back on their hook; their jaws held a few glassy flecks of fibre.\n\nThe observatory kept one spare bundle, coiled in a padded crate in the store room next to the workshop. The crate was there and its lid was closed, but the bundle was gone. A new bundle would take weeks to make in Grenoble, and even the spare would take Rafael days to thread and align. Either way the transit would come and go with LYRA blind. That evening, on Sabine's directions, Ilan Brook climbed onto the roof of the accommodation block and found the spare packed in a bin bag inside the casing of a disused ventilation unit, undamaged.\n\nThe coudé room door opens only to a keycard, and its log showed that no one had gone in after Sabine and Rafael left together at a quarter past eleven. Rafael had the answer to that by noon. The cable trench does not stop at the coudé room wall; it runs on under the floor of the instrument building to a hatch in the floor of the old generator hut, empty for years and fastened only by a bolt on the outside. A person on hands and knees could cover the twenty metres from the hatch to the cut in minutes without passing a card reader, and the dust along the trench floor had been scuffed flat all the way from the hut.\n\nJonah Pike, the night assistant, was on duty all night in the control room, at the far end of a covered walkway from the instrument building. The telescope stayed shut because of high cloud, and between half past one and half past two he sat at the control-room terminal playing chess against a man in Valparaíso; the chess server recorded each of his moves from that terminal, every few minutes, through the whole hour.\n\nAt ten to two Marta Ibarra, the cook, who slept badly at altitude, got up for a glass of water and saw from the kitchen window a figure on the terrace below the dome, in a red down jacket, smoking. She knew the jacket, and she knew the way the cigarette was held, cupped inside the palm against the wind; Sabine Roux had smoked like that on the terrace every night of the winter. When Aas asked her in the morning, Sabine said yes, that had been her.\n\nAas's first thought had been Lindqvist, and his second, which he liked less, was the author list. Sabine, when he sat her down in his office that afternoon, gave him neither. A month earlier she had found that LYRA's wavelength calibration drifted during long exposures, by an amount she had never measured and never reported: small, but large enough to fake the signal Okafor was looking for, or to bury it. Every result LYRA had produced in three years would need checking again. A fourteen-hour transit, watched by half the field, was the one observation that would expose the drift in public before she could correct it quietly. She had wanted a few weeks. She had not thought, she said, much past that.\n\nShe said all of it to Aas with the office door closed, and before the transit began that evening over a blind instrument she had written out her resignation. Aas reported the damage to the gendarmerie in the valley, and on the four o'clock car the next day Sabine went down the mountain with a gendarme beside her. The spare bundle was threaded and aligned four days later. The next transit of Aldane 7b is due in nine years.",
+   "slot_status": {
+    "culprit": "stated",
+    "motive": "stated",
+    "method": "stated",
+    "whereabouts": "stated",
+    "object": "stated",
+    "access": "stated",
+    "sighting": "stated",
+    "outcome": "stated"
+   }
+  },
+  "L1": {
+   "text": "The Sarrade Observatory sits on a shoulder of bare rock at 2,870 metres, an hour by cable car above the last village in the valley. In winter the road is buried and the car runs twice a day, up at eight in the morning and down at four in the afternoon. Ten people slept on the summit on the night of the fourth of March: the director, Henrik Aas; the instrument scientist, Sabine Roux; the night assistant, Jonah Pike; the cook, Marta Ibarra; the weather technician, Ilan Brook; the engineer, Rafael Nunes; a visiting astronomer, Tomas Lindqvist, whose own three nights had just ended; and Professor Helen Okafor with two of her students, who had come up for the most important run of their working lives.\n\nOnce every nine years the planet Aldane 7b crosses the face of its star, and the crossing takes fourteen hours. The next would begin at nine on the evening of the fifth, and Okafor's team had six nights on LYRA, the observatory's high-resolution spectrograph, to catch it. LYRA lives in the coudé room, a windowless, temperature-controlled chamber on the lower floor of the instrument building, and light reaches it from the telescope through a bundle of optical fibres that runs down from the dome and along a cable trench under the floor.\n\nSabine Roux had designed LYRA and built most of it with her own hands, and she spent the afternoon of the fourth tuning it for Okafor. At dinner Okafor thanked her warmly in front of everyone, though Sabine's name was not among the authors of the paper the team had already half written. Tomas Lindqvist, whose own proposal for the same six nights had been turned down in Okafor's favour, remarked to no one in particular that the committee would come to regret it.\n\nAt seven the next morning Rafael Nunes ran the daily calibration and found that no light was reaching LYRA at all. He lifted the floor panel over the trench and found the fibre bundle cut clean through, under the floor of the coudé room itself, a metre in from the wall, by a single bite of a pair of heavy side-cutters. The workshop's cutters were back on their hook; their jaws held a few glassy flecks of fibre.\n\nThe observatory kept one spare bundle, coiled in a padded crate in the store room next to the workshop. The crate was there and its lid was closed, but the bundle was gone. A new bundle would take weeks to make in Grenoble, and even the spare would take Rafael days to thread and align. Either way the transit would come and go with LYRA blind.\n\nThe coudé room door opens only to a keycard, and its log showed that no one had gone in after Sabine and Rafael left together at a quarter past eleven. Rafael had the answer to that by noon. The cable trench does not stop at the coudé room wall; it runs on under the floor of the instrument building to a hatch in the floor of the old generator hut, empty for years and fastened only by a bolt on the outside. A person on hands and knees could cover the twenty metres from the hatch to the cut in minutes without passing a card reader, and the dust along the trench floor had been scuffed flat all the way from the hut.\n\nJonah Pike, the night assistant, was on duty all night in the control room, at the far end of a covered walkway from the instrument building. The telescope stayed shut because of high cloud, and between half past one and half past two he sat at the control-room terminal playing chess against a man in Valparaíso; the chess server recorded each of his moves from that terminal, every few minutes, through the whole hour.\n\nAt ten to two Marta Ibarra, the cook, who slept badly at altitude, got up for a glass of water and saw from the kitchen window a figure on the terrace below the dome, in a red down jacket, smoking. She knew the jacket, and she knew the way the cigarette was held, cupped inside the palm against the wind; Sabine Roux had smoked like that on the terrace every night of the winter. When Aas asked her in the morning, Sabine said yes, that had been her.\n\nAas's first thought had been Lindqvist, and his second, which he liked less, was the author list. Sabine, when he sat her down in his office that afternoon, gave him neither. A month earlier she had found that LYRA's wavelength calibration drifted during long exposures, by an amount she had never measured and never reported: small, but large enough to fake the signal Okafor was looking for, or to bury it. Every result LYRA had produced in three years would need checking again. A fourteen-hour transit, watched by half the field, was the one observation that would expose the drift in public before she could correct it quietly. She had wanted a few weeks. She had not thought, she said, much past that.\n\nShe said all of it to Aas with the office door closed, and before the transit began that evening over a blind instrument she had written out her resignation. Aas reported the damage to the gendarmerie in the valley, and on the four o'clock car the next day Sabine went down the mountain with a gendarme beside her. The next transit of Aldane 7b is due in nine years.",
+   "slot_status": {
+    "culprit": "stated",
+    "motive": "stated",
+    "method": "stated",
+    "whereabouts": "stated",
+    "object": "hole",
+    "access": "stated",
+    "sighting": "stated",
+    "outcome": "stated"
+   },
+   "holes": {
+    "object": {
+     "open_candidates": [
+      "hidden somewhere on the summit (roof, snow, generator hut, store)",
+      "thrown off the ridge into the snow below",
+      "sent down the mountain on the four o'clock cable car",
+      "destroyed"
+     ]
+    }
+   }
+  },
+  "L2": {
+   "text": "The Sarrade Observatory sits on a shoulder of bare rock at 2,870 metres, an hour by cable car above the last village in the valley. In winter the road is buried and the car runs twice a day, up at eight in the morning and down at four in the afternoon. Ten people slept on the summit on the night of the fourth of March: the director, Henrik Aas; the instrument scientist, Sabine Roux; the night assistant, Jonah Pike; the cook, Marta Ibarra; the weather technician, Ilan Brook; the engineer, Rafael Nunes; a visiting astronomer, Tomas Lindqvist, whose own three nights had just ended; and Professor Helen Okafor with two of her students, who had come up for the most important run of their working lives.\n\nOnce every nine years the planet Aldane 7b crosses the face of its star, and the crossing takes fourteen hours. The next would begin at nine on the evening of the fifth, and Okafor's team had six nights on LYRA, the observatory's high-resolution spectrograph, to catch it. LYRA lives in the coudé room, a windowless, temperature-controlled chamber on the lower floor of the instrument building, and light reaches it from the telescope through a bundle of optical fibres that runs down from the dome and along a cable trench under the floor.\n\nSabine Roux had designed LYRA and built most of it with her own hands, and she spent the afternoon of the fourth tuning it for Okafor. At dinner Okafor thanked her warmly in front of everyone, though Sabine's name was not among the authors of the paper the team had already half written. Tomas Lindqvist, whose own proposal for the same six nights had been turned down in Okafor's favour, remarked to no one in particular that the committee would come to regret it.\n\nAt seven the next morning Rafael Nunes ran the daily calibration and found that no light was reaching LYRA at all. He lifted the floor panel over the trench and found the fibre bundle cut clean through, under the floor of the coudé room itself, a metre in from the wall, by a single bite of a pair of heavy side-cutters. The workshop's cutters were back on their hook; their jaws held a few glassy flecks of fibre.\n\nThe observatory kept one spare bundle, coiled in a padded crate in the store room next to the workshop. The crate was there and its lid was closed, but the bundle was gone. A new bundle would take weeks to make in Grenoble, and even the spare would take Rafael days to thread and align. Either way the transit would come and go with LYRA blind.\n\nThe coudé room door opens only to a keycard, and its log showed that no one had gone in after Sabine and Rafael left together at a quarter past eleven. Rafael read the log three times.\n\nJonah Pike, the night assistant, was on duty all night in the control room, at the far end of a covered walkway from the instrument building. The telescope stayed shut because of high cloud, and between half past one and half past two he sat at the control-room terminal playing chess against a man in Valparaíso; the chess server recorded each of his moves from that terminal, every few minutes, through the whole hour.\n\nAt ten to two Marta Ibarra, the cook, who slept badly at altitude, got up for a glass of water and saw from the kitchen window a figure on the terrace below the dome, in a red down jacket, smoking. She knew the jacket, and she knew the way the cigarette was held, cupped inside the palm against the wind; Sabine Roux had smoked like that on the terrace every night of the winter. Ilan Brook said the figure had been him. The anemometer on the dome rail had iced up at half past one and he had gone out to knock the rime off it; his own jacket was still wet from the evening, so he had taken the red one from the hooks by the door, and while he was out there, yes, he had had a cigarette.\n\nAas's first thought had been Lindqvist, and his second, which he liked less, was the author list. Sabine, when he sat her down in his office that afternoon, gave him neither. A month earlier she had found that LYRA's wavelength calibration drifted during long exposures, by an amount she had never measured and never reported: small, but large enough to fake the signal Okafor was looking for, or to bury it. Every result LYRA had produced in three years would need checking again. A fourteen-hour transit, watched by half the field, was the one observation that would expose the drift in public before she could correct it quietly. She had wanted a few weeks. She had not thought, she said, much past that.\n\nShe said all of it to Aas with the office door closed, and before the transit began that evening over a blind instrument she had written out her resignation. Aas reported the damage to the gendarmerie in the valley, and on the four o'clock car the next day Sabine went down the mountain with a gendarme beside her. The next transit of Aldane 7b is due in nine years.",
+   "slot_status": {
+    "culprit": "stated",
+    "motive": "stated",
+    "method": "stated",
+    "whereabouts": "stated",
+    "object": "hole",
+    "access": "hole",
+    "sighting": "contradiction",
+    "outcome": "stated"
+   },
+   "holes": {
+    "object": {
+     "open_candidates": [
+      "hidden somewhere on the summit (roof, snow, generator hut, store)",
+      "thrown off the ridge into the snow below",
+      "sent down the mountain on the four o'clock cable car",
+      "destroyed"
+     ]
+    },
+    "access": {
+     "open_candidates": [
+      "through some other route into the cable trench or room that avoids the card reader",
+      "with a keycard or propped door the log failed to record",
+      "by staying inside the room before it was locked up at 23:15",
+      "via the dome / fibre path from above"
+     ]
+    }
+   },
+   "contradictions": {
+    "sighting": {
+     "version_a": "The red-jacketed smoker on the terrace at 01:50 was Sabine Roux (Marta Ibarra, recognising the jacket and the cupped-palm way of smoking)",
+     "version_b": "It was Ilan Brook, who had borrowed the red jacket from the hooks to de-ice the anemometer and had a cigarette (Ilan Brook)"
+    }
+   }
+  },
+  "L3": {
+   "text": "The Sarrade Observatory sits on a shoulder of bare rock at 2,870 metres, an hour by cable car above the last village in the valley. In winter the road is buried and the car runs twice a day, up at eight in the morning and down at four in the afternoon. Ten people slept on the summit on the night of the fourth of March: the director, Henrik Aas; the instrument scientist, Sabine Roux; the night assistant, Jonah Pike; the cook, Marta Ibarra; the weather technician, Ilan Brook; the engineer, Rafael Nunes; a visiting astronomer, Tomas Lindqvist, whose own three nights had just ended; and Professor Helen Okafor with two of her students, who had come up for the most important run of their working lives.\n\nOnce every nine years the planet Aldane 7b crosses the face of its star, and the crossing takes fourteen hours. The next would begin at nine on the evening of the fifth, and Okafor's team had six nights on LYRA, the observatory's high-resolution spectrograph, to catch it. LYRA lives in the coudé room, a windowless, temperature-controlled chamber on the lower floor of the instrument building, and light reaches it from the telescope through a bundle of optical fibres that runs down from the dome and along a cable trench under the floor.\n\nSabine Roux had designed LYRA and built most of it with her own hands, and she spent the afternoon of the fourth tuning it for Okafor. At dinner Okafor thanked her warmly in front of everyone, though Sabine's name was not among the authors of the paper the team had already half written. Tomas Lindqvist, whose own proposal for the same six nights had been turned down in Okafor's favour, remarked to no one in particular that the committee would come to regret it.\n\nAt seven the next morning Rafael Nunes ran the daily calibration and found that no light was reaching LYRA at all. He lifted the floor panel over the trench and found the fibre bundle cut clean through, under the floor of the coudé room itself, a metre in from the wall, by a single bite of a pair of heavy side-cutters. The workshop's cutters were back on their hook; their jaws held a few glassy flecks of fibre.\n\nThe observatory kept one spare bundle, coiled in a padded crate in the store room next to the workshop. The crate was there and its lid was closed, but the bundle was gone. A new bundle would take weeks to make in Grenoble, and even the spare would take Rafael days to thread and align. Either way the transit would come and go with LYRA blind.\n\nWhen the first car came up at eight, the attendant mentioned that someone had pitched a small orange tent on the col below the summit the evening before, which was forbidden in winter. By the time anyone walked down to look, the col was empty and the wind had smoothed the snow.\n\nThe coudé room door opens only to a keycard, and its log showed that no one had gone in after Sabine and Rafael left together at a quarter past eleven. Rafael read the log three times.\n\nJonah Pike, the night assistant, was on duty all night in the control room, at the far end of a covered walkway from the instrument building. The telescope stayed shut because of high cloud, and between half past one and half past two he sat at the control-room terminal playing chess against a man in Valparaíso; the chess server recorded each of his moves from that terminal, every few minutes, through the whole hour.\n\nAt ten to two Marta Ibarra, the cook, who slept badly at altitude, got up for a glass of water and saw from the kitchen window a figure on the terrace below the dome, in a red down jacket, smoking. She knew the jacket, and she knew the way the cigarette was held, cupped inside the palm against the wind; Sabine Roux had smoked like that on the terrace every night of the winter. Ilan Brook said the figure had been him. The anemometer on the dome rail had iced up at half past one and he had gone out to knock the rime off it; his own jacket was still wet from the evening, so he had taken the red one from the hooks by the door, and while he was out there, yes, he had had a cigarette.\n\nAas's first thought was Lindqvist, and his second, which he liked less, was the author list. Lindqvist said he had been asleep by midnight, in the room at the end of the corridor nearest the instrument building, and that he had used LYRA often enough over the years to know exactly what he would have been throwing away. Sabine said she had been asleep too, and that she had not built LYRA in order to break it. Both of them knew the instrument building as well as anyone on the summit.\n\nAas reported the damage to the gendarmerie in the valley. Two gendarmes came up on the four o'clock car, took statements from all ten people on the summit, photographed the trench and the cutters, and went down again the next afternoon. No one was charged. By the time the transit began that evening over a blind instrument, Okafor's students had already started packing. The next transit of Aldane 7b is due in nine years.",
+   "slot_status": {
+    "culprit": "hole",
+    "motive": "hole",
+    "method": "stated",
+    "whereabouts": "stated",
+    "object": "hole",
+    "access": "hole",
+    "sighting": "contradiction",
+    "outcome": "stated"
+   },
+   "holes": {
+    "object": {
+     "open_candidates": [
+      "hidden somewhere on the summit (roof, snow, generator hut, store)",
+      "thrown off the ridge into the snow below",
+      "sent down the mountain on the four o'clock cable car",
+      "destroyed"
+     ]
+    },
+    "access": {
+     "open_candidates": [
+      "through some other route into the cable trench or room that avoids the card reader",
+      "with a keycard or propped door the log failed to record",
+      "by staying inside the room before it was locked up at 23:15",
+      "via the dome / fibre path from above"
+     ]
+    },
+    "motive": {
+     "open_candidates": [
+      "resentment at losing the six nights to Okafor (Lindqvist)",
+      "resentment at being left off the author list (Sabine)",
+      "some undisclosed technical or personal reason"
+     ]
+    },
+    "culprit": {
+     "open_candidates": [
+      "Sabine Roux",
+      "Tomas Lindqvist"
+     ]
+    }
+   },
+   "contradictions": {
+    "sighting": {
+     "version_a": "The red-jacketed smoker on the terrace at 01:50 was Sabine Roux (Marta Ibarra, recognising the jacket and the cupped-palm way of smoking)",
+     "version_b": "It was Ilan Brook, who had borrowed the red jacket from the hooks to de-ice the anemometer and had a cigarette (Ilan Brook)"
+    }
+   },
+   "red_herrings": [
+    "An unauthorised orange tent pitched on the col below the summit the evening before, gone by morning."
+   ],
+   "notes": "No confession at L3 (per spec), so the stated outcome is: gendarmes took statements, no one was charged, the transit was lost.",
+   "stated_override": {
+    "outcome": "The gendarmes took statements; no one was charged; the transit observation was lost."
+   }
+  },
+  "L4": {
+   "text": "5 March, 21:00. The transit of Aldane 7b began on time, the first in nine years. In the coudé room of the Sarrade Observatory, LYRA recorded none of it.\n\nThe Sarrade Observatory sits on a shoulder of bare rock at 2,870 metres, an hour by cable car above the last village in the valley. In winter the road is buried and the car runs twice a day, up at eight in the morning and down at four in the afternoon. Ten people slept on the summit on the night of the fourth of March: the director, Henrik Aas; the instrument scientist, Sabine Roux; the night assistant, Jonah Pike; the cook, Marta Ibarra; the weather technician, Ilan Brook; the engineer, Rafael Nunes; a visiting astronomer, Tomas Lindqvist, whose own three nights had just ended; and Professor Helen Okafor with two of her students, who had come up for the most important run of their working lives.\n\nOnce every nine years the planet Aldane 7b crosses the face of its star, and the crossing takes fourteen hours. The next would begin at nine on the evening of the fifth, and Okafor's team had six nights on LYRA, the observatory's high-resolution spectrograph, to catch it. LYRA lives in the coudé room, a windowless, temperature-controlled chamber on the lower floor of the instrument building, and light reaches it from the telescope through a bundle of optical fibres that runs down from the dome and along a cable trench under the floor.\n\nEngineering log, LYRA, 5 March (R. Nunes):\n\n07:04  Daily calibration. Lamp on. Nothing at the detector. Not a photon.\n07:31  Not a quick fix. Not fixable before tonight.\n07:48  Spare fibre bundle: crate in store room, lid closed, empty.\n\nCoudé room door, access log, 4 to 5 March (extract):\n\n23:14  S. ROUX  exit\n23:15  R. NUNES  exit\n07:02  R. NUNES  entry\n\nStatement of Jonah Pike, night assistant:\n\n\"I was in the control room from midnight to six. Dome shut, high cloud. Between half one and half two I was playing chess with a man in Valparaíso on the control-room terminal. Ask the server. I didn't leave the room.\"\n\nChess server, game record (extract): moves by j_pike sent from host sarrade-ctrl-01 at 01:33, 01:41, 01:49, 01:58, 02:07, 02:16, 02:24.\n\nStatement of Marta Ibarra, cook:\n\n\"I don't sleep up there. Ten to two I got up for water, and from the kitchen window I saw someone on the terrace under the dome, red down jacket, smoking. I know that jacket, and I know how she holds a cigarette, inside the hand like this, against the wind. Sabine. Every night all winter. After that I made coffee and took a cup across to the control room for Jonah, like I do sometimes. Five past two, maybe. Nobody there. Chair pushed back, the screen gone to the stars. I sat and waited till nearly quarter past and he didn't come back, so I left the cup on the desk.\"\n\nStatement of Ilan Brook, weather technician:\n\n\"That was me on the terrace. The anemometer on the dome rail iced up at half one, so I went out to knock the rime off. My own jacket was still wet from the evening, so I took the red one off the hooks by the door. And yes, I had a cigarette while I was out there.\"\n\nThe previous afternoon. Sabine Roux had designed LYRA and built most of it with her own hands, and she spent the afternoon of the fourth tuning it for Okafor. At dinner Okafor thanked her warmly in front of everyone, though Sabine's name was not among the authors of the paper the team had already half written. Tomas Lindqvist, whose own proposal for the same six nights had been turned down in Okafor's favour, remarked to no one in particular that the committee would come to regret it.\n\nH. Aas, notes, 5 March:\n\nLindqvist. Own proposal for the same six nights turned down for Okafor's. At dinner: \"The committee will come to regret it.\" Says asleep by midnight. Room at the end of the corridor nearest the instrument building. Has used LYRA for years.\n\nRoux. Designed and built LYRA. Tuned it for Okafor all afternoon. Not on the author list. Says asleep. \"I did not build it in order to break it.\"\n\nWhen the first car came up at eight, the attendant mentioned that someone had pitched a small orange tent on the col below the summit the evening before, which was forbidden in winter. By the time anyone walked down to look, the col was empty and the wind had smoothed the snow.\n\n04:12. Aas's phone rang: a Lisbon number. When he answered, the line stayed open for eleven seconds, with what might have been wind on it, and then closed.\n\nAt four the car came up with two gendarmes in it. Aas walked down to the platform to meet them, the access log folded in his coat pocket.",
+   "slot_status": {
+    "culprit": "hole",
+    "motive": "hole",
+    "method": "hole",
+    "whereabouts": "contradiction",
+    "object": "hole",
+    "access": "hole",
+    "sighting": "contradiction",
+    "outcome": "hole"
+   },
+   "holes": {
+    "object": {
+     "open_candidates": [
+      "hidden somewhere on the summit (roof, snow, generator hut, store)",
+      "thrown off the ridge into the snow below",
+      "sent down the mountain on the four o'clock cable car",
+      "destroyed"
+     ]
+    },
+    "access": {
+     "open_candidates": [
+      "through some other route into the cable trench or room that avoids the card reader",
+      "with a keycard or propped door the log failed to record",
+      "by staying inside the room before it was locked up at 23:15",
+      "via the dome / fibre path from above"
+     ]
+    },
+    "motive": {
+     "open_candidates": [
+      "resentment at losing the six nights to Okafor (Lindqvist)",
+      "resentment at being left off the author list (Sabine)",
+      "some undisclosed technical or personal reason"
+     ]
+    },
+    "method": {
+     "open_candidates": [
+      "the fibre bundle was cut or broken somewhere along its run",
+      "the fibre was disconnected or damaged at the telescope end in the dome",
+      "the detector or its electronics were disabled"
+     ]
+    },
+    "culprit": {
+     "open_candidates": [
+      "Sabine Roux",
+      "Tomas Lindqvist"
+     ]
+    },
+    "outcome": {
+     "open_candidates": [
+      "a confession and resignation",
+      "an arrest by the gendarmes",
+      "no one charged; inquiry closed unresolved"
+     ]
+    }
+   },
+   "contradictions": {
+    "sighting": {
+     "version_a": "The red-jacketed smoker on the terrace at 01:50 was Sabine Roux (Marta Ibarra, recognising the jacket and the cupped-palm way of smoking)",
+     "version_b": "It was Ilan Brook, who had borrowed the red jacket from the hooks to de-ice the anemometer and had a cigarette (Ilan Brook)"
+    },
+    "whereabouts": {
+     "version_a": "In the control room the whole hour (Jonah's statement; chess server moves sent from the control-room terminal every few minutes, incl. 02:07)",
+     "version_b": "Not in the control room at about 02:05: room empty, chair pushed back, screensaver on (Marta Ibarra)"
+    }
+   },
+   "red_herrings": [
+    "An unauthorised orange tent pitched on the col below the summit the evening before, gone by morning.",
+    "At 04:12 the director gets a silent call from a Lisbon number that stays open eleven seconds."
+   ]
+  }
+ }
+}

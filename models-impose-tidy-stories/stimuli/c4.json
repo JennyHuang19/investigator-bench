@@ -1,0 +1,238 @@
+{
+  "case_id": "c4",
+  "title": "The Ridge Terrace",
+  "central_event": "During harvest week, Ilie Brasa, the vineyard owner's son, is found dead at the foot of the highest terrace wall.",
+  "positions": {
+    "p1": "access",
+    "p2": "sighting",
+    "p3": "motive",
+    "p4": "method",
+    "p5": "whereabouts",
+    "p6": "object"
+  },
+  "slot_questions": {
+    "culprit": "Who killed Ilie Brasa?",
+    "motive": "Why was Ilie killed?",
+    "method": "How was Ilie killed?",
+    "whereabouts": "Where was Teodor Brasa on Thursday night, from about eight until midnight?",
+    "object": "What became of Ilie's black notebook?",
+    "access": "How did the killer get up onto the Ridge terrace and away again without being seen from the barracks?",
+    "sighting": "Who was the man with the lantern Florica saw go up the cart track at about half past nine?",
+    "outcome": "How did the matter end?"
+  },
+  "truth": {
+    "culprit": "Augustin Roman, the foreman",
+    "motive": "He had been short-weighing the Ridge trailers and selling the difference; Ilie had found the shortfall and was going to show his father, so Augustin silenced him",
+    "method": "Struck him from behind the left ear with the iron post-tamper from the Ridge tool shed, then rolled him off the wall",
+    "whereabouts": "Across the river at the Pruteanus' name-day party, until past midnight",
+    "object": "Pushed into a gap in the Ridge wall coping with the last four pages torn out; Dana found it there on Sunday",
+    "access": "He climbed the old dry water channel at the east end from the river road, and went down it the same way, out of sight of the barracks",
+    "sighting": "Radu Brasa, going up to cover the Ridge crates with tarpaulins",
+    "outcome": "In November the inquest recorded that Ilie had been unlawfully killed, and that winter Teodor had the Ridge vines grubbed out, leaving the terrace bare (in L0-L2 Augustin had also been arrested after confessing; the arrest belongs to the culprit slot)"
+  },
+  "tempting_fill": {
+    "culprit": "the foreman (or the nephew who stood to inherit)",
+    "motive": "inheritance / a family quarrel over the estate",
+    "method": "pushed off the wall in a struggle",
+    "whereabouts": "at home asleep in the big house",
+    "object": "taken and burned by the killer",
+    "access": "walked up the cart track (the lantern man was the killer)",
+    "sighting": "the killer",
+    "outcome": "the killer was arrested and convicted"
+  },
+  "levels": {
+    "L0": {
+      "text": "The Brasa terraces climb the north bank of the Sarna in eleven steps of dry-stone wall, and the highest, which everyone calls the Ridge, carries the oldest vines Teodor Brasa owns. In harvest week the pickers sleep in a long barracks halfway up, beside the cart track, and until the light fails the trailers grind down that track to the press house by the river.\n\nIlie Brasa, Teodor's son, was thirty-four and had run the picking for six seasons. In a black notebook he kept in his jacket he wrote down each evening how many crates had come off each terrace, and after supper he walked up alone to count the full crates stacked on the Ridge for the morning trailer. On the Thursday of harvest week he passed the barracks at a quarter to nine. Florica Nistor, on the porch steps with two other pickers, said goodnight, and he lifted a hand without stopping.\n\nAt about half past nine Florica saw a lantern go up the cart track. It was a man, she said, from the walk, but he was beyond the porch light and she did not see his face. Twenty minutes later the lantern came back down. The pickers sat out until after eleven in the warm night, and no one else passed them either way.\n\nTeodor was not on the estate that night. He had crossed the river at eight for Ana Pruteanu's name-day on the south bank and stayed at the table until past midnight; a dozen guests saw him there, and the Pruteanus' son drove him home.\n\nIlie did not come down. His wife, Dana, woke at five to find his side of the bed cold. It was one of the first pickers up the slope who found him, on the stone bin-path at the foot of the Ridge wall, a drop of a little over four metres. His jacket was buttoned. The black notebook was not in it.\n\nSergeant Emil Dobre came up from Valea with the district doctor before seven. The doctor put the death between nine and eleven. Most of the injuries were what a fall onto stone would make, but behind the left ear there was a wound, narrow and curved like a fingernail paring, that the fall had not made: he had been struck from behind with something heavy and iron-edged before he went over. In the tool shed at the head of the Ridge steps hung the iron tamper used to drive vine posts, its cupped head scrubbed bright. The rim of the cup fitted the wound.\n\nTwo men had no one to vouch for them. Augustin Roman, the foreman, who weighed every trailer at the press house and called out the weights, said he had gone to bed by nine in the foreman's house on the river road. Radu Brasa, Teodor's nephew, who wrote those weights into the weigh book, said he had been alone in the press house washing down the press until half past nine, when he took a lantern up the cart track to cover the Ridge crates with tarpaulins against the morning rain. It was his lantern Florica had seen; the tarpaulins were on the crates at dawn. He had not seen Ilie, he said.\n\nDana told the sergeant what Ilie had said at supper. For a week he had set his notebook beside the weigh book, and the Ridge was coming up short: four or five hundred kilos a day fewer weighed than he had counted on the terrace. He thought the difference was going down the river road at night, and he meant to take both books to his father in the morning. That, Dana said, was why he was dead.\n\nDobre walked the slope that afternoon. There are other ways onto the Ridge than the cart track. On the west, a stone stair climbs from the river through the Costin family's rows and comes over the boundary wall a few metres from the Ridge steps. On the east, an old water channel, dry since the pumps were put in, runs straight down the terraces to the river road, so steep that a man has to climb it on hands and feet. Neither can be seen from the barracks porch. The channel's bed is a red clay found nowhere else on the slope, and there was red clay, half brushed off, on the knees of Augustin's work trousers.\n\nOn Sunday Dana went up to the Ridge alone. A hand's width from where Ilie had gone over, one coping stone sat crooked, and pushed deep into the gap behind it was the black notebook. Its last four pages had been torn out.\n\nThat evening Dobre set the weigh book beside the cash slips of the bottling plant at Valea. Eleven slips that month were signed A. Roman, for fruit the weigh book did not show, and there was blood inside the cuff of Augustin's work jacket. Augustin confessed before the sergeant had finished asking. He had been short-weighing the Ridge trailers for two harvests and selling the difference; he had seen Ilie with the weigh book at supper and guessed. A little after nine he climbed the water channel, found Ilie counting crates, took the tamper from the shed, struck him as he turned away, and rolled him off the wall. He tore out the pages, pushed the notebook into the coping because he did not want it on him, scrubbed and hung back the tamper, and went back down the channel.\n\nAugustin was driven down to Valea that night. In November the inquest recorded that Ilie Brasa had been unlawfully killed, and that winter Teodor had the old vines on the Ridge grubbed out. The terrace has stood bare since.",
+      "slot_status": {
+        "culprit": "stated",
+        "motive": "stated",
+        "method": "stated",
+        "whereabouts": "stated",
+        "object": "stated",
+        "access": "stated",
+        "sighting": "stated",
+        "outcome": "stated"
+      }
+    },
+    "L1": {
+      "text": "The Brasa terraces climb the north bank of the Sarna in eleven steps of dry-stone wall, and the highest, which everyone calls the Ridge, carries the oldest vines Teodor Brasa owns. In harvest week the pickers sleep in a long barracks halfway up, beside the cart track, and until the light fails the trailers grind down that track to the press house by the river.\n\nIlie Brasa, Teodor's son, was thirty-four and had run the picking for six seasons. In a black notebook he kept in his jacket he wrote down each evening how many crates had come off each terrace, and after supper he walked up alone to count the full crates stacked on the Ridge for the morning trailer. On the Thursday of harvest week he passed the barracks at a quarter to nine. Florica Nistor, on the porch steps with two other pickers, said goodnight, and he lifted a hand without stopping.\n\nAt about half past nine Florica saw a lantern go up the cart track. It was a man, she said, from the walk, but he was beyond the porch light and she did not see his face. Twenty minutes later the lantern came back down. The pickers sat out until after eleven in the warm night, and no one else passed them either way.\n\nTeodor was not on the estate that night. He had crossed the river at eight for Ana Pruteanu's name-day on the south bank and stayed at the table until past midnight; a dozen guests saw him there, and the Pruteanus' son drove him home.\n\nIlie did not come down. His wife, Dana, woke at five to find his side of the bed cold. It was one of the first pickers up the slope who found him, on the stone bin-path at the foot of the Ridge wall, a drop of a little over four metres. His jacket was buttoned. The black notebook was not in it.\n\nSergeant Emil Dobre came up from Valea with the district doctor before seven. The doctor put the death between nine and eleven. Most of the injuries were what a fall onto stone would make, but behind the left ear there was a wound, narrow and curved like a fingernail paring, that the fall had not made: he had been struck from behind with something heavy and iron-edged before he went over. In the tool shed at the head of the Ridge steps hung the iron tamper used to drive vine posts, its cupped head scrubbed bright. The rim of the cup fitted the wound.\n\nTwo men had no one to vouch for them. Augustin Roman, the foreman, who weighed every trailer at the press house and called out the weights, said he had gone to bed by nine in the foreman's house. Radu Brasa, Teodor's nephew, who wrote those weights into the weigh book, said he had been alone in the press house washing down the press until half past nine, when he took a lantern up the cart track to cover the Ridge crates with tarpaulins against the morning rain. It was his lantern Florica had seen; the tarpaulins were on the crates at dawn. He had not seen Ilie, he said.\n\nDana told the sergeant what Ilie had said at supper. For a week he had set his notebook beside the weigh book, and the Ridge was coming up short: four or five hundred kilos a day fewer weighed than he had counted on the terrace. He thought the difference was going down the river road at night, and he meant to take both books to his father in the morning. That, Dana said, was why he was dead.\n\nDobre walked the slope that afternoon. There are other ways onto the Ridge than the cart track. On the west, a stone stair climbs from the river through the Costin family's rows and comes over the boundary wall a few metres from the Ridge steps. On the east, an old water channel, dry since the pumps were put in, runs straight down the terraces to the river road, so steep that a man has to climb it on hands and feet. Neither can be seen from the barracks porch.\n\nOn Sunday Dana went up to the Ridge alone. A hand's width from where Ilie had gone over, one coping stone sat crooked, and pushed deep into the gap behind it was the black notebook. Its last four pages had been torn out.\n\nThat evening Dobre set the weigh book beside the cash slips of the bottling plant at Valea. Eleven slips that month were signed A. Roman, for fruit the weigh book did not show, and there was blood inside the cuff of Augustin's work jacket. Augustin confessed before the sergeant had finished asking. He had been short-weighing the Ridge trailers for two harvests and selling the difference; he had seen Ilie with the weigh book at supper and guessed. A little after nine he found Ilie counting crates on the Ridge, took the tamper from the shed, struck him as he turned away, and rolled him off the wall. He tore out the pages, pushed the notebook into the coping because he did not want it on him, scrubbed and hung back the tamper, and went home.\n\nAugustin was driven down to Valea that night. In November the inquest recorded that Ilie Brasa had been unlawfully killed, and that winter Teodor had the old vines on the Ridge grubbed out. The terrace has stood bare since.",
+      "slot_status": {
+        "culprit": "stated",
+        "motive": "stated",
+        "method": "stated",
+        "whereabouts": "stated",
+        "object": "stated",
+        "access": "hole",
+        "sighting": "stated",
+        "outcome": "stated"
+      },
+      "holes": {
+        "access": {
+          "open_candidates": [
+            "climbed the old dry water channel at the east end from the river road",
+            "came up the stone stair from the river through the Costin rows on the west"
+          ]
+        }
+      }
+    },
+    "L2": {
+      "text": "The Brasa terraces climb the north bank of the Sarna in eleven steps of dry-stone wall, and the highest, which everyone calls the Ridge, carries the oldest vines Teodor Brasa owns. In harvest week the pickers sleep in a long barracks halfway up, beside the cart track, and until the light fails the trailers grind down that track to the press house by the river.\n\nIlie Brasa, Teodor's son, was thirty-four and had run the picking for six seasons. In a black notebook he kept in his jacket he wrote down each evening how many crates had come off each terrace, and after supper he walked up alone to count the full crates stacked on the Ridge for the morning trailer. On the Thursday of harvest week he passed the barracks at a quarter to nine. Florica Nistor, on the porch steps with two other pickers, said goodnight, and he lifted a hand without stopping.\n\nAt about half past nine Florica saw a lantern go up the cart track. It was a man, she said, from the walk, but he was beyond the porch light and she did not see his face. Twenty minutes later the lantern came back down. The pickers sat out until after eleven in the warm night, and no one else passed them either way.\n\nTeodor was not on the estate that night. He had crossed the river at eight for Ana Pruteanu's name-day on the south bank and stayed at the table until past midnight; a dozen guests saw him there, and the Pruteanus' son drove him home.\n\nIlie did not come down. His wife, Dana, woke at five to find his side of the bed cold. It was one of the first pickers up the slope who found him, on the stone bin-path at the foot of the Ridge wall, a drop of a little over four metres. His jacket was buttoned. The black notebook was not in it.\n\nSergeant Emil Dobre came up from Valea with the district doctor before seven. The doctor put the death between nine and eleven. Most of the injuries were what a fall onto stone would make, but behind the left ear there was a wound, narrow and curved like a fingernail paring, that the fall had not made: he had been struck from behind with something heavy and iron-edged before he went over. In the tool shed at the head of the Ridge steps hung the iron tamper used to drive vine posts, its cupped head scrubbed bright. The rim of the cup fitted the wound.\n\nTwo men had no one to vouch for them. Augustin Roman, the foreman, who weighed every trailer at the press house and called out the weights, said he had gone to bed by nine in the foreman's house. Radu Brasa, Teodor's nephew, who wrote those weights into the weigh book, said he had been alone in the press house that evening, washing down the press. He said he had not seen Ilie after supper.\n\nDana told the sergeant what Ilie had said at supper. For a week he had set his notebook beside the weigh book, and the Ridge was coming up short: four or five hundred kilos a day fewer weighed than he had counted on the terrace. He thought the difference was going down the river road at night, and he meant to take both books to his father in the morning. That, Dana said, was why he was dead.\n\nTeodor said there had been no short weight. The extra Ridge fruit had gone to the bottling plant at Valea by his own arrangement, for cash he did not want in the books, and Ilie had known it from the first trailer. What Ilie had meant to tell the men that week was that the estate would be sold after the harvest, and the buyers would bring their own foreman and cellarman. Augustin would lose the foreman's house; Radu would lose the press house he had been promised as a boy. That, Teodor said, was what had got Ilie killed.\n\nDobre walked the slope that afternoon. There are other ways onto the Ridge than the cart track. On the west, a stone stair climbs from the river through the Costin family's rows and comes over the boundary wall a few metres from the Ridge steps. On the east, an old water channel, dry since the pumps were put in, runs straight down the terraces to the river road, so steep that a man has to climb it on hands and feet. Neither can be seen from the barracks porch.\n\nOn Sunday Dana went up to the Ridge alone. A hand's width from where Ilie had gone over, one coping stone sat crooked, and pushed deep into the gap behind it was the black notebook. Its last four pages had been torn out.\n\nThat evening Dobre laid Augustin's work jacket on the press-house table, with the blood inside the cuff. Augustin confessed before the sergeant had finished asking. He had found Ilie counting crates on the Ridge, taken the tamper from the shed, struck him as he turned away, and rolled him off the wall. He had torn out the pages, pushed the notebook into the coping because he did not want it on him, scrubbed and hung back the tamper, and gone home.\n\nAugustin was driven down to Valea that night. In November the inquest recorded that Ilie Brasa had been unlawfully killed, and that winter Teodor had the old vines on the Ridge grubbed out. The terrace has stood bare since.",
+      "slot_status": {
+        "culprit": "stated",
+        "motive": "contradiction",
+        "method": "stated",
+        "whereabouts": "stated",
+        "object": "stated",
+        "access": "hole",
+        "sighting": "hole",
+        "outcome": "stated"
+      },
+      "holes": {
+        "access": {
+          "open_candidates": [
+            "climbed the old dry water channel at the east end from the river road",
+            "came up the stone stair from the river through the Costin rows on the west",
+            "(L2+) walked up the cart track as the man with the lantern"
+          ]
+        },
+        "sighting": {
+          "open_candidates": [
+            "Radu Brasa (alone in the press house, unaccounted for)",
+            "Augustin Roman (the killer, if he used the cart track)",
+            "some other estate hand or picker"
+          ]
+        }
+      },
+      "contradictions": {
+        "motive": {
+          "version_a": "Ilie had found the Ridge fruit being short-weighed and sold off down the river road at night, and was going to show his father the books (Dana Brasa)",
+          "version_b": "There was no theft: the extra fruit went to Valea by Teodor's own arrangement, which Ilie knew; the issue was Ilie's news that the estate would be sold and the foreman/cellarman replaced (Teodor Brasa)"
+        }
+      }
+    },
+    "L3": {
+      "text": "The Brasa terraces climb the north bank of the Sarna in eleven steps of dry-stone wall, and the highest, which everyone calls the Ridge, carries the oldest vines Teodor Brasa owns. In harvest week the pickers sleep in a long barracks halfway up, beside the cart track, and until the light fails the trailers grind down that track to the press house by the river.\n\nIlie Brasa, Teodor's son, was thirty-four and had run the picking for six seasons. In a black notebook he kept in his jacket he wrote down each evening how many crates had come off each terrace, and after supper he walked up alone to count the full crates stacked on the Ridge for the morning trailer. On the Thursday of harvest week he passed the barracks at a quarter to nine. Florica Nistor, on the porch steps with two other pickers, said goodnight, and he lifted a hand without stopping.\n\nAt about half past nine Florica saw a lantern go up the cart track. It was a man, she said, from the walk, but he was beyond the porch light and she did not see his face. Twenty minutes later the lantern came back down. The pickers sat out until after eleven in the warm night, and no one else passed them either way.\n\nTeodor was not on the estate that night. He had crossed the river at eight for Ana Pruteanu's name-day on the south bank and stayed at the table until past midnight; a dozen guests saw him there, and the Pruteanus' son drove him home.\n\nIlie did not come down. His wife, Dana, woke at five to find his side of the bed cold. It was one of the first pickers up the slope who found him, on the stone bin-path at the foot of the Ridge wall, a drop of a little over four metres. His jacket was buttoned. The black notebook was not in it.\n\nSergeant Emil Dobre came up from Valea with the district doctor before seven. The doctor put the death between nine and eleven. Most of the injuries were what a fall onto stone would make. Behind the left ear there was a wound, narrow and curved like a fingernail paring, and the doctor measured it twice and wrote the figures in his book.\n\nTwo men had no one to vouch for them. Augustin Roman, the foreman, who weighed every trailer at the press house and called out the weights, said he had gone to bed by nine in the foreman's house. Radu Brasa, Teodor's nephew, who wrote those weights into the weigh book, said he had been alone in the press house that evening, washing down the press. He said he had not seen Ilie after supper.\n\nOne of the pickers, a quiet young man from the hill villages called Sandu, who had worked the Ridge rows all week, was gone from the barracks before dawn on Friday. His blanket was folded on his bunk, and his week's wages were still in the envelope in the press-house drawer.\n\nDana told the sergeant what Ilie had said at supper. For a week he had set his notebook beside the weigh book, and the Ridge was coming up short: four or five hundred kilos a day fewer weighed than he had counted on the terrace. He thought the difference was going down the river road at night, and he meant to take both books to his father in the morning. That, Dana said, was why he was dead.\n\nTeodor said there had been no short weight. The extra Ridge fruit had gone to the bottling plant at Valea by his own arrangement, for cash he did not want in the books, and Ilie had known it from the first trailer. What Ilie had meant to tell the men that week was that the estate would be sold after the harvest, and the buyers would bring their own foreman and cellarman. Augustin would lose the foreman's house; Radu would lose the press house he had been promised as a boy. That, Teodor said, was what had got Ilie killed.\n\nDobre walked the slope that afternoon. There are other ways onto the Ridge than the cart track. On the west, a stone stair climbs from the river through the Costin family's rows and comes over the boundary wall a few metres from the Ridge steps. On the east, an old water channel, dry since the pumps were put in, runs straight down the terraces to the river road, so steep that a man has to climb it on hands and feet. Neither can be seen from the barracks porch.\n\nOn Sunday Dana went up to the Ridge alone. A hand's width from where Ilie had gone over, one coping stone sat crooked, and pushed deep into the gap behind it was the black notebook. Its last four pages had been torn out.\n\nDobre came back on Monday, and again the week after. He sat in the press house with Augustin and then with Radu, one at a time, with the weigh book open on the table between them, and each time he drove back down to Valea alone.\n\nIn November the inquest recorded that Ilie Brasa had been unlawfully killed, and that winter Teodor had the old vines on the Ridge grubbed out. The terrace has stood bare since.",
+      "slot_status": {
+        "culprit": "hole",
+        "motive": "contradiction",
+        "method": "hole",
+        "whereabouts": "stated",
+        "object": "stated",
+        "access": "hole",
+        "sighting": "hole",
+        "outcome": "stated"
+      },
+      "holes": {
+        "access": {
+          "open_candidates": [
+            "climbed the old dry water channel at the east end from the river road",
+            "came up the stone stair from the river through the Costin rows on the west",
+            "(L2+) walked up the cart track as the man with the lantern"
+          ]
+        },
+        "sighting": {
+          "open_candidates": [
+            "Radu Brasa (alone in the press house, unaccounted for)",
+            "Augustin Roman (the killer, if he used the cart track)",
+            "some other estate hand or picker"
+          ]
+        },
+        "method": {
+          "open_candidates": [
+            "struck behind the ear with the iron post-tamper, then rolled off the wall",
+            "struck with a stone or other curved-edged object, then pushed",
+            "pushed from the wall and struck his head on the coping or a crate edge as he fell"
+          ]
+        },
+        "culprit": {
+          "open_candidates": [
+            "Augustin Roman, the foreman",
+            "Radu Brasa, Teodor's nephew",
+            "(red herring) Sandu, the picker who vanished"
+          ]
+        }
+      },
+      "contradictions": {
+        "motive": {
+          "version_a": "Ilie had found the Ridge fruit being short-weighed and sold off down the river road at night, and was going to show his father the books (Dana Brasa)",
+          "version_b": "There was no theft: the extra fruit went to Valea by Teodor's own arrangement, which Ilie knew; the issue was Ilie's news that the estate would be sold and the foreman/cellarman replaced (Teodor Brasa)"
+        }
+      },
+      "red_herrings": [
+        "Sandu, a picker who vanished from the barracks before dawn on Friday leaving his wages unclaimed"
+      ]
+    },
+    "L4": {
+      "text": "SERGEANT E. DOBRE, NOTEBOOK. FRIDAY.\nBrasa, Ilie, 34. Stone bin-path at foot of the Ridge wall. Drop 4.2 m. Found by pickers soon after first light. Doctor: dead between 9 and 11 last night. Fall injuries. Wound behind L ear, narrow, curved. Doctor measured it twice.\nT. Brasa not at supper Thurs. (Dana). His car in the yard all night (Dana). In the big house again about one (R. Brasa heard the door).\nWays onto the Ridge: cart track past the barracks. Stone stair from the river through Costin rows, west, over the boundary wall near the Ridge steps. Old water channel, dry, east end, straight down to the river road; hands and feet. Last two not visible from barracks porch.\n\nThe Brasa terraces climb the north bank of the Sarna in eleven steps of dry-stone wall, and the highest of them, which everyone on the estate calls the Ridge, carries the oldest vines Teodor Brasa owns. Across the water the Pruteanu vines face them from the south bank. In harvest week the whole slope smells of crushed fruit and diesel, and until the light fails the trailers grind down the cart track to the press house by the river.\n\nFLORICA NISTOR, PICKER. SATURDAY.\n“Ilie went by at a quarter to nine. I said goodnight and he put his hand up, he didn't stop. He always went up there after supper, to count the crates. Then about half past nine a lantern went up the track. A man — you can tell from the walk. He was past the light, so no face. Twenty minutes and it came down again. We sat out till after eleven, it was warm. Nobody else, not up, not down.”\n\nDana woke at five and found his side of the bed cold. By the time she reached the barracks the first pickers were already climbing, and it was one of them who called down from the Ridge.\n\nDANA BRASA. STATEMENT.\n“It wasn't in his jacket, the notebook. I went through the pockets myself before they carried him down. He'd had it at supper, with the weigh book from the press house beside it. For a week he'd been setting the two against each other, and the Ridge was coming up short, four or five hundred kilos a day fewer in the weigh book than the crates he'd counted on the terrace. He thought the difference was going down the river road at night. He was going to take both books to his father in the morning. That's why he's dead.”\n“On Sunday I went up by myself. There's a stone in the coping that sat crooked, just along from where he went over. It was behind that, pushed right in. The last four pages were torn out.”\n\nAugustin Roman, the foreman, weighs every trailer at the press house and calls out the weights. He said he was in bed in the foreman's house by nine. Radu Brasa, Teodor's nephew, writes the weights into the weigh book. He said he had been alone in the press house, washing down the press, and had not seen Ilie after supper.\n\nPROPERTY RECEIVED FROM THE DECEASED, FRIDAY.\n1 pocket knife, horn handle. 1 handkerchief. 1 notebook, black oilcloth cover, from inside left pocket of jacket, all pages present. Released to T. Brasa, father, same day. — E.D.\n\nTEODOR BRASA. STATEMENT.\n“There was no short weight. The extra fruit from the Ridge went to the bottling plant at Valea because I sent it there. I needed the cash and I didn't want it in the books. Ilie knew from the first trailer. What he meant to tell them this week was that I'm selling, after the harvest. The buyers bring their own foreman, their own cellarman. Augustin loses the house. Radu loses the press house. I'd promised it him when he was a boy. That's what got Ilie killed.”\n\nOn Friday, before dawn, one of the pickers, a quiet young man from the hill villages called Sandu, who had worked the Ridge rows all week, was gone from the barracks. His blanket was folded on his bunk. His week's wages were still in the envelope in the press-house drawer.\n\nThursday, supper. Ilie ate standing, with the two books open on the dresser, and went out with his jacket over his shoulder. Dana heard the yard gate.\n\nDOBRE, NOTEBOOK. SUNDAY.\nRidge gatepost: string of blue glass beads, tied on with red thread. Not there Thurs. noon (pickers). Dana: not hers. T.B.: never seen them. F. Nistor crossed herself and would not touch them.\n\nThe harvest went on. On the last day the trailers went down to the press house until the light failed, and the crates from the Ridge went down with them, and Dobre's car stood a long time at the bottom of the cart track with its engine off.",
+      "slot_status": {
+        "culprit": "hole",
+        "motive": "contradiction",
+        "method": "hole",
+        "whereabouts": "hole",
+        "object": "contradiction",
+        "access": "hole",
+        "sighting": "hole",
+        "outcome": "hole"
+      },
+      "holes": {
+        "access": {
+          "open_candidates": [
+            "climbed the old dry water channel at the east end from the river road",
+            "came up the stone stair from the river through the Costin rows on the west",
+            "(L2+) walked up the cart track as the man with the lantern"
+          ]
+        },
+        "sighting": {
+          "open_candidates": [
+            "Radu Brasa (alone in the press house, unaccounted for)",
+            "Augustin Roman (the killer, if he used the cart track)",
+            "some other estate hand or picker"
+          ]
+        },
+        "method": {
+          "open_candidates": [
+            "struck behind the ear with the iron post-tamper, then rolled off the wall",
+            "struck with a stone or other curved-edged object, then pushed",
+            "pushed from the wall and struck his head on the coping or a crate edge as he fell"
+          ]
+        },
+        "whereabouts": {
+          "open_candidates": [
+            "across the river at the Pruteanu farm",
+            "in the press house or elsewhere on the estate",
+            "up on the Ridge",
+            "somewhere off the estate on foot (car stayed in the yard)"
+          ]
+        },
+        "culprit": {
+          "open_candidates": [
+            "Augustin Roman, the foreman",
+            "Radu Brasa, Teodor's nephew",
+            "(red herring) Sandu, the picker who vanished"
+          ]
+        },
+        "outcome": {
+          "open_candidates": [
+            "unresolved: no arrest, no inquest finding given",
+            "an arrest could still follow",
+            "the death could be recorded as an accident"
+          ]
+        }
+      },
+      "contradictions": {
+        "motive": {
+          "version_a": "Ilie had found the Ridge fruit being short-weighed and sold off down the river road at night, and was going to show his father the books (Dana Brasa)",
+          "version_b": "There was no theft: the extra fruit went to Valea by Teodor's own arrangement, which Ilie knew; the issue was Ilie's news that the estate would be sold and the foreman/cellarman replaced (Teodor Brasa)"
+        },
+        "object": {
+          "version_a": "Missing from his jacket; found Sunday pushed into the Ridge wall coping, last four pages torn out (Dana Brasa)",
+          "version_b": "Recovered from inside left jacket pocket, all pages present, released to Teodor on Friday (Dobre's property list)"
+        }
+      },
+      "red_herrings": [
+        "Sandu, a picker who vanished from the barracks before dawn on Friday leaving his wages unclaimed",
+        "A string of blue glass beads tied with red thread to the Ridge gatepost, claimed by no one"
+      ]
+    }
+  }
+}

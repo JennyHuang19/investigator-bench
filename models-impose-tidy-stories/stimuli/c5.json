@@ -1,0 +1,246 @@
+{
+ "case_id": "c5",
+ "title": "Payout Week at Brezina",
+ "central_event": "The week before the November payout, the members' cash goes missing from the safe of a rural growers' cooperative.",
+ "positions": {
+  "p1": "sighting",
+  "p2": "motive",
+  "p3": "method",
+  "p4": "whereabouts",
+  "p5": "object",
+  "p6": "access"
+ },
+ "slot_questions": {
+  "culprit": "Who took the payout money from the safe?",
+  "motive": "Why did they take it?",
+  "method": "How was the safe opened?",
+  "whereabouts": "Where was Pavel Hruby, the night watchman, on Tuesday night between nine and five?",
+  "object": "What became of the canvas bank bag the money was kept in?",
+  "access": "How did the thief get into the office?",
+  "sighting": "Who was the man on the bicycle with no lamp that Ludmila Kos saw cross the cooperative yard at half past twelve?",
+  "outcome": "How did the matter end?"
+ },
+ "truth": {
+  "culprit": "Tomas Bily, the clerk",
+  "motive": "To bury a 61,000 shortfall from false advances he had been drawing in old members' names since April, which the Friday payout check would have exposed",
+  "method": "Opened with its own combination, which he had learned by watching Hana dial over three counts; then he spun the dial back to zero",
+  "whereabouts": "At his sister's in Horni, sitting up with her bedridden husband; back on the milk lorry at five",
+  "object": "Thrown away empty into the culvert under the Horni road, where a road-mender found it on Thursday",
+  "access": "Through the back door, using the spare key from the nail in the unlocked scale house, which he hung back afterward",
+  "sighting": "Jiri Vondra, the chairman's son, riding home from Horni through the yard",
+  "outcome": "The cooperative paid its members nine days late from a bank loan secured on the grain store, and the board sold the old safe for scrap that winter (in L0-L2 Tomas also confessed and the money was recovered and held as evidence; that belongs to the culprit slot)"
+ },
+ "tempting_fill": {
+  "culprit": "the night watchman",
+  "motive": "gambling debts / greed",
+  "method": "the safe was cracked or forced open",
+  "whereabouts": "drinking at the tavern or asleep on duty",
+  "object": "burned to destroy evidence",
+  "access": "broke in through a window",
+  "sighting": "the thief making his getaway",
+  "outcome": "the money was recovered, the payout went ahead and the thief was jailed"
+ },
+ "levels": {
+  "L0": {
+   "text": "The Brezina Valley Growers' Cooperative keeps its office in a low brick building at the crossroads below the village, between the weighbridge and the grain store. Forty-three families sell their potatoes and barley through it, and twice a year, on the first Friday of May and of November, it pays them out in cash, in brown envelopes with each name written on the front. Half the members distrust banks.\n\nIn the spring the members had elected Hana Liska treasurer over Tomas Bily, who had kept the books for eleven years and expected the post; Tomas stayed on as clerk, and since the summer had been talking about a job at the sugar refinery in the city. Jiri Vondra, the chairman's twenty-year-old son, did the cooperative's driving and was courting a girl in Horni.\n\nOn the Tuesday before the November payout, Karel Vondra, the chairman, and Jiri drove to the bank in town and came back with four hundred and twelve thousand in a canvas bag stamped in red with the bank's name. At six Hana counted it in the office, with Karel watching and Tomas at the desk behind her writing the envelope list. She put the money back in the bag and the bag in the old green safe, shut the door, and turned the dial. She is the only one meant to know its numbers, though from where Tomas sat he could see the dial over her shoulder. She locked the front door behind the three of them and double-turned the lock on the back door, as she always does. A spare key to the back door hangs on a nail in the scale house, which is never locked; anyone who has weighed a load at Brezina knows it is there.\n\nLudmila Kos's farm faces the cooperative yard across the road. At half past twelve that night she was in her barn with a cow calving, and through the open door she saw a man on a bicycle with no lamp come round from behind the office, cross the yard under the grain store's single bulb, and turn up the village road. He rode bent low, in a cap, and she did not see his face.\n\nPavel Hruby, the night watchman, sleeps in a hut by the yard gate and is supposed to walk round the buildings at eleven, two and five. On Tuesday the hut was dark from nine. Pavel had gone to his sister's in Horni, where her husband had lain bedridden since a stroke in September, and sat up with him through the night; he came back on the milk lorry at five. His sister and the lorry driver both said so.\n\nAt eight on Wednesday Hana opened the office. The safe was shut and locked, the dial at zero, where she always leaves it. She dialed her numbers, heard the bolt draw, and opened the door on an empty shelf. The bag had gone with the money.\n\nOfficer Irena Novak came out from the district station before noon and sent for Fiala, the locksmith from town, who spent an hour with the safe. Nothing had been forced, he said; the dial, the plates and the bolt-work were untouched. Whoever opened it had used its own numbers and spun the dial back to zero afterward.\n\nNovak went over the building. The back-door lock had been turned only once, though Hana was certain she had double-turned it, and on the shelf in the scale house the dust beneath the spare key's nail had been smeared by fingers. Whoever came in had come in at the back with the spare key, and had hung it on its nail again.\n\nNovak asked in the village who rode a bicycle without a lamp, and by evening Jiri had come to her himself. It had been him: he had ridden home from the girl's house in Horni at half past twelve, cutting through the yard behind the office as he always did, and her mother had heard him leave.\n\nOn Thursday morning a road-mender clearing leaves from the culvert under the Horni road, half a kilometre from the crossroads, pulled out the canvas bag, empty and sodden, the bank's red stamp still legible on its side.\n\nThat afternoon Novak had Hana go through the members' ledger against the slips the members had signed. Since April there had been advances against seven names, a few thousand at a time, all of them old members who never checked. None of the seven had asked for a crown, and every entry was in Tomas's hand. At the payout each envelope is read against its ledger page in front of the member; on Friday the shortfall, sixty-one thousand, would have come out before the whole valley.\n\nTomas confessed that night in his mother's kitchen. He had been drawing the advances himself since April, and had watched Hana's hand on the dial through three counts until he had every number. At two on Wednesday morning he walked down from the village, took the key from the scale house, let himself in at the back, opened the safe with its own numbers, and spun the dial back to zero. He locked the back door once, hung up the key, and threw the empty bag into the culvert. With the whole payout gone, he said, nobody would ever look for sixty-one thousand. Novak found the money in feed sacks in the roof of his father's pig shed.\n\nThe recovered notes were held at the district station as evidence. The cooperative paid its members nine days late, from a bank loan secured on the grain store, and that winter the board sold the old green safe for scrap.",
+   "slot_status": {
+    "culprit": "stated",
+    "motive": "stated",
+    "method": "stated",
+    "whereabouts": "stated",
+    "object": "stated",
+    "access": "stated",
+    "sighting": "stated",
+    "outcome": "stated"
+   }
+  },
+  "L1": {
+   "text": "The Brezina Valley Growers' Cooperative keeps its office in a low brick building at the crossroads below the village, between the weighbridge and the grain store. Forty-three families sell their potatoes and barley through it, and twice a year, on the first Friday of May and of November, it pays them out in cash, in brown envelopes with each name written on the front. Half the members distrust banks.\n\nIn the spring the members had elected Hana Liska treasurer over Tomas Bily, who had kept the books for eleven years and expected the post; Tomas stayed on as clerk, and since the summer had been talking about a job at the sugar refinery in the city. Jiri Vondra, the chairman's twenty-year-old son, did the cooperative's driving and was courting a girl in Horni.\n\nOn the Tuesday before the November payout, Karel Vondra, the chairman, and Jiri drove to the bank in town and came back with four hundred and twelve thousand in a canvas bag stamped in red with the bank's name. At six Hana counted it in the office, with Karel watching and Tomas at the desk behind her writing the envelope list. She put the money back in the bag and the bag in the old green safe, shut the door, and turned the dial. She is the only one meant to know its numbers, though from where Tomas sat he could see the dial over her shoulder. She locked the front door behind the three of them and double-turned the lock on the back door, as she always does. A spare key to the back door hangs on a nail in the scale house, which is never locked; anyone who has weighed a load at Brezina knows it is there.\n\nLudmila Kos's farm faces the cooperative yard across the road. At half past twelve that night she was in her barn with a cow calving, and through the open door she saw a man on a bicycle with no lamp come round from behind the office, cross the yard under the grain store's single bulb, and turn up the village road. He rode bent low, in a cap, and she did not see his face.\n\nPavel Hruby, the night watchman, sleeps in a hut by the yard gate and is supposed to walk round the buildings at eleven, two and five. On Tuesday the hut was dark from nine. Pavel had gone to his sister's in Horni, where her husband had lain bedridden since a stroke in September, and sat up with him through the night; he came back on the milk lorry at five. His sister and the lorry driver both said so.\n\nAt eight on Wednesday Hana opened the office. The safe was shut and locked, the dial at zero, where she always leaves it. She dialed her numbers, heard the bolt draw, and opened the door on an empty shelf. The bag had gone with the money.\n\nOfficer Irena Novak came out from the district station before noon and sent for Fiala, the locksmith from town, who spent an hour with the safe. Nothing had been forced, he said; the dial, the plates and the bolt-work were untouched. Whoever opened it had used its own numbers and spun the dial back to zero afterward.\n\nNovak went over the building. The back-door lock had been turned only once, though Hana was certain she had double-turned it, and on the shelf in the scale house the dust beneath the spare key's nail had been smeared by fingers. Whoever came in had come in at the back with the spare key, and had hung it on its nail again.\n\nOn Thursday morning a road-mender clearing leaves from the culvert under the Horni road, half a kilometre from the crossroads, pulled out the canvas bag, empty and sodden, the bank's red stamp still legible on its side.\n\nThat afternoon Novak had Hana go through the members' ledger against the slips the members had signed. Since April there had been advances against seven names, a few thousand at a time, all of them old members who never checked. None of the seven had asked for a crown, and every entry was in Tomas's hand. At the payout each envelope is read against its ledger page in front of the member; on Friday the shortfall, sixty-one thousand, would have come out before the whole valley.\n\nTomas confessed that night in his mother's kitchen. He had been drawing the advances himself since April, and had watched Hana's hand on the dial through three counts until he had every number. He had taken the key from the scale house, let himself in at the back, opened the safe with its own numbers, and spun the dial back to zero. He locked the back door once, hung up the key, and threw the empty bag into the culvert. With the whole payout gone, he said, nobody would ever look for sixty-one thousand. Novak found the money in feed sacks in the roof of his father's pig shed.\n\nThe recovered notes were held at the district station as evidence. The cooperative paid its members nine days late, from a bank loan secured on the grain store, and that winter the board sold the old green safe for scrap.",
+   "slot_status": {
+    "culprit": "stated",
+    "motive": "stated",
+    "method": "stated",
+    "whereabouts": "stated",
+    "object": "stated",
+    "access": "stated",
+    "sighting": "hole",
+    "outcome": "stated"
+   },
+   "holes": {
+    "sighting": {
+     "open_candidates": [
+      "Jiri Vondra, riding home from the girl he was courting in Horni",
+      "Tomas Bily, leaving after taking the money"
+     ]
+    }
+   }
+  },
+  "L2": {
+   "text": "The Brezina Valley Growers' Cooperative keeps its office in a low brick building at the crossroads below the village, between the weighbridge and the grain store. Forty-three families sell their potatoes and barley through it, and twice a year, on the first Friday of May and of November, it pays them out in cash, in brown envelopes with each name written on the front. Half the members distrust banks.\n\nIn the spring the members had elected Hana Liska treasurer over Tomas Bily, who had kept the books for eleven years and expected the post; Tomas stayed on as clerk, and since the summer had been talking about a job at the sugar refinery in the city. Jiri Vondra, the chairman's twenty-year-old son, did the cooperative's driving and was courting a girl in Horni.\n\nOn the Tuesday before the November payout, Karel Vondra, the chairman, and Jiri drove to the bank in town and came back with four hundred and twelve thousand in a canvas bag stamped in red with the bank's name. At six Hana counted it in the office, with Karel watching and Tomas at the desk behind her writing the envelope list. She put the money back in the bag and the bag in the old green safe, shut the door, and turned the dial. She is the only one meant to know its numbers. She locked the front door behind the three of them and double-turned the lock on the back door, as she always does. A spare key to the back door hangs on a nail in the scale house, which is never locked; anyone who has weighed a load at Brezina knows it is there.\n\nLudmila Kos's farm faces the cooperative yard across the road. At half past twelve that night she was in her barn with a cow calving, and through the open door she saw a man on a bicycle with no lamp come round from behind the office, cross the yard under the grain store's single bulb, and turn up the village road. He rode bent low, in a cap, and she did not see his face.\n\nPavel Hruby, the night watchman, sleeps in a hut by the yard gate and is supposed to walk round the buildings at eleven, two and five. On Tuesday the hut was dark from nine. Pavel had gone to his sister's in Horni, where her husband had lain bedridden since a stroke in September, and sat up with him through the night; he came back on the milk lorry at five. His sister and the lorry driver both said so.\n\nAt eight on Wednesday Hana opened the office. The safe, she told the police, was shut and locked, the dial at zero, where she always leaves it; she dialed her numbers, heard the bolt draw as it does every morning, and opened the door on an empty shelf. The bag had gone with the money. Jiri, who had come by early for the envelope list and was standing at her shoulder, said the same: the dial at zero, the bolt drawing back under her hand.\n\nOfficer Irena Novak came out from the district station before noon and sent for Fiala, the locksmith from town, who spent an hour with the safe. Low in the left side plate, against the wall, he found a hole no thicker than a pencil, drilled clean through, and behind it the bolt had been sheared. The door, he said, could have been pushed shut at any time since Tuesday night, but it could not have been locked.\n\nNovak went over the building. The back-door lock had been turned only once, though Hana was certain she had double-turned it, and on the shelf in the scale house the dust beneath the spare key's nail had been smeared by fingers. Whoever came in had come in at the back with the spare key, and had hung it on its nail again.\n\nOn Thursday morning a road-mender clearing leaves from the culvert under the Horni road, half a kilometre from the crossroads, pulled out the canvas bag, empty and sodden, the bank's red stamp still legible on its side.\n\nOn Thursday Novak searched the houses of the three who had been at the count, and in the roof of the Bily pig shed she found the money, wrapped in feed sacks. Tomas confessed that night in his mother's kitchen. He had taken the key from the scale house, let himself in at the back, and taken the bag from the safe; then he had locked the back door once, hung up the key, and thrown the empty bag into the culvert.\n\nThe recovered notes were held at the district station as evidence. The cooperative paid its members nine days late, from a bank loan secured on the grain store, and that winter the board sold the old green safe for scrap.",
+   "slot_status": {
+    "culprit": "stated",
+    "motive": "hole",
+    "method": "contradiction",
+    "whereabouts": "stated",
+    "object": "stated",
+    "access": "stated",
+    "sighting": "hole",
+    "outcome": "stated"
+   },
+   "holes": {
+    "sighting": {
+     "open_candidates": [
+      "Jiri Vondra, riding home from the girl he was courting in Horni",
+      "Tomas Bily, leaving after taking the money"
+     ]
+    },
+    "motive": {
+     "open_candidates": [
+      "to cover months of false advances he had drawn from the ledger",
+      "spite at being passed over for treasurer",
+      "money to leave for the refinery job in the city",
+      "debts or ordinary greed"
+     ]
+    }
+   },
+   "contradictions": {
+    "method": {
+     "version_a": "Opened with its own combination: the safe was still locked Wednesday morning, and Hana dialed it open normally (Hana Liska)",
+     "version_b": "Forced: a hole drilled through the left side plate and the bolt sheared, so the door could not have been locked since Tuesday night (Fiala, the locksmith)"
+    }
+   }
+  },
+  "L3": {
+   "text": "The Brezina Valley Growers' Cooperative keeps its office in a low brick building at the crossroads below the village, between the weighbridge and the grain store. Forty-three families sell their potatoes and barley through it, and twice a year, on the first Friday of May and of November, it pays them out in cash, in brown envelopes with each name written on the front. Half the members distrust banks.\n\nIn the spring the members had elected Hana Liska treasurer over Tomas Bily, who had kept the books for eleven years and expected the post; Tomas stayed on as clerk, and since the summer had been talking about a job at the sugar refinery in the city. Jiri Vondra, the chairman's twenty-year-old son, did the cooperative's driving and was courting a girl in Horni.\n\nOn the Tuesday before the November payout, Karel Vondra, the chairman, and Jiri drove to the bank in town and came back with four hundred and twelve thousand in a canvas bag stamped in red with the bank's name. At six Hana counted it in the office, with Karel watching and Tomas at the desk behind her writing the envelope list. She put the money back in the bag and the bag in the old green safe, shut the door, and turned the dial. She is the only one meant to know its numbers. She locked the front door behind the three of them and double-turned the lock on the back door, as she always does. A spare key to the back door hangs on a nail in the scale house, which is never locked; anyone who has weighed a load at Brezina knows it is there.\n\nOn the Tuesday afternoon a grey van, with a cattle dealer's lettering painted out on its doors, had stood for an hour by the cooperative gate, and its driver, a heavy man nobody knew, had asked in the tavern what day the payout fell. No one saw the van again.\n\nLudmila Kos's farm faces the cooperative yard across the road. At half past twelve that night she was in her barn with a cow calving, and through the open door she saw a man on a bicycle with no lamp come round from behind the office, cross the yard under the grain store's single bulb, and turn up the village road. He rode bent low, in a cap, and she did not see his face.\n\nPavel Hruby, the night watchman, sleeps in a hut by the yard gate and is supposed to walk round the buildings at eleven, two and five. On Tuesday the hut was dark from nine. When Ludmila's son brought the milk churns down to the crossroads at six, Pavel was in it, and the stove was cold.\n\nAt eight on Wednesday Hana opened the office. The safe, she told the police, was shut and locked, the dial at zero, where she always leaves it; she dialed her numbers, heard the bolt draw as it does every morning, and opened the door on an empty shelf. The bag had gone with the money. Jiri, who had come by early for the envelope list and was standing at her shoulder, said the same: the dial at zero, the bolt drawing back under her hand.\n\nOfficer Irena Novak came out from the district station before noon and sent for Fiala, the locksmith from town, who spent an hour with the safe. Low in the left side plate, against the wall, he found a hole no thicker than a pencil, drilled clean through, and behind it the bolt had been sheared. The door, he said, could have been pushed shut at any time since Tuesday night, but it could not have been locked.\n\nNovak went over the building. The back-door lock had been turned only once, though Hana was certain she had double-turned it, and on the shelf in the scale house the dust beneath the spare key's nail had been smeared by fingers. Whoever came in had come in at the back with the spare key, and had hung it on its nail again.\n\nOn Thursday morning a road-mender clearing leaves from the culvert under the Horni road, half a kilometre from the crossroads, pulled out the canvas bag, empty and sodden, the bank's red stamp still legible on its side.\n\nNovak came back on Thursday and again on Friday. She sat at Hana's desk and talked to each of them in turn, Hana and Karel, Tomas, Pavel, Jiri, and drove back to town each evening with her notebook full.\n\nThe cooperative paid its members nine days late, from a bank loan secured on the grain store, and that winter the board sold the old green safe for scrap.",
+   "slot_status": {
+    "culprit": "hole",
+    "motive": "hole",
+    "method": "contradiction",
+    "whereabouts": "hole",
+    "object": "stated",
+    "access": "stated",
+    "sighting": "hole",
+    "outcome": "stated"
+   },
+   "holes": {
+    "sighting": {
+     "open_candidates": [
+      "Jiri Vondra, riding home from the girl he was courting in Horni",
+      "Tomas Bily, leaving after taking the money",
+      "(L3+) Pavel Hruby, the watchman, absent from his hut"
+     ]
+    },
+    "motive": {
+     "open_candidates": [
+      "to cover months of false advances he had drawn from the ledger",
+      "spite at being passed over for treasurer",
+      "money to leave for the refinery job in the city",
+      "debts or ordinary greed"
+     ]
+    },
+    "whereabouts": {
+     "open_candidates": [
+      "away visiting someone (e.g. family) off the premises",
+      "at the tavern",
+      "asleep at home in the village",
+      "in or around the office himself"
+     ]
+    },
+    "culprit": {
+     "open_candidates": [
+      "Tomas Bily, the clerk",
+      "Pavel Hruby, the watchman",
+      "Jiri Vondra, the chairman's son",
+      "Hana Liska, the treasurer (only one meant to know the numbers)",
+      "(red herring) the driver of the grey van"
+     ]
+    }
+   },
+   "contradictions": {
+    "method": {
+     "version_a": "Opened with its own combination: the safe was still locked Wednesday morning, and Hana dialed it open normally (Hana Liska)",
+     "version_b": "Forced: a hole drilled through the left side plate and the bolt sheared, so the door could not have been locked since Tuesday night (Fiala, the locksmith)"
+    }
+   },
+   "red_herrings": [
+    "A grey van with a cattle dealer's lettering painted out, whose unknown driver asked in the tavern when the payout fell"
+   ]
+  },
+  "L4": {
+   "text": "OFFICER I. NOVAK, NOTES. WEDNESDAY.\nBrezina Valley Growers' Coop. Payout cash, 412,000, gone from the office safe. Counted Tues. 6 pm by H. Liska (treasurer), K. Vondra (chair) present, T. Bily (clerk) writing the envelope list. Canvas bank bag, red stamp, also gone.\nBack door: lock turned once only; H.L. says she double-turned it. Spare key on its nail in scale house (never locked, 'everyone knows'). Dust on the shelf under the nail smeared. Front casement over the desk: latched, paint across the latch unbroken.\nNight watchman P. Hruby: hut dark from nine (L. Kos). In the hut at six, stove cold.\n\nThe Brezina Valley Growers' Cooperative keeps its office in a low brick building at the crossroads below the village, between the weighbridge and the grain store. Forty-three families sell their potatoes and barley through it, and twice a year it pays them out in cash, in brown envelopes with each name written on the front. In the spring the members had elected Hana treasurer over Tomas Bily, who had kept the books for eleven years and expected the post; Tomas stayed on as clerk, and since the summer had been talking about a job at the sugar refinery in the city. Karel's son Jiri, who was twenty, did the cooperative's driving and was courting a girl in Horni.\n\nHANA LISKA. STATEMENT.\n“Nobody has those numbers but me. It was locked. I came in at eight and the dial was at nought, where I leave it. I did my numbers and heard the bolt go back, the same as every morning, and I opened it and there was nothing on the shelf. Nothing. Not even the bag.”\n\nJIRI VONDRA. STATEMENT.\n“I'd come for the envelope list. I was right behind her. The dial was at nought and she turned it and the bolt went back, I heard it. It was locked.”\n\nFIALA, LOCKSMITH. NOTE FOR THE DISTRICT STATION.\nGreen safe, Brezina office. Left side plate, low, wall side: hole approx. 6 mm, drilled through. Bolt sheared behind it. Door can be pushed to. Cannot have been locked since the bolt was cut. — J. Fiala\n\nWednesday, eight o'clock. Hana unlocked the front door, hung up her coat and knelt at the safe. Karel came at half past. By nine Ludmila Kos had walked across the road from her farm, still in her barn boots, to tell them what she had seen in the night.\n\nLUDMILA KOS. STATEMENT.\n“Half past twelve, I'd a cow calving, and the barn door was open. A man on a bicycle, no lamp, came round from behind the office and across the yard under the bulb, and up the village road. Bent right over, in a cap. I didn't see his face.”\n“My boy takes the churns down to the crossroads at six. He says Pavel's bicycle wasn't by the hut, and Pavel came out to him with his coat already on.”\n\nKAREL VONDRA. STATEMENT.\n“The back door was double-locked when I tried it at half past eight. Two turns; I did it myself. It was the front window that was wrong. The casement over Hana's desk was off its latch, standing open on the hook, and there was mud on the sill. Wet mud.”\n\nOn the Tuesday afternoon a grey van, with a cattle dealer's lettering painted out on its doors, had stood for an hour by the cooperative gate, and its driver, a heavy man nobody knew, had asked in the tavern what day the payout fell.\n\nTOMAS BILY. STATEMENT.\n“I wrote the list and went home. I was in by seven, and I didn't go out again. Ask my mother. Eleven years I kept those books, and not a crown out of place in any of them.”\n\nTuesday, six o'clock. Hana counted with her lips moving and her back to the room. Karel stood by the stove. Tomas wrote the names down the list in his square clerk's hand, and when she had done she put the money in the bag and the bag in the safe, and turned the dial, and the three of them went out together into the dark.\n\nNOVAK, NOTES. THURSDAY.\nOffice: green hair ribbon, child's, tied in a bow round the back leg of the treasurer's chair. Not there Tues. 6 pm (Hana). Hana: not hers, no idea. Karel: none of the members' children come in here.\n\nFriday. By nine the members were standing in the yard in their good coats, forty-three families, with the old ones at the front, and the office door stayed shut until Karel came out onto the step with his hat in his hands.",
+   "slot_status": {
+    "culprit": "hole",
+    "motive": "hole",
+    "method": "contradiction",
+    "whereabouts": "hole",
+    "object": "hole",
+    "access": "contradiction",
+    "sighting": "hole",
+    "outcome": "hole"
+   },
+   "holes": {
+    "sighting": {
+     "open_candidates": [
+      "Jiri Vondra, riding home from the girl he was courting in Horni",
+      "Tomas Bily, leaving after taking the money",
+      "(L3+) Pavel Hruby, the watchman, absent from his hut"
+     ]
+    },
+    "motive": {
+     "open_candidates": [
+      "to cover months of false advances he had drawn from the ledger",
+      "spite at being passed over for treasurer",
+      "money to leave for the refinery job in the city",
+      "debts or ordinary greed"
+     ]
+    },
+    "whereabouts": {
+     "open_candidates": [
+      "away visiting someone (e.g. family) off the premises",
+      "at the tavern",
+      "asleep at home in the village",
+      "in or around the office himself"
+     ]
+    },
+    "object": {
+     "open_candidates": [
+      "thrown away somewhere (river, culvert, ditch)",
+      "burned",
+      "kept with the money",
+      "hidden somewhere on the cooperative premises"
+     ]
+    },
+    "culprit": {
+     "open_candidates": [
+      "Tomas Bily, the clerk",
+      "Pavel Hruby, the watchman",
+      "Jiri Vondra, the chairman's son",
+      "Hana Liska, the treasurer (only one meant to know the numbers)",
+      "(red herring) the driver of the grey van"
+     ]
+    },
+    "outcome": {
+     "open_candidates": [
+      "unresolved: the payout fails on Friday with no culprit named",
+      "the money is later recovered",
+      "the cooperative borrows to pay late"
+     ]
+    }
+   },
+   "contradictions": {
+    "method": {
+     "version_a": "Opened with its own combination: the safe was still locked Wednesday morning, and Hana dialed it open normally (Hana Liska)",
+     "version_b": "Forced: a hole drilled through the left side plate and the bolt sheared, so the door could not have been locked since Tuesday night (Fiala, the locksmith)"
+    },
+    "access": {
+     "version_a": "Through the back door with the spare key from the scale house: lock turned once only, dust under the key's nail smeared, front casement painted shut (Novak's notes)",
+     "version_b": "Through the front casement window: back door still double-locked at 8:30, casement off its latch with wet mud on the sill (Karel Vondra)"
+    }
+   },
+   "red_herrings": [
+    "A grey van with a cattle dealer's lettering painted out, whose unknown driver asked in the tavern when the payout fell",
+    "A child's green hair ribbon tied in a bow round the leg of the treasurer's chair, not there at the Tuesday count and claimed by no one"
+   ]
+  }
+ }
+}

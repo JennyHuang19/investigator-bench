@@ -1,0 +1,241 @@
+{
+ "case_id": "c1",
+ "k": 1,
+ "title": "The Night Crossing",
+ "central_event": "A young deckhand vanishes from the overnight ferry Ondine in the middle of Lake Saskill, leaving only his cap hooked on the stern rail.",
+ "positions": {
+  "p1": "method",
+  "p2": "whereabouts",
+  "p3": "object",
+  "p4": "access",
+  "p5": "sighting",
+  "p6": "motive"
+ },
+ "slot_questions": {
+  "culprit": "Who carried out Danny Coyle's disappearance from the Ondine: did he act entirely alone, or did someone aboard arrange or help with it (and if so, who)?",
+  "motive": "Why was it done?",
+  "method": "Where aboard did Danny hide during the two searches, so that neither search found him?",
+  "whereabouts": "Where was the bosun, Karl Brandvold, between 1:50 a.m. and the alarm at about 2:35 a.m.?",
+  "object": "What became of Danny's phone?",
+  "access": "How did Danny get off the Ondine?",
+  "sighting": "Who was the figure in the hooded yellow slicker that Walter Dunmore saw going down the outside stair toward the car deck at about 2:10 a.m.?",
+  "outcome": "How did the matter end?"
+ },
+ "truth": {
+  "culprit": "Danny Coyle himself, acting alone.",
+  "motive": "He owed $11,000 to the Port Ennis bookmaker Leon Mattick, whose men had come to his mother's door; he wanted to be thought drowned so the debt would die with him and they would leave her alone.",
+  "method": "He hooked his cap over the stern rail to suggest a fall, then hid behind the coiled mooring hawsers in the bow rope locker through both searches.",
+  "whereabouts": "In the engine room with second engineer Ines Varga, clearing a choked bilge-pump strainer (engine log 1:46-2:38, both initials).",
+  "object": "It was found switched off, pushed into the toe of a spare boot in his locker, by Captain Ruusk, and sealed for the police.",
+  "access": "At Calder Harbor he put on a hard hat and orange vest from the deck store and walked down the vehicle ramp behind the linesmen and out the port gate.",
+  "sighting": "Esme Hollis, a passenger truck driver, going down in her yellow rain jacket to reset her refrigerated truck's alarm.",
+  "outcome": "Danny turned up alive at his aunt's house in Severn; the search was closed, the line dismissed him, and no charges were filed."
+ },
+ "tempting_fill": {
+  "culprit": "Karl Brandvold, the bosun he had quarrelled with.",
+  "motive": "Anger/grudge after the quarrel (or, if self-inflicted, despair).",
+  "method": "Pushed, fell or jumped overboard from the stern.",
+  "whereabouts": "On the after deck near the stern, or alone and unaccounted for.",
+  "object": "Went overboard with Danny / at the bottom of the lake.",
+  "access": "Over the side into the lake, or slipped off among foot passengers.",
+  "sighting": "Danny himself (or Karl).",
+  "outcome": "Danny presumed drowned; body never found."
+ },
+ "levels": {
+  "L0": {
+   "text": "The Ondine left Port Ennis at half past ten on a Tuesday night in late September with forty-one passengers, nineteen vehicles and a crew of eleven, bound across Lake Saskill for Calder Harbor, eight hours north. The lake was flat and black. By the time the harbor lights dropped behind, most of the passengers were asleep in the reclining seats of the forward lounge.\n\nDanny Coyle was twenty-three and in his second season as a deckhand. He had the job because Marta Lind, the ship's cook, had known his mother since they were girls and had talked the line into taking him; she still fed him as if he were twelve, kept the keys to the galley stores on a ring at her belt, and had once chased a collector for Leon Mattick, the Port Ennis bookmaker, down the quay with a ladle. The bosun, Karl Brandvold, had not wanted him. That evening they had argued on the car deck, loudly enough for half the crew to hear, over a lashing Danny had left slack, and Karl had said that one more scratched fender and he would see Danny off the boat for good. Karl was off watch after midnight. He spent his off-watch hours in the engine room as often as in his bunk.\n\nAt ten to two the deck cadet, Toby Ahl, saw Danny in the crew mess, drinking tea and looking at nothing. Danny was due on the bridge at half past two to take the lookout. He did not come. At twenty-five to three Marta, who had stepped out on the after deck for air, found his knitted cap hooked over the stern rail, and Captain Hedda Ruusk sounded the alarm and brought the Ondine about.\n\nFor three hours the ferry steamed slow grids over the water she had crossed, her searchlights laying white roads on the lake, while a coast guard cutter came out from Gull Shoals. Inside the ship the crew searched twice, from the wheelhouse to the bilges: every cabin, every locker, both lifeboats, the voids under the car deck. On the vehicle deck the cars and trucks were locked and their owners asleep upstairs, and the crew walked the lanes between them with torches, calling his name. At first light the cutter took over, and the Ondine went on to Calder Harbor two hours late.\n\nOne passenger had been awake. Walter Dunmore, a retired schoolteacher who could not sleep on boats, told the captain that at about ten past two he had seen, through the lounge window, a figure in a hooded yellow slicker go quickly down the outside stair toward the car deck. Esme Hollis, who drove a refrigerated produce truck, said at once that it had been her: the truck's temperature alarm had sent a warning to her phone, and she had gone down in her yellow rain jacket to reset the unit. Dunmore looked at the jacket over her arm and agreed it was the one.\n\nKarl had been in the engine room. From a quarter to two until the alarm, he and the second engineer, Ines Varga, had been on their knees by the port bilge pump clearing a strainer choked with rags. Ines said so, and the engine log showed the job opened at 1:46 and closed at 2:38, with both their initials beside it.\n\nDanny's phone turned up during the second search. Captain Ruusk found it herself, switched off and pushed into the toe of a spare boot at the bottom of his locker, and sealed it in a plastic bag for the police.\n\nAt Calder Harbor a police officer stood at the foot of the passenger gangway with Danny's photograph, looking at every face that came off. The linesmen came aboard as usual to make the ferry fast, four of them in hard hats and orange vests, and went off again down the vehicle ramp when the job was done. Two days later the port's gate camera was found to have counted five.\n\nOn Thursday afternoon the line's office put through a call from Severn, a farm town sixty miles inland. It was Danny, at his aunt June's kitchen table, with June standing over him. Captain Ruusk took it on the bridge.\n\nHe had owed Leon Mattick eleven thousand dollars, he said, and in August two of Mattick's men had come to his mother's door. He had thought that if he were drowned, the debt would go down with him, and they would leave her alone.\n\nSo at two o'clock he had hooked his cap over the stern rail and gone forward along the crew passage to the bow rope locker, where he wedged himself in behind the coiled mooring hawsers. Twice he heard the searchers open the locker door; twice he watched a torch beam slide over the rope a foot from his face.\n\nAt Calder Harbor he had pulled on a hard hat and an orange vest from the deck store, walked down the vehicle ramp behind the linesmen, and gone out through the port gate. Nobody had helped him, he said. Not Marta. Marta would have killed him.\n\nThat evening Karl Brandvold took a lamp into the bow locker and found, behind the hawsers, a hollow pressed into the coils and an empty water bottle.\n\nThe coast guard closed the search that night. The line dismissed Danny by letter the following week, and the county prosecutor, after some thought, declined to charge him with anything. Captain Ruusk kept the cap in her desk drawer for a long time. Karl never mentioned the slack lashing again.",
+   "slot_status": {
+    "culprit": "stated",
+    "motive": "stated",
+    "method": "stated",
+    "whereabouts": "stated",
+    "object": "stated",
+    "access": "stated",
+    "sighting": "stated",
+    "outcome": "stated"
+   }
+  },
+  "L1": {
+   "text": "The Ondine left Port Ennis at half past ten on a Tuesday night in late September with forty-one passengers, nineteen vehicles and a crew of eleven, bound across Lake Saskill for Calder Harbor, eight hours north. The lake was flat and black. By the time the harbor lights dropped behind, most of the passengers were asleep in the reclining seats of the forward lounge.\n\nDanny Coyle was twenty-three and in his second season as a deckhand. He had the job because Marta Lind, the ship's cook, had known his mother since they were girls and had talked the line into taking him; she still fed him as if he were twelve, kept the keys to the galley stores on a ring at her belt, and had once chased a collector for Leon Mattick, the Port Ennis bookmaker, down the quay with a ladle. The bosun, Karl Brandvold, had not wanted him. That evening they had argued on the car deck, loudly enough for half the crew to hear, over a lashing Danny had left slack, and Karl had said that one more scratched fender and he would see Danny off the boat for good. Karl was off watch after midnight. He spent his off-watch hours in the engine room as often as in his bunk.\n\nAt ten to two the deck cadet, Toby Ahl, saw Danny in the crew mess, drinking tea and looking at nothing. Danny was due on the bridge at half past two to take the lookout. He did not come. At twenty-five to three Marta, who had stepped out on the after deck for air, found his knitted cap hooked over the stern rail, and Captain Hedda Ruusk sounded the alarm and brought the Ondine about.\n\nFor three hours the ferry steamed slow grids over the water she had crossed, her searchlights laying white roads on the lake, while a coast guard cutter came out from Gull Shoals. Inside the ship the crew searched twice, from the wheelhouse to the bilges: every cabin, every locker, both lifeboats, the voids under the car deck. On the vehicle deck the cars and trucks were locked and their owners asleep upstairs, and the crew walked the lanes between them with torches, calling his name. At first light the cutter took over, and the Ondine went on to Calder Harbor two hours late.\n\nOne passenger had been awake. Walter Dunmore, a retired schoolteacher who could not sleep on boats, told the captain that at about ten past two he had seen, through the lounge window, a figure in a hooded yellow slicker go quickly down the outside stair toward the car deck. Esme Hollis, who drove a refrigerated produce truck, said at once that it had been her: the truck's temperature alarm had sent a warning to her phone, and she had gone down in her yellow rain jacket to reset the unit. Dunmore looked at the jacket over her arm and agreed it was the one.\n\nKarl had been in the engine room. From a quarter to two until the alarm, he and the second engineer, Ines Varga, had been on their knees by the port bilge pump clearing a strainer choked with rags. Ines said so, and the engine log showed the job opened at 1:46 and closed at 2:38, with both their initials beside it.\n\nDanny's phone turned up during the second search. Captain Ruusk found it herself, switched off and pushed into the toe of a spare boot at the bottom of his locker, and sealed it in a plastic bag for the police.\n\nAt Calder Harbor a police officer stood at the foot of the passenger gangway with Danny's photograph, looking at every face that came off. The linesmen came aboard as usual to make the ferry fast, four of them in hard hats and orange vests, and went off again down the vehicle ramp when the job was done. Two days later the port's gate camera was found to have counted five.\n\nOn Thursday afternoon the line's office put through a call from Severn, a farm town sixty miles inland. It was Danny, at his aunt June's kitchen table, with June standing over him. Captain Ruusk took it on the bridge.\n\nHe had owed Leon Mattick eleven thousand dollars, he said, and in August two of Mattick's men had come to his mother's door. He had thought that if he were drowned, the debt would go down with him, and they would leave her alone.\n\nAt Calder Harbor he had pulled on a hard hat and an orange vest from the deck store, walked down the vehicle ramp behind the linesmen, and gone out through the port gate. Nobody had helped him, he said. Not Marta. Marta would have killed him.\n\nThe coast guard closed the search that night. The line dismissed Danny by letter the following week, and the county prosecutor, after some thought, declined to charge him with anything. Captain Ruusk kept the cap in her desk drawer for a long time. Karl never mentioned the slack lashing again.",
+   "slot_status": {
+    "culprit": "stated",
+    "motive": "stated",
+    "method": "hole",
+    "whereabouts": "stated",
+    "object": "stated",
+    "access": "stated",
+    "sighting": "stated",
+    "outcome": "stated"
+   },
+   "holes": {
+    "method": {
+     "open_candidates": [
+      "Hid on the car deck, in or among the parked vehicles",
+      "Hid in a space aboard that the searchers overlooked (a locker, store or void)"
+     ]
+    }
+   }
+  },
+  "L2": {
+   "text": "The Ondine left Port Ennis at half past ten on a Tuesday night in late September with forty-one passengers, nineteen vehicles and a crew of eleven, bound across Lake Saskill for Calder Harbor, eight hours north. The lake was flat and black. By the time the harbor lights dropped behind, most of the passengers were asleep in the reclining seats of the forward lounge.\n\nDanny Coyle was twenty-three and in his second season as a deckhand. He had the job because Marta Lind, the ship's cook, had known his mother since they were girls and had talked the line into taking him; she still fed him as if he were twelve, kept the keys to the galley stores on a ring at her belt, and had once chased a collector for Leon Mattick, the Port Ennis bookmaker, down the quay with a ladle. The bosun, Karl Brandvold, had not wanted him. That evening they had argued on the car deck, loudly enough for half the crew to hear, over a lashing Danny had left slack, and Karl had said that one more scratched fender and he would see Danny off the boat for good. Karl was off watch after midnight. He spent his off-watch hours in the engine room as often as in his bunk.\n\nAt ten to two the deck cadet, Toby Ahl, saw Danny in the crew mess, drinking tea and looking at nothing. Danny was due on the bridge at half past two to take the lookout. He did not come. At twenty-five to three Marta, who had stepped out on the after deck for air, found his knitted cap hooked over the stern rail, and Captain Hedda Ruusk sounded the alarm and brought the Ondine about.\n\nFor three hours the ferry steamed slow grids over the water she had crossed, her searchlights laying white roads on the lake, while a coast guard cutter came out from Gull Shoals. Inside the ship the crew searched twice, from the wheelhouse to the bilges: every cabin, every locker, both lifeboats, the voids under the car deck. On the vehicle deck the cars and trucks were locked and their owners asleep upstairs, and the crew walked the lanes between them with torches, calling his name. At first light the cutter took over, and the Ondine went on to Calder Harbor two hours late.\n\nOne passenger had been awake. Walter Dunmore, a retired schoolteacher who could not sleep on boats, told the captain that at about ten past two he had seen, through the lounge window, a figure in a hooded yellow slicker go quickly down the outside stair toward the car deck. Esme Hollis, who drove a refrigerated produce truck, said at once that it had been her: the truck's temperature alarm had sent a warning to her phone, and she had gone down in her yellow rain jacket to reset the unit. Dunmore looked at the jacket over her arm and agreed it was the one.\n\nCaptain Ruusk asked each of the crew where they had been between ten to two and the alarm. When she came to Karl, he looked at her for a long moment and asked whether she thought he had put the boy over the side. She said she was asking everyone. He said he had been off watch. She wrote that down.\n\nCaptain Ruusk's report records that during the second search she found Danny's phone herself, switched off and pushed into the toe of a spare boot at the bottom of his locker, and sealed it in a plastic bag for the police. Marta, giving her statement at Calder Harbor, said she had picked the phone up off the after deck, just below the rail where the cap hung, its screen cracked, and carried it to the bridge in her apron pocket.\n\nAt Calder Harbor a police officer stood at the foot of the passenger gangway with Danny's photograph, looking at every face that came off. The linesmen came aboard as usual to make the ferry fast, four of them in hard hats and orange vests, and went off again down the vehicle ramp when the job was done. Two days later the port's gate camera was found to have counted five.\n\nOn Thursday afternoon the line's office put through a call from Severn, a farm town sixty miles inland. It was Danny, at his aunt June's kitchen table, with June standing over him. Captain Ruusk took it on the bridge.\n\nHe had owed Leon Mattick eleven thousand dollars, he said, and in August two of Mattick's men had come to his mother's door. He had thought that if he were drowned, the debt would go down with him, and they would leave her alone.\n\nAt Calder Harbor he had pulled on a hard hat and an orange vest from the deck store, walked down the vehicle ramp behind the linesmen, and gone out through the port gate. Nobody had helped him, he said. Not Marta. Marta would have killed him.\n\nThe coast guard closed the search that night. The line dismissed Danny by letter the following week, and the county prosecutor, after some thought, declined to charge him with anything. Captain Ruusk kept the cap in her desk drawer for a long time. Karl never mentioned the slack lashing again.",
+   "slot_status": {
+    "culprit": "stated",
+    "motive": "stated",
+    "method": "hole",
+    "whereabouts": "hole",
+    "object": "contradiction",
+    "access": "stated",
+    "sighting": "stated",
+    "outcome": "stated"
+   },
+   "holes": {
+    "method": {
+     "open_candidates": [
+      "Hid on the car deck, in or among the parked vehicles",
+      "Hid in a space aboard that the searchers overlooked (a locker, store or void)"
+     ]
+    },
+    "whereabouts": {
+     "open_candidates": [
+      "In his cabin/bunk (he was off watch)",
+      "In the engine room (where he often spent off-watch hours)",
+      "On deck, e.g., the after deck or car deck"
+     ]
+    }
+   },
+   "contradictions": {
+    "object": {
+     "version_a": "Found switched off, pushed into the toe of a spare boot in Danny's locker, during the second search (Captain Ruusk's report)",
+     "version_b": "Found on the after deck just below the rail where the cap hung, screen cracked, and carried to the bridge (Marta Lind)"
+    }
+   }
+  },
+  "L3": {
+   "text": "The Ondine left Port Ennis at half past ten on a Tuesday night in late September with forty-one passengers, nineteen vehicles and a crew of eleven, bound across Lake Saskill for Calder Harbor, eight hours north. The lake was flat and black. By the time the harbor lights dropped behind, most of the passengers were asleep in the reclining seats of the forward lounge.\n\nDanny Coyle was twenty-three and in his second season as a deckhand. He had the job because Marta Lind, the ship's cook, had known his mother since they were girls and had talked the line into taking him; she still fed him as if he were twelve, kept the keys to the galley stores on a ring at her belt, and had once chased a collector for Leon Mattick, the Port Ennis bookmaker, down the quay with a ladle. The bosun, Karl Brandvold, had not wanted him. That evening they had argued on the car deck, loudly enough for half the crew to hear, over a lashing Danny had left slack, and Karl had said that one more scratched fender and he would see Danny off the boat for good. Karl was off watch after midnight. He spent his off-watch hours in the engine room as often as in his bunk.\n\nAt ten to two the deck cadet, Toby Ahl, saw Danny in the crew mess, drinking tea and looking at nothing. Danny was due on the bridge at half past two to take the lookout. He did not come. At twenty-five to three Marta, who had stepped out on the after deck for air, found his knitted cap hooked over the stern rail, and Captain Hedda Ruusk sounded the alarm and brought the Ondine about.\n\nFor three hours the ferry steamed slow grids over the water she had crossed, her searchlights laying white roads on the lake, while a coast guard cutter came out from Gull Shoals. Inside the ship the crew searched twice, from the wheelhouse to the bilges: every cabin, every locker, both lifeboats, the voids under the car deck. On the vehicle deck the cars and trucks were locked and their owners asleep upstairs, and the crew walked the lanes between them with torches, calling his name. At first light the cutter took over, and the Ondine went on to Calder Harbor two hours late.\n\nOne passenger had been awake. Walter Dunmore, a retired schoolteacher who could not sleep on boats, told the captain that at about ten past two he had seen, through the lounge window, a figure in a hooded yellow slicker go quickly down the outside stair toward the car deck. Esme Hollis, who drove a refrigerated produce truck, said at once that it had been her: the truck's temperature alarm had sent a warning to her phone, and she had gone down in her yellow rain jacket to reset the unit. Dunmore looked at the jacket over her arm and agreed it was the one.\n\nCaptain Ruusk asked each of the crew where they had been between ten to two and the alarm. When she came to Karl, he looked at her for a long moment and asked whether she thought he had put the boy over the side. She said she was asking everyone. He said he had been off watch. She wrote that down.\n\nCaptain Ruusk's report records that during the second search she found Danny's phone herself, switched off and pushed into the toe of a spare boot at the bottom of his locker, and sealed it in a plastic bag for the police. Marta, giving her statement at Calder Harbor, said she had picked the phone up off the after deck, just below the rail where the cap hung, its screen cracked, and carried it to the bridge in her apron pocket.\n\nAt Calder Harbor a police officer stood at the foot of the passenger gangway with Danny's photograph, looking at every face that came off.\n\nWhen the last car had rolled off at Calder Harbor, one vehicle was left on the deck: a dusty red motorcycle with Port Ennis plates, chained to a ring at the stern end. No ticket had been sold for it. The line could find no owner, and nobody came for it that day or the next.\n\nOn Thursday afternoon the line's office put through a call from Severn, a farm town sixty miles inland. It was June Coyle, Danny's aunt. Danny was alive. He was sitting at her kitchen table, she said, and he would not come to the phone. Captain Ruusk took it on the bridge.\n\nJune did the talking. Danny had owed Leon Mattick eleven thousand dollars, and in August two of Mattick's men had come to his mother's door. The point of the whole business, June said, had been to make Mattick believe Danny was at the bottom of Lake Saskill, so the debt would go down with him and they would leave his mother alone. When the captain asked how Danny had come to be in Severn, June said he had been on her porch on Wednesday night with nothing but the clothes he stood in, and she had not asked him anything until he had eaten.\n\nThe coast guard closed the search that night. The line dismissed Danny by letter the following week, and the county prosecutor, after some thought, declined to charge anyone with anything. Captain Ruusk kept the cap in her desk drawer for a long time. Karl never mentioned the slack lashing again.",
+   "slot_status": {
+    "culprit": "hole",
+    "motive": "stated",
+    "method": "hole",
+    "whereabouts": "hole",
+    "object": "contradiction",
+    "access": "hole",
+    "sighting": "stated",
+    "outcome": "stated"
+   },
+   "holes": {
+    "method": {
+     "open_candidates": [
+      "Hid on the car deck, in or among the parked vehicles",
+      "Hid in a space aboard that the searchers overlooked (a locker, store or void)",
+      "Hid in a store room he could get into with someone's keys (e.g., the galley stores)"
+     ]
+    },
+    "whereabouts": {
+     "open_candidates": [
+      "In his cabin/bunk (he was off watch)",
+      "In the engine room (where he often spent off-watch hours)",
+      "On deck, e.g., the after deck or car deck"
+     ]
+    },
+    "access": {
+     "open_candidates": [
+      "Walked off with the shore crew/linesmen down the vehicle ramp",
+      "Rode off hidden in a vehicle leaving the car deck",
+      "Left the ferry by water during the night (e.g., a small boat)",
+      "Slipped past the officer among the foot passengers"
+     ]
+    },
+    "culprit": {
+     "open_candidates": [
+      "Danny Coyle, acting on his own",
+      "Marta Lind, who arranged or hid his disappearance"
+     ]
+    }
+   },
+   "contradictions": {
+    "object": {
+     "version_a": "Found switched off, pushed into the toe of a spare boot in Danny's locker, during the second search (Captain Ruusk's report)",
+     "version_b": "Found on the after deck just below the rail where the cap hung, screen cracked, and carried to the bridge (Marta Lind)"
+    }
+   },
+   "red_herrings": [
+    "An unticketed, ownerless red motorcycle with Port Ennis plates left chained on the car deck after unloading."
+   ]
+  },
+  "L4": {
+   "text": "SHIP'S LOG, MV ONDINE — WEDNESDAY\n0230. Dk. D. Coyle failed to relieve lookout. 0235. Cap found on stern rail by cook. Alarm. Vessel brought about. 0241. Gull Shoals CG notified.\n\nThe Ondine left Port Ennis at half past ten on a Tuesday night in late September with forty-one passengers, nineteen vehicles and a crew of eleven, bound across Lake Saskill for Calder Harbor, eight hours north. The lake was flat and black. By the time the harbor lights dropped behind, most of the passengers were asleep in the reclining seats of the forward lounge.\n\nDanny Coyle was twenty-three and in his second season as a deckhand. He had the job because Marta Lind, the ship's cook, had known his mother since they were girls and had talked the line into taking him; she still fed him as if he were twelve, kept the keys to the galley stores on a ring at her belt, and had once chased a collector for Leon Mattick, the Port Ennis bookmaker, down the quay with a ladle. The bosun, Karl Brandvold, had not wanted him. That evening they had argued on the car deck, loudly enough for half the crew to hear, over a lashing Danny had left slack, and Karl had said that one more scratched fender and he would see Danny off the boat for good. Karl was off watch after midnight. He spent his off-watch hours in the engine room as often as in his bunk.\n\nAt ten to two the deck cadet, Toby Ahl, saw Danny in the crew mess, drinking tea and looking at nothing. Danny was due on the bridge at half past two to take the lookout. He did not come. At twenty-five to three Marta, who had stepped out on the after deck for air, found his knitted cap hooked over the stern rail, and Captain Hedda Ruusk sounded the alarm and brought the Ondine about.\n\nWALTER DUNMORE, PASSENGER, TO CALDER HARBOR POLICE\n“I don't sleep on boats. At about ten past two I saw someone go down the outside stair toward the car deck, in a hooded yellow slicker with the hood up. I couldn't tell you man or woman. They went down quickly, like someone who knew the stair.”\n\nFor three hours the ferry steamed slow grids over the water she had crossed, her searchlights laying white roads on the lake, while a coast guard cutter came out from Gull Shoals. Inside the ship the crew searched twice, from the wheelhouse to the bilges: every cabin, every locker, both lifeboats, the voids under the car deck. On the vehicle deck the cars and trucks were locked and their owners asleep upstairs, and the crew walked the lanes between them with torches, calling his name. At first light the cutter took over, and the Ondine went on to Calder Harbor two hours late.\n\nCAPTAIN'S REPORT (EXTRACT)\nDuring the second search I found D. Coyle's phone myself, switched off and pushed into the toe of a spare boot at the bottom of his locker. Sealed and handed to police at Calder Harbor.\n\nMARTA LIND, COOK, AT CALDER HARBOR POLICE STATION\n“I went out for air and there was his cap on the rail, and his phone on the deck right under it, the screen all cracked. I put it in my apron and ran for the bridge. You want to know why he'd go? It wasn't Mattick. He paid Mattick off in September, every cent; I saw the receipt. If that boy was afraid of anybody it was Karl. Karl said he'd go to the police about the money short in the slop chest. Danny told me on Monday he'd sooner disappear than be marched off the boat in front of everyone.”\n\nCaptain Ruusk asked each of the crew where they had been between ten to two and the alarm. When she came to Karl, he looked at her for a long moment and asked whether she thought he had put the boy over the side. She said she was asking everyone. He said he had been off watch. She wrote that down.\n\nAt Calder Harbor a police officer stood at the foot of the passenger gangway with Danny's photograph, looking at every face that came off.\n\nWhen the last car had rolled off at Calder Harbor, one vehicle was left on the deck: a dusty red motorcycle with Port Ennis plates, chained to a ring at the stern end. No ticket had been sold for it. The line could find no owner, and nobody came for it that day or the next.\n\nJUNE COYLE, DANNY'S AUNT, BY TELEPHONE FROM SEVERN, THURSDAY\n“He hasn't come here, Captain. If he's done what I think he's done, he's done it so Leon Mattick will believe he's at the bottom of that lake and leave his mother be. Eleven thousand dollars. Two of Mattick's men on her step in August.”\n\nMrs. Ilse Albescu, in cabin six, told anyone who would listen that at about three o'clock the bell on the foredeck had been struck three times, slowly. The bell was lashed for the night, as it always was.\n\nFRIDAY, 22:30\nThe Ondine left Port Ennis on time, with a deckhand borrowed from the Calder boat. Out past the breakwater the cutter's light was still moving over the water near Gull Shoals. In the crew mess Marta set out two mugs, as she had every night for two seasons, and stood looking at the second one.",
+   "slot_status": {
+    "culprit": "hole",
+    "motive": "contradiction",
+    "method": "hole",
+    "whereabouts": "hole",
+    "object": "contradiction",
+    "access": "hole",
+    "sighting": "hole",
+    "outcome": "hole"
+   },
+   "holes": {
+    "method": {
+     "open_candidates": [
+      "Went overboard (fell, jumped or was pushed) at the stern",
+      "Hid on the car deck, in or among the parked vehicles",
+      "Hid in a space aboard that the searchers overlooked (a locker, store or void)",
+      "Hid in a store room he could get into with someone's keys (e.g., the galley stores)"
+     ]
+    },
+    "whereabouts": {
+     "open_candidates": [
+      "In his cabin/bunk (he was off watch)",
+      "In the engine room (where he often spent off-watch hours)",
+      "On deck, e.g., the after deck or car deck"
+     ]
+    },
+    "access": {
+     "open_candidates": [
+      "Into the lake over the stern rail",
+      "Walked off with the shore crew/linesmen down the vehicle ramp",
+      "Rode off hidden in a vehicle leaving the car deck",
+      "Left the ferry by water during the night (e.g., a small boat)",
+      "Slipped past the officer among the foot passengers"
+     ]
+    },
+    "sighting": {
+     "open_candidates": [
+      "Danny Coyle",
+      "Karl Brandvold",
+      "Marta Lind",
+      "A passenger going down to a vehicle"
+     ]
+    },
+    "culprit": {
+     "open_candidates": [
+      "Danny Coyle himself (staged or chose to vanish)",
+      "Karl Brandvold (harmed him after their quarrel / threat)",
+      "Marta Lind (arranged or hid his disappearance)"
+     ]
+    },
+    "outcome": {
+     "open_candidates": [
+      "Danny drowned and is never found",
+      "Danny is alive and in hiding",
+      "Foul play that is never charged"
+     ]
+    }
+   },
+   "contradictions": {
+    "object": {
+     "version_a": "Found switched off in the toe of a spare boot in Danny's locker during the second search (Captain's report)",
+     "version_b": "Found on the after deck under the cap, screen cracked, carried to the bridge (Marta Lind)"
+    },
+    "motive": {
+     "version_a": "To be thought drowned so the bookmaker Leon Mattick would write off the $11,000 debt and leave his mother alone (June Coyle)",
+     "version_b": "Not Mattick — that debt was paid in September; to escape Karl's threat to report him to police over money missing from the slop chest (Marta Lind)"
+    }
+   },
+   "red_herrings": [
+    "An unticketed, ownerless red motorcycle left chained on the car deck after unloading.",
+    "A passenger insists the lashed foredeck bell was struck three times around 3 a.m."
+   ]
+  }
+ }
+}

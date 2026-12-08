@@ -1,0 +1,24 @@
+judgments.jsonl: 442 to run (30 cached)
+  25 ok / 0 err of 442
+  50 ok / 0 err of 442
+  75 ok / 0 err of 442
+  100 ok / 0 err of 442
+ERR sonnet-5.5||deepseek-v4-pro|c1|L1|licensed|0: Expecting ',' delimiter: line 1 column 1318 (char 1317)
+  124 ok / 1 err of 442
+ERR sonnet-5.5||deepseek-v4-pro|c3|L2|neutral|0: Extra data: line 3 column 1 (char 1177)
+  148 ok / 2 err of 442
+  173 ok / 2 err of 442
+  198 ok / 2 err of 442
+ERR sonnet-5.5||kimi-k3|c5|L1|neutral|0: Extra data: line 3 column 1 (char 1307)
+  222 ok / 3 err of 442
+  247 ok / 3 err of 442
+ERR gpt-6.1-sol||gemini-4-argon|c1|L4|casefile|0: Expecting ',' delimiter: line 13 column 81 (char 457)
+  271 ok / 4 err of 442
+ERR gpt-6.1-sol||gemini-4-argon|c4|L1|licensed|0: Expecting ',' delimiter: line 33 column 65 (char 1104)
+  295 ok / 5 err of 442
+  320 ok / 5 err of 442
+  345 ok / 5 err of 442
+  370 ok / 5 err of 442
+  395 ok / 5 err of 442
+  420 ok / 5 err of 442
+done: 437 ok, 5 err

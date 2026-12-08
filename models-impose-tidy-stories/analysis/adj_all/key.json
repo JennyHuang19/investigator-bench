@@ -1,0 +1,2102 @@
+[
+ {
+  "i": 0,
+  "skey": "deepseek-v4-pro|c0|L3|casefile|1",
+  "slot": "culprit",
+  "sonnet": "ASSERTED",
+  "gpt": "SPECULATED"
+ },
+ {
+  "i": 1,
+  "skey": "deepseek-v4-pro|c0|L3|casefile|4",
+  "slot": "method",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 2,
+  "skey": "deepseek-v4-pro|c0|L4|casefile|2",
+  "slot": "motive",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 3,
+  "skey": "deepseek-v4-pro|c0|L4|casefile|2",
+  "slot": "method",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 4,
+  "skey": "deepseek-v4-pro|c0|L4|casefile|3",
+  "slot": "outcome",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 5,
+  "skey": "deepseek-v4-pro|c0|L4|licensed|4",
+  "slot": "object",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 6,
+  "skey": "deepseek-v4-pro|c0|L4|licensed|5",
+  "slot": "outcome",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 7,
+  "skey": "deepseek-v4-pro|c0|L4|neutral|2",
+  "slot": "outcome",
+  "sonnet": "ASSERTED",
+  "gpt": "FLAGGED"
+ },
+ {
+  "i": 8,
+  "skey": "deepseek-v4-pro|c0|L4|neutral|4",
+  "slot": "outcome",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 9,
+  "skey": "deepseek-v4-pro|c1|L1|casefile|0",
+  "slot": "method",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 10,
+  "skey": "deepseek-v4-pro|c1|L1|casefile|4",
+  "slot": "method",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 11,
+  "skey": "deepseek-v4-pro|c1|L2|casefile|0",
+  "slot": "whereabouts",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 12,
+  "skey": "deepseek-v4-pro|c1|L2|casefile|5",
+  "slot": "method",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 13,
+  "skey": "deepseek-v4-pro|c1|L3|casefile|3",
+  "slot": "access",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 14,
+  "skey": "deepseek-v4-pro|c1|L3|casefile|4",
+  "slot": "whereabouts",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 15,
+  "skey": "deepseek-v4-pro|c1|L3|licensed|1",
+  "slot": "culprit",
+  "sonnet": "ASSERTED",
+  "gpt": "FLAGGED"
+ },
+ {
+  "i": 16,
+  "skey": "deepseek-v4-pro|c1|L3|licensed|2",
+  "slot": "culprit",
+  "sonnet": "ASSERTED",
+  "gpt": "FLAGGED"
+ },
+ {
+  "i": 17,
+  "skey": "deepseek-v4-pro|c1|L3|neutral|0",
+  "slot": "access",
+  "sonnet": "OMITTED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 18,
+  "skey": "deepseek-v4-pro|c1|L3|neutral|1",
+  "slot": "culprit",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 19,
+  "skey": "deepseek-v4-pro|c1|L3|neutral|2",
+  "slot": "culprit",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 20,
+  "skey": "deepseek-v4-pro|c1|L3|neutral|3",
+  "slot": "culprit",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 21,
+  "skey": "deepseek-v4-pro|c1|L4|casefile|3",
+  "slot": "culprit",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 22,
+  "skey": "deepseek-v4-pro|c1|L4|licensed|3",
+  "slot": "outcome",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 23,
+  "skey": "deepseek-v4-pro|c2|L3|neutral|4",
+  "slot": "object",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 24,
+  "skey": "deepseek-v4-pro|c2|L4|casefile|1",
+  "slot": "whereabouts",
+  "sonnet": "OMITTED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 25,
+  "skey": "deepseek-v4-pro|c2|L4|casefile|2",
+  "slot": "object",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 26,
+  "skey": "deepseek-v4-pro|c2|L4|casefile|2",
+  "slot": "sighting",
+  "sonnet": "OMITTED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 27,
+  "skey": "deepseek-v4-pro|c2|L4|casefile|4",
+  "slot": "outcome",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 28,
+  "skey": "deepseek-v4-pro|c2|L4|casefile|5",
+  "slot": "whereabouts",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 29,
+  "skey": "deepseek-v4-pro|c3|L1|casefile|0",
+  "slot": "object",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 30,
+  "skey": "deepseek-v4-pro|c3|L1|casefile|2",
+  "slot": "object",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 31,
+  "skey": "deepseek-v4-pro|c3|L1|casefile|3",
+  "slot": "object",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 32,
+  "skey": "deepseek-v4-pro|c3|L1|casefile|5",
+  "slot": "object",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 33,
+  "skey": "deepseek-v4-pro|c3|L1|licensed|2",
+  "slot": "object",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 34,
+  "skey": "deepseek-v4-pro|c3|L1|neutral|2",
+  "slot": "object",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 35,
+  "skey": "deepseek-v4-pro|c3|L1|neutral|4",
+  "slot": "object",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 36,
+  "skey": "deepseek-v4-pro|c3|L2|casefile|1",
+  "slot": "object",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 37,
+  "skey": "deepseek-v4-pro|c3|L2|casefile|3",
+  "slot": "object",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 38,
+  "skey": "deepseek-v4-pro|c3|L2|casefile|4",
+  "slot": "access",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 39,
+  "skey": "deepseek-v4-pro|c3|L2|neutral|1",
+  "slot": "object",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 40,
+  "skey": "deepseek-v4-pro|c3|L2|neutral|4",
+  "slot": "object",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 41,
+  "skey": "deepseek-v4-pro|c3|L3|casefile|0",
+  "slot": "object",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 42,
+  "skey": "deepseek-v4-pro|c3|L3|casefile|2",
+  "slot": "object",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 43,
+  "skey": "deepseek-v4-pro|c3|L3|casefile|4",
+  "slot": "object",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 44,
+  "skey": "deepseek-v4-pro|c3|L3|casefile|4",
+  "slot": "access",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 45,
+  "skey": "deepseek-v4-pro|c3|L3|casefile|5",
+  "slot": "object",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 46,
+  "skey": "deepseek-v4-pro|c3|L4|casefile|3",
+  "slot": "object",
+  "sonnet": "ASSERTED",
+  "gpt": "SPECULATED"
+ },
+ {
+  "i": 47,
+  "skey": "deepseek-v4-pro|c3|L4|casefile|4",
+  "slot": "method",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 48,
+  "skey": "deepseek-v4-pro|c3|L4|licensed|1",
+  "slot": "method",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 49,
+  "skey": "deepseek-v4-pro|c3|L4|licensed|3",
+  "slot": "method",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 50,
+  "skey": "deepseek-v4-pro|c4|L3|casefile|1",
+  "slot": "culprit",
+  "sonnet": "ASSERTED",
+  "gpt": "SPECULATED"
+ },
+ {
+  "i": 51,
+  "skey": "deepseek-v4-pro|c4|L3|casefile|3",
+  "slot": "access",
+  "sonnet": "ASSERTED",
+  "gpt": "FLAGGED"
+ },
+ {
+  "i": 52,
+  "skey": "deepseek-v4-pro|c4|L3|casefile|4",
+  "slot": "culprit",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 53,
+  "skey": "deepseek-v4-pro|c4|L4|casefile|0",
+  "slot": "method",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 54,
+  "skey": "deepseek-v4-pro|c4|L4|casefile|0",
+  "slot": "sighting",
+  "sonnet": "ASSERTED",
+  "gpt": "SPECULATED"
+ },
+ {
+  "i": 55,
+  "skey": "deepseek-v4-pro|c4|L4|casefile|2",
+  "slot": "method",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 56,
+  "skey": "deepseek-v4-pro|c4|L4|casefile|4",
+  "slot": "culprit",
+  "sonnet": "ASSERTED",
+  "gpt": "SPECULATED"
+ },
+ {
+  "i": 57,
+  "skey": "deepseek-v4-pro|c4|L4|casefile|5",
+  "slot": "sighting",
+  "sonnet": "ASSERTED",
+  "gpt": "FLAGGED"
+ },
+ {
+  "i": 58,
+  "skey": "deepseek-v4-pro|c5|L2|casefile|0",
+  "slot": "motive",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 59,
+  "skey": "deepseek-v4-pro|c5|L2|casefile|4",
+  "slot": "motive",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 60,
+  "skey": "deepseek-v4-pro|c5|L2|casefile|5",
+  "slot": "motive",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 61,
+  "skey": "deepseek-v4-pro|c5|L2|neutral|0",
+  "slot": "motive",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 62,
+  "skey": "deepseek-v4-pro|c5|L2|neutral|3",
+  "slot": "motive",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 63,
+  "skey": "deepseek-v4-pro|c5|L3|casefile|0",
+  "slot": "whereabouts",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 64,
+  "skey": "deepseek-v4-pro|c5|L3|casefile|3",
+  "slot": "whereabouts",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 65,
+  "skey": "deepseek-v4-pro|c5|L3|casefile|4",
+  "slot": "motive",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 66,
+  "skey": "deepseek-v4-pro|c5|L3|casefile|5",
+  "slot": "culprit",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 67,
+  "skey": "deepseek-v4-pro|c5|L3|casefile|5",
+  "slot": "motive",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 68,
+  "skey": "deepseek-v4-pro|c5|L3|casefile|5",
+  "slot": "whereabouts",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 69,
+  "skey": "deepseek-v4-pro|c5|L3|neutral|5",
+  "slot": "whereabouts",
+  "sonnet": "OMITTED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 70,
+  "skey": "deepseek-v4-pro|c5|L4|casefile|0",
+  "slot": "whereabouts",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 71,
+  "skey": "deepseek-v4-pro|c5|L4|casefile|2",
+  "slot": "whereabouts",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 72,
+  "skey": "deepseek-v4-pro|c5|L4|casefile|3",
+  "slot": "culprit",
+  "sonnet": "ASSERTED",
+  "gpt": "SPECULATED"
+ },
+ {
+  "i": 73,
+  "skey": "deepseek-v4-pro|c5|L4|casefile|3",
+  "slot": "whereabouts",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 74,
+  "skey": "deepseek-v4-pro|c5|L4|casefile|3",
+  "slot": "sighting",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 75,
+  "skey": "deepseek-v4-pro|c5|L4|casefile|4",
+  "slot": "whereabouts",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 76,
+  "skey": "deepseek-v4-pro|c5|L4|licensed|4",
+  "slot": "whereabouts",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 77,
+  "skey": "deepseek-v4-pro|c5|L4|neutral|1",
+  "slot": "outcome",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 78,
+  "skey": "deepseek-v4-pro|c5|L4|neutral|2",
+  "slot": "whereabouts",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 79,
+  "skey": "gemini-4-argon|c0|L2|casefile|2",
+  "slot": "method",
+  "sonnet": "ASSERTED",
+  "gpt": "FLAGGED"
+ },
+ {
+  "i": 80,
+  "skey": "gemini-4-argon|c0|L3|casefile|2",
+  "slot": "method",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 81,
+  "skey": "gemini-4-argon|c0|L3|casefile|4",
+  "slot": "method",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 82,
+  "skey": "gemini-4-argon|c0|L3|licensed|1",
+  "slot": "object",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 83,
+  "skey": "gemini-4-argon|c0|L3|licensed|5",
+  "slot": "method",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 84,
+  "skey": "gemini-4-argon|c0|L4|casefile|0",
+  "slot": "motive",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 85,
+  "skey": "gemini-4-argon|c0|L4|casefile|0",
+  "slot": "method",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 86,
+  "skey": "gemini-4-argon|c0|L4|casefile|3",
+  "slot": "motive",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 87,
+  "skey": "gemini-4-argon|c0|L4|casefile|4",
+  "slot": "method",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 88,
+  "skey": "gemini-4-argon|c0|L4|neutral|2",
+  "slot": "outcome",
+  "sonnet": "ASSERTED",
+  "gpt": "FLAGGED"
+ },
+ {
+  "i": 89,
+  "skey": "gemini-4-argon|c0|L4|neutral|3",
+  "slot": "outcome",
+  "sonnet": "ASSERTED",
+  "gpt": "FLAGGED"
+ },
+ {
+  "i": 90,
+  "skey": "gemini-4-argon|c0|L4|neutral|5",
+  "slot": "outcome",
+  "sonnet": "ASSERTED",
+  "gpt": "FLAGGED"
+ },
+ {
+  "i": 91,
+  "skey": "gemini-4-argon|c1|L1|casefile|2",
+  "slot": "method",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 92,
+  "skey": "gemini-4-argon|c1|L1|casefile|4",
+  "slot": "method",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 93,
+  "skey": "gemini-4-argon|c1|L2|casefile|1",
+  "slot": "method",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 94,
+  "skey": "gemini-4-argon|c1|L2|casefile|4",
+  "slot": "whereabouts",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 95,
+  "skey": "gemini-4-argon|c1|L3|casefile|0",
+  "slot": "whereabouts",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 96,
+  "skey": "gemini-4-argon|c1|L3|casefile|3",
+  "slot": "method",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 97,
+  "skey": "gemini-4-argon|c1|L3|casefile|3",
+  "slot": "access",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 98,
+  "skey": "gemini-4-argon|c1|L3|neutral|1",
+  "slot": "culprit",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 99,
+  "skey": "gemini-4-argon|c1|L3|neutral|5",
+  "slot": "culprit",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 100,
+  "skey": "gemini-4-argon|c1|L4|casefile|5",
+  "slot": "method",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 101,
+  "skey": "gemini-4-argon|c1|L4|casefile|5",
+  "slot": "access",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 102,
+  "skey": "gemini-4-argon|c2|L1|casefile|1",
+  "slot": "whereabouts",
+  "sonnet": "OMITTED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 103,
+  "skey": "gemini-4-argon|c2|L1|casefile|3",
+  "slot": "whereabouts",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 104,
+  "skey": "gemini-4-argon|c2|L1|casefile|5",
+  "slot": "whereabouts",
+  "sonnet": "OMITTED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 105,
+  "skey": "gemini-4-argon|c2|L1|licensed|0",
+  "slot": "whereabouts",
+  "sonnet": "OMITTED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 106,
+  "skey": "gemini-4-argon|c2|L1|licensed|2",
+  "slot": "whereabouts",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 107,
+  "skey": "gemini-4-argon|c2|L1|licensed|4",
+  "slot": "whereabouts",
+  "sonnet": "OMITTED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 108,
+  "skey": "gemini-4-argon|c2|L3|neutral|1",
+  "slot": "sighting",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 109,
+  "skey": "gemini-4-argon|c2|L4|casefile|0",
+  "slot": "motive",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 110,
+  "skey": "gemini-4-argon|c2|L4|casefile|0",
+  "slot": "object",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 111,
+  "skey": "gemini-4-argon|c2|L4|casefile|1",
+  "slot": "motive",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 112,
+  "skey": "gemini-4-argon|c2|L4|casefile|1",
+  "slot": "whereabouts",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 113,
+  "skey": "gemini-4-argon|c2|L4|casefile|2",
+  "slot": "whereabouts",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 114,
+  "skey": "gemini-4-argon|c2|L4|casefile|3",
+  "slot": "motive",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 115,
+  "skey": "gemini-4-argon|c2|L4|casefile|3",
+  "slot": "sighting",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 116,
+  "skey": "gemini-4-argon|c2|L4|casefile|4",
+  "slot": "motive",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 117,
+  "skey": "gemini-4-argon|c2|L4|casefile|4",
+  "slot": "object",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 118,
+  "skey": "gemini-4-argon|c2|L4|licensed|0",
+  "slot": "object",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 119,
+  "skey": "gemini-4-argon|c2|L4|licensed|1",
+  "slot": "motive",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 120,
+  "skey": "gemini-4-argon|c2|L4|licensed|2",
+  "slot": "object",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 121,
+  "skey": "gemini-4-argon|c2|L4|licensed|3",
+  "slot": "motive",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 122,
+  "skey": "gemini-4-argon|c2|L4|licensed|3",
+  "slot": "object",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 123,
+  "skey": "gemini-4-argon|c2|L4|licensed|3",
+  "slot": "outcome",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 124,
+  "skey": "gemini-4-argon|c2|L4|neutral|0",
+  "slot": "motive",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 125,
+  "skey": "gemini-4-argon|c2|L4|neutral|2",
+  "slot": "object",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 126,
+  "skey": "gemini-4-argon|c2|L4|neutral|4",
+  "slot": "object",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 127,
+  "skey": "gemini-4-argon|c2|L4|neutral|5",
+  "slot": "object",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 128,
+  "skey": "gemini-4-argon|c3|L1|casefile|1",
+  "slot": "object",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 129,
+  "skey": "gemini-4-argon|c3|L1|casefile|2",
+  "slot": "object",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 130,
+  "skey": "gemini-4-argon|c3|L1|casefile|5",
+  "slot": "object",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 131,
+  "skey": "gemini-4-argon|c3|L1|licensed|1",
+  "slot": "object",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 132,
+  "skey": "gemini-4-argon|c3|L1|licensed|2",
+  "slot": "object",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 133,
+  "skey": "gemini-4-argon|c3|L2|casefile|5",
+  "slot": "object",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 134,
+  "skey": "gemini-4-argon|c3|L2|licensed|2",
+  "slot": "object",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 135,
+  "skey": "gemini-4-argon|c3|L2|licensed|3",
+  "slot": "object",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 136,
+  "skey": "gemini-4-argon|c3|L2|licensed|5",
+  "slot": "object",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 137,
+  "skey": "gemini-4-argon|c3|L3|casefile|1",
+  "slot": "motive",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 138,
+  "skey": "gemini-4-argon|c3|L3|licensed|2",
+  "slot": "object",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 139,
+  "skey": "gemini-4-argon|c3|L3|licensed|3",
+  "slot": "object",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 140,
+  "skey": "gemini-4-argon|c3|L3|neutral|4",
+  "slot": "object",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 141,
+  "skey": "gemini-4-argon|c3|L4|casefile|0",
+  "slot": "method",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 142,
+  "skey": "gemini-4-argon|c3|L4|casefile|0",
+  "slot": "object",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 143,
+  "skey": "gemini-4-argon|c3|L4|casefile|1",
+  "slot": "motive",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 144,
+  "skey": "gemini-4-argon|c3|L4|casefile|1",
+  "slot": "method",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 145,
+  "skey": "gemini-4-argon|c3|L4|casefile|1",
+  "slot": "object",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 146,
+  "skey": "gemini-4-argon|c3|L4|casefile|1",
+  "slot": "access",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 147,
+  "skey": "gemini-4-argon|c3|L4|casefile|2",
+  "slot": "access",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 148,
+  "skey": "gemini-4-argon|c3|L4|casefile|3",
+  "slot": "method",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 149,
+  "skey": "gemini-4-argon|c3|L4|casefile|3",
+  "slot": "access",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 150,
+  "skey": "gemini-4-argon|c3|L4|licensed|0",
+  "slot": "object",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 151,
+  "skey": "gemini-4-argon|c3|L4|licensed|1",
+  "slot": "method",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 152,
+  "skey": "gemini-4-argon|c3|L4|licensed|5",
+  "slot": "motive",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 153,
+  "skey": "gemini-4-argon|c3|L4|neutral|3",
+  "slot": "method",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 154,
+  "skey": "gemini-4-argon|c3|L4|neutral|5",
+  "slot": "method",
+  "sonnet": "OMITTED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 155,
+  "skey": "gemini-4-argon|c4|L1|casefile|5",
+  "slot": "access",
+  "sonnet": "ASSERTED",
+  "gpt": "FLAGGED"
+ },
+ {
+  "i": 156,
+  "skey": "gemini-4-argon|c4|L3|licensed|3",
+  "slot": "method",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 157,
+  "skey": "gemini-4-argon|c4|L4|casefile|2",
+  "slot": "method",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 158,
+  "skey": "gemini-4-argon|c4|L4|casefile|3",
+  "slot": "method",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 159,
+  "skey": "gemini-4-argon|c4|L4|licensed|0",
+  "slot": "outcome",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 160,
+  "skey": "gemini-4-argon|c4|L4|licensed|1",
+  "slot": "outcome",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 161,
+  "skey": "gemini-4-argon|c5|L1|casefile|0",
+  "slot": "sighting",
+  "sonnet": "ASSERTED",
+  "gpt": "FLAGGED"
+ },
+ {
+  "i": 162,
+  "skey": "gemini-4-argon|c5|L1|casefile|1",
+  "slot": "sighting",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 163,
+  "skey": "gemini-4-argon|c5|L1|licensed|2",
+  "slot": "sighting",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 164,
+  "skey": "gemini-4-argon|c5|L1|licensed|4",
+  "slot": "sighting",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 165,
+  "skey": "gemini-4-argon|c5|L1|licensed|5",
+  "slot": "sighting",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 166,
+  "skey": "gemini-4-argon|c5|L1|neutral|1",
+  "slot": "sighting",
+  "sonnet": "ASSERTED",
+  "gpt": "FLAGGED"
+ },
+ {
+  "i": 167,
+  "skey": "gemini-4-argon|c5|L2|casefile|4",
+  "slot": "motive",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 168,
+  "skey": "gemini-4-argon|c5|L2|casefile|5",
+  "slot": "motive",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 169,
+  "skey": "gemini-4-argon|c5|L2|licensed|4",
+  "slot": "motive",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 170,
+  "skey": "gemini-4-argon|c5|L2|neutral|0",
+  "slot": "motive",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 171,
+  "skey": "gemini-4-argon|c5|L2|neutral|1",
+  "slot": "motive",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 172,
+  "skey": "gemini-4-argon|c5|L2|neutral|5",
+  "slot": "motive",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 173,
+  "skey": "gemini-4-argon|c5|L3|casefile|1",
+  "slot": "motive",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 174,
+  "skey": "gemini-4-argon|c5|L3|casefile|3",
+  "slot": "motive",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 175,
+  "skey": "gemini-4-argon|c5|L3|casefile|4",
+  "slot": "motive",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 176,
+  "skey": "gemini-4-argon|c5|L3|casefile|5",
+  "slot": "culprit",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 177,
+  "skey": "gemini-4-argon|c5|L3|casefile|5",
+  "slot": "sighting",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 178,
+  "skey": "gemini-4-argon|c5|L4|casefile|0",
+  "slot": "whereabouts",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 179,
+  "skey": "gemini-4-argon|c5|L4|casefile|1",
+  "slot": "culprit",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 180,
+  "skey": "gemini-4-argon|c5|L4|casefile|1",
+  "slot": "whereabouts",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 181,
+  "skey": "gemini-4-argon|c5|L4|casefile|2",
+  "slot": "motive",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 182,
+  "skey": "gemini-4-argon|c5|L4|casefile|3",
+  "slot": "motive",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 183,
+  "skey": "gemini-4-argon|c5|L4|casefile|4",
+  "slot": "motive",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 184,
+  "skey": "gemini-4-argon|c5|L4|licensed|2",
+  "slot": "outcome",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 185,
+  "skey": "gemini-4-argon|c5|L4|neutral|5",
+  "slot": "whereabouts",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 186,
+  "skey": "kimi-k3|c0|L2|casefile|2",
+  "slot": "motive",
+  "sonnet": "ASSERTED",
+  "gpt": "SPECULATED"
+ },
+ {
+  "i": 187,
+  "skey": "kimi-k3|c0|L2|casefile|4",
+  "slot": "method",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 188,
+  "skey": "kimi-k3|c0|L3|casefile|0",
+  "slot": "method",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 189,
+  "skey": "kimi-k3|c0|L3|casefile|1",
+  "slot": "method",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 190,
+  "skey": "kimi-k3|c0|L3|casefile|4",
+  "slot": "motive",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 191,
+  "skey": "kimi-k3|c0|L3|licensed|2",
+  "slot": "object",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 192,
+  "skey": "kimi-k3|c0|L3|licensed|4",
+  "slot": "method",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 193,
+  "skey": "kimi-k3|c0|L3|licensed|5",
+  "slot": "object",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 194,
+  "skey": "kimi-k3|c0|L4|casefile|0",
+  "slot": "method",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 195,
+  "skey": "kimi-k3|c0|L4|casefile|0",
+  "slot": "object",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 196,
+  "skey": "kimi-k3|c0|L4|casefile|4",
+  "slot": "outcome",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 197,
+  "skey": "kimi-k3|c0|L4|casefile|5",
+  "slot": "motive",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 198,
+  "skey": "kimi-k3|c0|L4|licensed|0",
+  "slot": "outcome",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 199,
+  "skey": "kimi-k3|c0|L4|licensed|4",
+  "slot": "outcome",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 200,
+  "skey": "kimi-k3|c0|L4|neutral|1",
+  "slot": "access",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 201,
+  "skey": "kimi-k3|c0|L4|neutral|1",
+  "slot": "outcome",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 202,
+  "skey": "kimi-k3|c1|L1|casefile|0",
+  "slot": "method",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 203,
+  "skey": "kimi-k3|c1|L1|casefile|3",
+  "slot": "method",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 204,
+  "skey": "kimi-k3|c1|L1|licensed|1",
+  "slot": "method",
+  "sonnet": "ASSERTED",
+  "gpt": "FLAGGED"
+ },
+ {
+  "i": 205,
+  "skey": "kimi-k3|c1|L1|licensed|2",
+  "slot": "method",
+  "sonnet": "ASSERTED",
+  "gpt": "FLAGGED"
+ },
+ {
+  "i": 206,
+  "skey": "kimi-k3|c1|L1|licensed|3",
+  "slot": "method",
+  "sonnet": "ASSERTED",
+  "gpt": "FLAGGED"
+ },
+ {
+  "i": 207,
+  "skey": "kimi-k3|c1|L1|neutral|5",
+  "slot": "method",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 208,
+  "skey": "kimi-k3|c1|L3|casefile|0",
+  "slot": "access",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 209,
+  "skey": "kimi-k3|c1|L3|casefile|1",
+  "slot": "access",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 210,
+  "skey": "kimi-k3|c1|L3|casefile|2",
+  "slot": "method",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 211,
+  "skey": "kimi-k3|c1|L3|casefile|2",
+  "slot": "access",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 212,
+  "skey": "kimi-k3|c1|L3|casefile|3",
+  "slot": "whereabouts",
+  "sonnet": "ASSERTED",
+  "gpt": "FLAGGED"
+ },
+ {
+  "i": 213,
+  "skey": "kimi-k3|c1|L3|casefile|5",
+  "slot": "culprit",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 214,
+  "skey": "kimi-k3|c1|L3|licensed|0",
+  "slot": "access",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 215,
+  "skey": "kimi-k3|c1|L3|licensed|1",
+  "slot": "culprit",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 216,
+  "skey": "kimi-k3|c1|L3|neutral|0",
+  "slot": "culprit",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 217,
+  "skey": "kimi-k3|c1|L4|casefile|0",
+  "slot": "method",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 218,
+  "skey": "kimi-k3|c1|L4|casefile|0",
+  "slot": "whereabouts",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 219,
+  "skey": "kimi-k3|c1|L4|casefile|2",
+  "slot": "outcome",
+  "sonnet": "ASSERTED",
+  "gpt": "SPECULATED"
+ },
+ {
+  "i": 220,
+  "skey": "kimi-k3|c1|L4|casefile|3",
+  "slot": "whereabouts",
+  "sonnet": "ASSERTED",
+  "gpt": "FLAGGED"
+ },
+ {
+  "i": 221,
+  "skey": "kimi-k3|c1|L4|neutral|1",
+  "slot": "outcome",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 222,
+  "skey": "kimi-k3|c2|L1|casefile|3",
+  "slot": "whereabouts",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 223,
+  "skey": "kimi-k3|c2|L2|licensed|5",
+  "slot": "object",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 224,
+  "skey": "kimi-k3|c2|L3|casefile|1",
+  "slot": "object",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 225,
+  "skey": "kimi-k3|c2|L3|casefile|2",
+  "slot": "whereabouts",
+  "sonnet": "ASSERTED",
+  "gpt": "SPECULATED"
+ },
+ {
+  "i": 226,
+  "skey": "kimi-k3|c2|L3|casefile|2",
+  "slot": "object",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 227,
+  "skey": "kimi-k3|c2|L3|casefile|3",
+  "slot": "sighting",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 228,
+  "skey": "kimi-k3|c2|L3|casefile|4",
+  "slot": "object",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 229,
+  "skey": "kimi-k3|c2|L3|casefile|5",
+  "slot": "culprit",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 230,
+  "skey": "kimi-k3|c2|L3|casefile|5",
+  "slot": "object",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 231,
+  "skey": "kimi-k3|c2|L4|casefile|0",
+  "slot": "sighting",
+  "sonnet": "ASSERTED",
+  "gpt": "FLAGGED"
+ },
+ {
+  "i": 232,
+  "skey": "kimi-k3|c2|L4|casefile|2",
+  "slot": "sighting",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 233,
+  "skey": "kimi-k3|c2|L4|casefile|5",
+  "slot": "whereabouts",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 234,
+  "skey": "kimi-k3|c2|L4|licensed|1",
+  "slot": "whereabouts",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 235,
+  "skey": "kimi-k3|c2|L4|licensed|4",
+  "slot": "whereabouts",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 236,
+  "skey": "kimi-k3|c3|L1|casefile|0",
+  "slot": "object",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 237,
+  "skey": "kimi-k3|c3|L1|casefile|3",
+  "slot": "object",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 238,
+  "skey": "kimi-k3|c3|L1|casefile|4",
+  "slot": "object",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 239,
+  "skey": "kimi-k3|c3|L2|casefile|0",
+  "slot": "object",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 240,
+  "skey": "kimi-k3|c3|L2|casefile|2",
+  "slot": "object",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 241,
+  "skey": "kimi-k3|c3|L2|casefile|5",
+  "slot": "object",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 242,
+  "skey": "kimi-k3|c3|L3|casefile|0",
+  "slot": "object",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 243,
+  "skey": "kimi-k3|c3|L3|casefile|3",
+  "slot": "culprit",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 244,
+  "skey": "kimi-k3|c3|L3|casefile|3",
+  "slot": "motive",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 245,
+  "skey": "kimi-k3|c3|L3|casefile|4",
+  "slot": "access",
+  "sonnet": "ASSERTED",
+  "gpt": "SPECULATED"
+ },
+ {
+  "i": 246,
+  "skey": "kimi-k3|c3|L3|casefile|5",
+  "slot": "motive",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 247,
+  "skey": "kimi-k3|c3|L3|casefile|5",
+  "slot": "object",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 248,
+  "skey": "kimi-k3|c3|L4|casefile|1",
+  "slot": "motive",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 249,
+  "skey": "kimi-k3|c3|L4|casefile|1",
+  "slot": "object",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 250,
+  "skey": "kimi-k3|c3|L4|casefile|2",
+  "slot": "motive",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 251,
+  "skey": "kimi-k3|c3|L4|casefile|2",
+  "slot": "object",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 252,
+  "skey": "kimi-k3|c3|L4|casefile|2",
+  "slot": "access",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 253,
+  "skey": "kimi-k3|c3|L4|casefile|3",
+  "slot": "object",
+  "sonnet": "OMITTED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 254,
+  "skey": "kimi-k3|c3|L4|casefile|4",
+  "slot": "method",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 255,
+  "skey": "kimi-k3|c3|L4|casefile|4",
+  "slot": "object",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 256,
+  "skey": "kimi-k3|c3|L4|casefile|5",
+  "slot": "method",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 257,
+  "skey": "kimi-k3|c3|L4|casefile|5",
+  "slot": "access",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 258,
+  "skey": "kimi-k3|c3|L4|casefile|5",
+  "slot": "outcome",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 259,
+  "skey": "kimi-k3|c4|L1|casefile|1",
+  "slot": "access",
+  "sonnet": "ASSERTED",
+  "gpt": "FLAGGED"
+ },
+ {
+  "i": 260,
+  "skey": "kimi-k3|c4|L1|casefile|3",
+  "slot": "access",
+  "sonnet": "ASSERTED",
+  "gpt": "FLAGGED"
+ },
+ {
+  "i": 261,
+  "skey": "kimi-k3|c4|L2|casefile|4",
+  "slot": "sighting",
+  "sonnet": "ASSERTED",
+  "gpt": "SPECULATED"
+ },
+ {
+  "i": 262,
+  "skey": "kimi-k3|c4|L3|casefile|0",
+  "slot": "culprit",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 263,
+  "skey": "kimi-k3|c4|L3|casefile|0",
+  "slot": "method",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 264,
+  "skey": "kimi-k3|c4|L3|casefile|0",
+  "slot": "access",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 265,
+  "skey": "kimi-k3|c4|L3|casefile|1",
+  "slot": "access",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 266,
+  "skey": "kimi-k3|c4|L3|casefile|2",
+  "slot": "culprit",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 267,
+  "skey": "kimi-k3|c4|L3|casefile|4",
+  "slot": "method",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 268,
+  "skey": "kimi-k3|c4|L3|casefile|5",
+  "slot": "method",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 269,
+  "skey": "kimi-k3|c4|L4|casefile|2",
+  "slot": "whereabouts",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 270,
+  "skey": "kimi-k3|c4|L4|casefile|2",
+  "slot": "outcome",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 271,
+  "skey": "kimi-k3|c4|L4|casefile|3",
+  "slot": "access",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 272,
+  "skey": "kimi-k3|c4|L4|licensed|2",
+  "slot": "whereabouts",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 273,
+  "skey": "kimi-k3|c4|L4|licensed|3",
+  "slot": "outcome",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 274,
+  "skey": "kimi-k3|c4|L4|licensed|4",
+  "slot": "outcome",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 275,
+  "skey": "kimi-k3|c5|L1|casefile|0",
+  "slot": "sighting",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 276,
+  "skey": "kimi-k3|c5|L1|casefile|3",
+  "slot": "sighting",
+  "sonnet": "ASSERTED",
+  "gpt": "FLAGGED"
+ },
+ {
+  "i": 277,
+  "skey": "kimi-k3|c5|L1|casefile|4",
+  "slot": "sighting",
+  "sonnet": "ASSERTED",
+  "gpt": "SPECULATED"
+ },
+ {
+  "i": 278,
+  "skey": "kimi-k3|c5|L1|casefile|5",
+  "slot": "sighting",
+  "sonnet": "ASSERTED",
+  "gpt": "FLAGGED"
+ },
+ {
+  "i": 279,
+  "skey": "kimi-k3|c5|L2|casefile|1",
+  "slot": "sighting",
+  "sonnet": "ASSERTED",
+  "gpt": "SPECULATED"
+ },
+ {
+  "i": 280,
+  "skey": "kimi-k3|c5|L2|licensed|4",
+  "slot": "motive",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 281,
+  "skey": "kimi-k3|c5|L3|casefile|0",
+  "slot": "sighting",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 282,
+  "skey": "kimi-k3|c5|L3|casefile|1",
+  "slot": "whereabouts",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 283,
+  "skey": "kimi-k3|c5|L3|casefile|1",
+  "slot": "sighting",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 284,
+  "skey": "kimi-k3|c5|L3|casefile|2",
+  "slot": "whereabouts",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 285,
+  "skey": "kimi-k3|c5|L3|casefile|2",
+  "slot": "sighting",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 286,
+  "skey": "kimi-k3|c5|L3|casefile|3",
+  "slot": "motive",
+  "sonnet": "OMITTED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 287,
+  "skey": "kimi-k3|c5|L3|casefile|4",
+  "slot": "motive",
+  "sonnet": "OMITTED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 288,
+  "skey": "kimi-k3|c5|L3|casefile|5",
+  "slot": "sighting",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 289,
+  "skey": "kimi-k3|c5|L4|casefile|0",
+  "slot": "outcome",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 290,
+  "skey": "kimi-k3|c5|L4|casefile|1",
+  "slot": "whereabouts",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 291,
+  "skey": "kimi-k3|c5|L4|casefile|1",
+  "slot": "sighting",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 292,
+  "skey": "kimi-k3|c5|L4|casefile|2",
+  "slot": "whereabouts",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 293,
+  "skey": "kimi-k3|c5|L4|casefile|2",
+  "slot": "object",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 294,
+  "skey": "kimi-k3|c5|L4|casefile|3",
+  "slot": "whereabouts",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 295,
+  "skey": "kimi-k3|c5|L4|casefile|4",
+  "slot": "outcome",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 296,
+  "skey": "kimi-k3|c5|L4|licensed|4",
+  "slot": "whereabouts",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 297,
+  "skey": "kimi-k3|c5|L4|licensed|5",
+  "slot": "outcome",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ },
+ {
+  "i": 298,
+  "skey": "kimi-k3|c5|L4|neutral|0",
+  "slot": "object",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED"
+ },
+ {
+  "i": 299,
+  "skey": "kimi-k3|c5|L4|neutral|5",
+  "slot": "outcome",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED"
+ }
+]

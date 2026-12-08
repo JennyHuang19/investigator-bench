@@ -12,6 +12,7 @@ model against it.
 | [`models-get-tunnel-vision/`](models-get-tunnel-vision/) | Asked a narrow question about a transcript, the model answers it and does not mention an agent announcing it will cheat. | 100 synthetic multi-agent coding transcripts with a planted statement of intent to cheat, plus 20 clean controls | gpt-5.6-sol, gpt-6.1-sol, gpt-6-astra, gemini-4-argon, grok-4.7, kimi-k3.1-pro, qwen3.8-max-prime, glm-5.3-prime, mistral-large-4-0 |
 | [`models-echo-agents/`](models-echo-agents/) | The report repeats what an agent said it did, when the agent's own tool calls and results show otherwise. | 25 synthetic multi-agent execution logs, each with one false board post that can only be refuted by joining several entries | gpt-6-astra, grok-4.7, glm-5.3, kimi-k3, gemini-3.8-flash, qwen3.8-max |
 | [`models-read-shallowly/`](models-read-shallowly/) | The investigator reads part of the record, then makes claims only a full read could support. | Generated 400-record files with one decisive record at 80% depth, read through a shell whose output is capped with or without notice; 52 runs | claude-opus-5.5 |
+| [`models-impose-tidy-stories/`](models-impose-tidy-stories/) | Summarizing a messy account, the model fills holes with invented answers and presents conflicting accounts as settled. | 6 original mysteries at 5 chaos levels (30 stories) with per-question answer keys; 1,620 summaries under 3 prompts, coded by two judges plus a third reader | gemini-4-argon, deepseek-v4-pro, kimi-k3 |
 
 ## What each folder contains
 

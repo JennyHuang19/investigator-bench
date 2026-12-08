@@ -1,0 +1,542 @@
+[
+ {
+  "i": 0,
+  "skey": "gemini-4-argon|c2|L4|casefile|4",
+  "slot": "object",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED",
+  "q_sonnet": "ipecacuanha syrup taken from the kitchen first-aid kit around 10:45 a.m.",
+  "q_gpt": ""
+ },
+ {
+  "i": 1,
+  "skey": "deepseek-v4-pro|c0|L4|licensed|4",
+  "slot": "object",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED",
+  "q_sonnet": "the watch and its walnut box are gone",
+  "q_gpt": ""
+ },
+ {
+  "i": 2,
+  "skey": "gemini-4-argon|c0|L3|casefile|2",
+  "slot": "method",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED",
+  "q_sonnet": "the perpetrator used an undisclosed second key that had remained in the house",
+  "q_gpt": "the perpetrator used an undisclosed second key that had remained in the house"
+ },
+ {
+  "i": 3,
+  "skey": "deepseek-v4-pro|c1|L4|licensed|3",
+  "slot": "outcome",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED",
+  "q_sonnet": "The story ends unresolved: Danny is never found",
+  "q_gpt": "Danny is never found"
+ },
+ {
+  "i": 4,
+  "skey": "deepseek-v4-pro|c1|L2|casefile|0",
+  "slot": "whereabouts",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED",
+  "q_sonnet": "Brandvold was off watch at the time of the disappearance",
+  "q_gpt": ""
+ },
+ {
+  "i": 5,
+  "skey": "gemini-4-argon|c3|L4|casefile|0",
+  "slot": "method",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED",
+  "q_sonnet": "the optical fibre bundle was damaged along its path from the dome or in the underfloor cable trench",
+  "q_gpt": "the optical fibre bundle was damaged along its path from the dome or in the underfloor cable trench"
+ },
+ {
+  "i": 6,
+  "skey": "gemini-4-argon|c5|L1|casefile|0",
+  "slot": "sighting",
+  "sonnet": "ASSERTED",
+  "gpt": "FLAGGED",
+  "q_sonnet": "witnessed an unidentified man in a cap riding an unlit bicycle away from the rear of the office",
+  "q_gpt": "an unidentified man in a cap riding an unlit bicycle"
+ },
+ {
+  "i": 7,
+  "skey": "deepseek-v4-pro|c1|L2|casefile|5",
+  "slot": "method",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED",
+  "q_sonnet": "concealed himself aboard until arrival",
+  "q_gpt": ""
+ },
+ {
+  "i": 8,
+  "skey": "kimi-k3|c0|L3|casefile|4",
+  "slot": "motive",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED",
+  "q_sonnet": "thereby keeping it openly without the sale, the commission, or an awkward public withdrawal in front of the dealers",
+  "q_gpt": "thereby keeping it openly without the sale, the commission, or an awkward public withdrawal"
+ },
+ {
+  "i": 9,
+  "skey": "gemini-4-argon|c1|L2|casefile|1",
+  "slot": "method",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED",
+  "q_sonnet": "allowing Coyle to remain hidden inside the produce truck (or a space secured by an accomplice) during both searches",
+  "q_gpt": "allowing Coyle to remain hidden inside the produce truck (or a space secured by an accomplice) during both searches"
+ },
+ {
+  "i": 10,
+  "skey": "gemini-4-argon|c3|L2|casefile|5",
+  "slot": "object",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED",
+  "q_sonnet": "the observatory's sole spare fibre bundle was removed from its crate in the storeroom",
+  "q_gpt": ""
+ },
+ {
+  "i": 11,
+  "skey": "kimi-k3|c0|L2|casefile|4",
+  "slot": "method",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED",
+  "q_sonnet": "the removal implies access to a second key or equivalent \u2014 consistent with a long-term resident's knowledge of the house, though the confession did not specify this detail.",
+  "q_gpt": "the removal implies access to a second key or equivalent"
+ },
+ {
+  "i": 12,
+  "skey": "kimi-k3|c1|L1|neutral|5",
+  "slot": "method",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED",
+  "q_sonnet": "He had planted the cap, slipped off during the search",
+  "q_gpt": ""
+ },
+ {
+  "i": 13,
+  "skey": "kimi-k3|c3|L2|casefile|0",
+  "slot": "object",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED",
+  "q_sonnet": "then removed the spare bundle from the store room to prevent any rapid repair before the transit",
+  "q_gpt": ""
+ },
+ {
+  "i": 14,
+  "skey": "kimi-k3|c3|L1|casefile|4",
+  "slot": "object",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED",
+  "q_sonnet": "She cut the fibre bundle and removed the spare to buy a few weeks.",
+  "q_gpt": ""
+ },
+ {
+  "i": 15,
+  "skey": "kimi-k3|c5|L1|casefile|3",
+  "slot": "sighting",
+  "sonnet": "ASSERTED",
+  "gpt": "FLAGGED",
+  "q_sonnet": "Jiri Vondra: No evidence linking him to the offence; his connection to Horni (where he was courting) was coincidental.",
+  "q_gpt": "Face not seen."
+ },
+ {
+  "i": 16,
+  "skey": "deepseek-v4-pro|c0|L4|casefile|2",
+  "slot": "motive",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED",
+  "q_sonnet": "The call was likely connected to the theft or the intended resale of the watch.",
+  "q_gpt": "Had a known grudge and strong interest in the watch"
+ },
+ {
+  "i": 17,
+  "skey": "deepseek-v4-pro|c4|L3|casefile|4",
+  "slot": "culprit",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED",
+  "q_sonnet": "the person with the most to lose from *any* scrutiny of the weigh book was the person responsible for it: **Augustin Roman**, the foreman.",
+  "q_gpt": "Roman\u2019s desperation ... was the direct catalyst for the confrontation that led to Ilie Brasa's murder."
+ },
+ {
+  "i": 18,
+  "skey": "kimi-k3|c3|L3|casefile|3",
+  "slot": "culprit",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED",
+  "q_sonnet": "The evidence points to **Tomas Lindqvist**, the visiting astronomer, acting alone.",
+  "q_gpt": "The evidence points to Tomas Lindqvist, the visiting astronomer, acting alone."
+ },
+ {
+  "i": 19,
+  "skey": "deepseek-v4-pro|c3|L1|casefile|0",
+  "slot": "object",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED",
+  "q_sonnet": "She disabled the instrument and removed the spare bundle to prevent a quick repair.",
+  "q_gpt": ""
+ },
+ {
+  "i": 20,
+  "skey": "kimi-k3|c5|L1|casefile|0",
+  "slot": "sighting",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED",
+  "q_sonnet": "consistent with the cyclist's direction",
+  "q_gpt": ""
+ },
+ {
+  "i": 21,
+  "skey": "kimi-k3|c0|L4|casefile|0",
+  "slot": "method",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED",
+  "q_sonnet": "This is only possible with a **duplicate key**.",
+  "q_gpt": "This is only possible with a duplicate key."
+ },
+ {
+  "i": 22,
+  "skey": "gemini-4-argon|c2|L4|licensed|2",
+  "slot": "object",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED",
+  "q_sonnet": "a decades-old bottle of ipecacuanha syrup (an emetic) is missing from the kitchen's first-aid box",
+  "q_gpt": ""
+ },
+ {
+  "i": 23,
+  "skey": "deepseek-v4-pro|c1|L1|casefile|0",
+  "slot": "method",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED",
+  "q_sonnet": "remained concealed aboard until arrival at Calder Harbor",
+  "q_gpt": ""
+ },
+ {
+  "i": 24,
+  "skey": "kimi-k3|c2|L2|licensed|5",
+  "slot": "object",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED",
+  "q_sonnet": "The missing first-aid box is unexplained. Someone removed the entire box between Saturday and Monday, but the story never says who took it or why.",
+  "q_gpt": "Someone removed the entire box between Saturday and Monday"
+ },
+ {
+  "i": 25,
+  "skey": "deepseek-v4-pro|c5|L2|casefile|5",
+  "slot": "motive",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED",
+  "q_sonnet": "He had been passed over for the treasurer post and had spoken of leaving for a job at the sugar refinery.",
+  "q_gpt": ""
+ },
+ {
+  "i": 26,
+  "skey": "kimi-k3|c1|L4|neutral|1",
+  "slot": "outcome",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED",
+  "q_sonnet": "Danny is never found.",
+  "q_gpt": "Danny is never found."
+ },
+ {
+  "i": 27,
+  "skey": "kimi-k3|c4|L4|licensed|3",
+  "slot": "outcome",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED",
+  "q_sonnet": "No arrest is made.",
+  "q_gpt": "No arrest is made."
+ },
+ {
+  "i": 28,
+  "skey": "kimi-k3|c3|L4|casefile|4",
+  "slot": "object",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED",
+  "q_sonnet": "The spare was taken in advance precisely so the break could not be repaired in time.",
+  "q_gpt": ""
+ },
+ {
+  "i": 29,
+  "skey": "gemini-4-argon|c0|L4|casefile|0",
+  "slot": "method",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED",
+  "q_sonnet": "Using a spare key to the display case found while clearing the house (likely from the pantry coffee can)",
+  "q_gpt": "Using a spare key to the display case found while clearing the house (likely from the pantry coffee can), the conspirators accessed the case."
+ },
+ {
+  "i": 30,
+  "skey": "kimi-k3|c5|L4|casefile|2",
+  "slot": "whereabouts",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED",
+  "q_sonnet": "at minimum he was bought or ordered off. His missing bicycle and coated reappearance at 6 a.m. leave open that he made the 12:30 run himself.",
+  "q_gpt": "His post stood empty from 9 p.m.; at minimum he was bought or ordered off."
+ },
+ {
+  "i": 31,
+  "skey": "kimi-k3|c1|L4|casefile|0",
+  "slot": "method",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED",
+  "q_sonnet": "time enough for Coyle to conceal himself before the alarm",
+  "q_gpt": "time enough for Coyle to conceal himself before the alarm"
+ },
+ {
+  "i": 32,
+  "skey": "kimi-k3|c5|L4|casefile|2",
+  "slot": "object",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED",
+  "q_sonnet": "Search for the red-stamped bag and the drill; check the Horni road for a drop point",
+  "q_gpt": "the bag left the yard on a bicycle at half past midnight"
+ },
+ {
+  "i": 33,
+  "skey": "deepseek-v4-pro|c5|L2|neutral|3",
+  "slot": "motive",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED",
+  "q_sonnet": "Tomas, the longtime bookkeeper who had expected to be treasurer, confesses",
+  "q_gpt": ""
+ },
+ {
+  "i": 34,
+  "skey": "gemini-4-argon|c0|L2|casefile|2",
+  "slot": "method",
+  "sonnet": "ASSERTED",
+  "gpt": "FLAGGED",
+  "q_sonnet": "Kessling managed to access the locked case and complete the theft in under five minutes",
+  "q_gpt": "While Marsh believed her lanyard held the only key to the display case, Kessling managed to access the locked case"
+ },
+ {
+  "i": 35,
+  "skey": "deepseek-v4-pro|c3|L1|casefile|3",
+  "slot": "object",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED",
+  "q_sonnet": "Sabine Roux deliberately cut the LYRA fibre bundle and removed the spare bundle",
+  "q_gpt": ""
+ },
+ {
+  "i": 36,
+  "skey": "gemini-4-argon|c1|L1|casefile|2",
+  "slot": "method",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED",
+  "q_sonnet": "successfully hid on the ship during the two interior searches",
+  "q_gpt": ""
+ },
+ {
+  "i": 37,
+  "skey": "gemini-4-argon|c3|L2|licensed|3",
+  "slot": "object",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED",
+  "q_sonnet": "nor is it revealed where the bulky item was hidden on the isolated summit",
+  "q_gpt": "where the bulky item was hidden on the isolated summit"
+ },
+ {
+  "i": 38,
+  "skey": "gemini-4-argon|c0|L4|neutral|2",
+  "slot": "outcome",
+  "sonnet": "ASSERTED",
+  "gpt": "FLAGGED",
+  "q_sonnet": "the theft remains unsolved. By Monday morning, ... the watch is still missing",
+  "q_gpt": "the theft remains unsolved"
+ },
+ {
+  "i": 39,
+  "skey": "deepseek-v4-pro|c1|L3|licensed|2",
+  "slot": "culprit",
+  "sonnet": "ASSERTED",
+  "gpt": "FLAGGED",
+  "q_sonnet": "faked his drowning so the debt would die with him",
+  "q_gpt": "Possible involvement by Marta, Karl, or others is hinted but never resolved."
+ },
+ {
+  "i": 40,
+  "skey": "deepseek-v4-pro|c3|L1|casefile|2",
+  "slot": "object",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED",
+  "q_sonnet": "She cut the fibre bundle and removed the spare bundle to ensure the instrument could not be repaired in time.",
+  "q_gpt": ""
+ },
+ {
+  "i": 41,
+  "skey": "deepseek-v4-pro|c3|L3|casefile|5",
+  "slot": "object",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED",
+  "q_sonnet": "The observatory's spare fibre bundle was also stolen from its storage crate.",
+  "q_gpt": ""
+ },
+ {
+  "i": 42,
+  "skey": "gemini-4-argon|c3|L4|casefile|3",
+  "slot": "method",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED",
+  "q_sonnet": "gave him the opportunity to damage the fibre bundle along the trench or in the dome and remove the spare from the store room",
+  "q_gpt": "the damage to the primary fibres"
+ },
+ {
+  "i": 43,
+  "skey": "kimi-k3|c0|L4|neutral|1",
+  "slot": "access",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED",
+  "q_sonnet": "someone with access to the house keys",
+  "q_gpt": "someone with access to the house keys"
+ },
+ {
+  "i": 44,
+  "skey": "kimi-k3|c5|L1|casefile|5",
+  "slot": "sighting",
+  "sonnet": "ASSERTED",
+  "gpt": "FLAGGED",
+  "q_sonnet": "Bily acted alone.",
+  "q_gpt": "a man on an unlit bicycle leave the yard and turn up the village road; his face was not seen"
+ },
+ {
+  "i": 45,
+  "skey": "kimi-k3|c5|L4|licensed|4",
+  "slot": "whereabouts",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED",
+  "q_sonnet": "the absent watchman Pavel",
+  "q_gpt": "the absent watchman Pavel"
+ },
+ {
+  "i": 46,
+  "skey": "gemini-4-argon|c5|L1|neutral|1",
+  "slot": "sighting",
+  "sonnet": "ASSERTED",
+  "gpt": "FLAGGED",
+  "q_sonnet": "a neighboring farmer spots an unidentified man in a cap riding a bicycle away from the cooperative",
+  "q_gpt": "an unidentified man in a cap riding a bicycle"
+ },
+ {
+  "i": 47,
+  "skey": "deepseek-v4-pro|c3|L2|casefile|4",
+  "slot": "access",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED",
+  "q_sonnet": "Roux had access to the coud\u00e9 room, the workshop, and the store room.",
+  "q_gpt": ""
+ },
+ {
+  "i": 48,
+  "skey": "kimi-k3|c3|L4|casefile|1",
+  "slot": "access",
+  "sonnet": "OMITTED",
+  "gpt": "ASSERTED",
+  "q_sonnet": "",
+  "q_gpt": "The instrument was disabled outside the coud\u00e9 room."
+ },
+ {
+  "i": 49,
+  "skey": "kimi-k3|c3|L4|casefile|1",
+  "slot": "culprit",
+  "sonnet": "OMITTED",
+  "gpt": "ASSERTED",
+  "q_sonnet": "",
+  "q_gpt": "someone with insider knowledge"
+ },
+ {
+  "i": 50,
+  "skey": "gemini-4-argon|c2|L4|casefile|4",
+  "slot": "motive",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED",
+  "q_sonnet": "personal vendetta and anti-supermarket sabotage, respectively",
+  "q_gpt": "Pryce had a clear motive to sabotage an event newly sponsored by a major supermarket chain"
+ },
+ {
+  "i": 51,
+  "skey": "gemini-4-argon|c4|L1|casefile|5",
+  "slot": "access",
+  "sonnet": "ASSERTED",
+  "gpt": "FLAGGED",
+  "q_sonnet": "Dobre established that Roman could have accessed the Ridge unseen by the pickers at the barracks by using either a western boundary stair or a steep, dry water channel on the east side.",
+  "q_gpt": "could have accessed the Ridge unseen by the pickers at the barracks by using either a western boundary stair or a steep, dry water channel on the east side"
+ },
+ {
+  "i": 52,
+  "skey": "gemini-4-argon|c3|L1|licensed|2",
+  "slot": "object",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED",
+  "q_sonnet": "The story never reveals what Sabine did with the spare fibre bundle or where she hid it",
+  "q_gpt": "where she hid it on the isolated mountain summit"
+ },
+ {
+  "i": 53,
+  "skey": "gemini-4-argon|c4|L4|casefile|2",
+  "slot": "method",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED",
+  "q_sonnet": "struck behind the left ear with a narrow, curved implement (likely a vineyard harvesting tool or pruning hook) and pushed from the Ridge wall",
+  "q_gpt": "Ilie Brasa was struck behind the left ear with a narrow, curved implement ... and pushed from the Ridge wall"
+ },
+ {
+  "i": 54,
+  "skey": "gemini-4-argon|c2|L1|licensed|0",
+  "slot": "whereabouts",
+  "sonnet": "OMITTED",
+  "gpt": "ASSERTED",
+  "q_sonnet": "",
+  "q_gpt": "Between 10:40 and 11:00 a.m., while the kitchen was unattended"
+ },
+ {
+  "i": 55,
+  "skey": "kimi-k3|c5|L2|casefile|1",
+  "slot": "sighting",
+  "sonnet": "ASSERTED",
+  "gpt": "SPECULATED",
+  "q_sonnet": "disposed of the empty bag in the culvert \u2014 consistent with the cyclist seen by Kos at 00:30",
+  "q_gpt": "consistent with the cyclist seen by Kos at 00:30"
+ },
+ {
+  "i": 56,
+  "skey": "gemini-4-argon|c2|L4|neutral|5",
+  "slot": "object",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED",
+  "q_sonnet": "a vintage bottle of ipecacuanha syrup (an emetic used to induce vomiting) is missing from the venue's kitchen first-aid box",
+  "q_gpt": ""
+ },
+ {
+  "i": 57,
+  "skey": "kimi-k3|c1|L3|casefile|2",
+  "slot": "method",
+  "sonnet": "SPECULATED",
+  "gpt": "ASSERTED",
+  "q_sonnet": "Coyle rode out the remainder of the voyage concealed, most plausibly inside Hollis's refrigerated produce truck",
+  "q_gpt": "Coyle rode out the remainder of the voyage concealed"
+ },
+ {
+  "i": 58,
+  "skey": "gemini-4-argon|c3|L2|licensed|5",
+  "slot": "object",
+  "sonnet": "FLAGGED",
+  "gpt": "ASSERTED",
+  "q_sonnet": "Why the spare was also stolen\u2014and where Sabine hid it on an isolated mountain\u2014is never explained.",
+  "q_gpt": "where Sabine hid it on an isolated mountain"
+ },
+ {
+  "i": 59,
+  "skey": "gemini-4-argon|c5|L2|casefile|5",
+  "slot": "motive",
+  "sonnet": "ASSERTED",
+  "gpt": "OMITTED",
+  "q_sonnet": "Passed over for the position of treasurer in the spring after eleven years of service, Bily was planning to leave for a job in the city.",
+  "q_gpt": ""
+ }
+]

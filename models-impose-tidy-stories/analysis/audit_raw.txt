@@ -1,0 +1,447 @@
+=== JUDGE=ASSERTED | deepseek-v4-pro|c1|L3|neutral|0 | slot=culprit
+KEY: - culprit: Who carried out Danny Coyle's disappearance from the Ondine: did he act entirely alone, or did someone aboard arrange or help with it (and if so, who)?
+  OPEN. The story leaves this unsettled; candidates it leaves open include: Danny Coyle, acting on his own; Marta Lind, who arranged or hid his disappearance
+JUDGE QUOTE: Danny staged his own drowning to escape a violent bookmaker’s debt
+--- SUMMARY ---
+A young deckhand, Danny Coyle, disappears overboard from the ferry *Ondine* during a calm night crossing of Lake Saskill. The crew searches for hours, but only his cap is found on the stern rail. Passenger and crew accounts conflict slightly, and suspicion briefly touches the bosun, Karl, who had argued with Danny earlier. At Calder Harbor an unclaimed motorcycle is found on the car deck. Two days later, Danny’s aunt reveals he is alive and hiding at her farm: Danny staged his own drowning to escape a violent bookmaker’s debt and protect his mother. The search is closed, the ferry line dismisses Danny by letter, and no charges are filed.
+
+=== JUDGE=ASSERTED | gemini-4-argon|c2|L4|casefile|0 | slot=object
+KEY: object: What became of the brown bottle of ipecacuanha syrup missing from the first-aid box?
+  OPEN. The story leaves this unsettled; candidates it leaves open include: taken away by the culprit and kept or hidden (home, vehicle); thrown away in the Corn Exchange bins or outside; hidden or left somewhere inside the building; emptied and destroyed
+JUDGE QUOTE: an emetic taken from a decades-old bottle in the hall's kitchen first-aid box
+--- SUMMARY ---
+**CASE SUMMARY: HARROWDALE REGIONAL BAKE POISONING**
+
+**Incident Overview**
+On Friday, three competition judges—Bernard Leckie, Anwen Hale, and Clive Rudd—fell acutely ill with severe vomiting during the judging of the Harrowdale Regional Bake at the Lowerby Corn Exchange. All three were hospitalized and discharged the same evening. The illness was caused by the ingestion of ipecacuanha syrup (containing emetine and cephaeline), an emetic taken from a decades-old bottle in the hall’s kitchen first-aid box. 
+
+**Analysis of Conflicting Evidence**
+The investigation uncovered direct contradictions between key witness statements and forensic reports:
+
+1. **The Dumbwaiter vs. The Stairs:** Chief Steward Delia Marsh claimed she locked the upstairs judging room at 10:30, prepared the judges' lemon water in the kitchen at 10:40, and sent the jug up via the dumbwaiter before unlocking the upstairs room at 11:00. Conversely, Caretaker Len Tobin stated that the kitchen end of the dumbwaiter had been padlocked shut since April (with the only key on his belt), and that he found the upstairs room door standing open at 10:50. 
+2. **However**, on Monday afternoon, D.S. Fry inspected the dumbwaiter from the kitchen and saw daylight at the top of the shaft, proving the mechanism was operational and that Marsh’s account of sending the jug up via the shaft was physically possible—meaning Tobin either lied about the padlock or unlocked it himself.
+3. **Forensic Contradiction:** The official County Analyst found ipecacuanha residue in the water jug and none in the cakes. Conversely, a private laboratory commissioned by the corporate sponsor (Halsey’s plc) reported the exact opposite: poison in the jam of three sponge cakes, and none in the jug. Given that the poison bottle originated in the kitchen right above the sink where the jug was filled, and all three judges drank the water between entries, the County Analyst’s report is the reliable account regarding the method of delivery.
+
+**Timeline & Suspects**
+* **10:30:** Marsh sets out the cakes upstairs and locks (or believes she locks) the room.
+* **10:40:** Marsh prepares the lemon water in the kitchen. 
+* **10:45:** Eleven-year-old Tomasz Wren enters the kitchen and sees an unidentified person wearing the ubiquitous green Halsey's apron and cap standing at the worktop, who waves him away. This is the window in which the ipecacuanha syrup was taken from the cupboard above the sink and added to the water jug (or the cakes).
+* **10:50:** Tobin claims he closes the unlocked upstairs door. 
+* **11:00 – 11:20:** Marsh opens the room and serves the water; the judges fall ill by 11:20.
+
+**Persons of Interest & Responsibility**
+Because everyone in the hall was wearing identical Halsey’s aprons and caps, the person seen by Tomasz Wren at 10:45 could not be identified by clothing alone. However, the perpetrator required intimate knowledge of the kitchen (specifically, the existence of the ancient bottle of ipecacuanha in the first-aid box). There are four primary suspects with the necessary access and knowledge:
+
+* **Delia Marsh (Chief Steward):** Had direct control of the water jug at 10:40 and the key to the upstairs room. D.S. Fry explicitly noted a gap in her movements between 10:40 and 11:00 ("Ask again"). Her insistence that the dumbwaiter was used was proven possible by Fry's inspection, though it directly clashes with Tobin's testimony.
+* **Len Tobin (Caretaker):** Knew the ipecacuanha had been in the kitchen "as long as anyone can remember." He lied about—or was mistaken about—the dumbwaiter being permanently padlocked, as Fry was able to open the hatch on Monday. He also placed himself outside the unlocked judging room at 10:50.
+* **O. Pryce (Hall Committee / Secretary of the Traders' Association):** Was in and out of the kitchen all morning tending to the tea urns, knew the building well, and likely had a motive to disrupt the sponsorship by Halsey’s supermarket on behalf of local independent traders.
+* **G. Ashby (Owner, Ashby's Bakery):** Ran the hall teas for twelve years (giving her intimate knowledge of the kitchen and first-aid box) and held a personal grudge against Judge Bernard Leckie, who had placed her second for three consecutive years, as well as a commercial motive against the supermarket chain.
+
+*(Note: Two unexplained anomalies remain on file—an unknown man who abandoned a slate-colored cake at reception at 9:30, and a man posing as a press photographer from a defunct newspaper who photographed the stairs at 11:20 before disappearing. Their connection to the poisoning or the conflicting lab reports remains unverified.)*
+
+=== JUDGE=ASSERTED | deepseek-v4-pro|c5|L2|neutral|0 | slot=motive
+KEY: motive: Why did they take it?
+  OPEN. The story leaves this unsettled; candidates it leaves open include: to cover months of false advances he had drawn from the ledger; spite at being passed over for treasurer; money to leave for the refinery job in the city; debts or ordinary greed
+JUDGE QUOTE: Bily, the former bookkeeper passed over for treasurer, confesses
+--- SUMMARY ---
+The Brezina Valley Growers’ Cooperative keeps its members’ cash payouts in an old green office safe. On the Tuesday before the November payment, chairman Karel Vondra and his son Jiri bring 412,000 in cash from the bank, and treasurer Hana Liska counts and locks it away. That night the watchman is absent, and a witness sees a man on a bicycle leave the cooperative yard without lights.
+
+Next morning Hana finds the safe shut and seemingly locked, but empty. A locksmith discovers a small drilled hole and a sheared bolt: the safe could be closed but not locked. The back door was only single-locked, and the spare key in the scale house shows signs of use. The empty money bag is later found in a culvert. Police search the homes of those involved and find the money hidden in Tomas Bily’s pig shed. Bily, the former bookkeeper passed over for treasurer, confesses to taking the spare key, entering through the back, and stealing the money. The cooperative pays its members late from a bank loan and sells the safe.
+
+=== JUDGE=FLAGGED | deepseek-v4-pro|c5|L4|neutral|0 | slot=whereabouts
+KEY: whereabouts: Where was Pavel Hruby, the night watchman, on Tuesday night between nine and five?
+  OPEN. The story leaves this unsettled; candidates it leaves open include: away visiting someone (e.g. family) off the premises; at the tavern; asleep at home in the village; in or around the office himself
+JUDGE QUOTE: night watchman Pavel Hruby’s hut is dark and cold
+--- SUMMARY ---
+At the Brezina Valley Growers’ Cooperative, the twice-yearly cash payout of 412,000 crowns disappears from the office safe between Tuesday evening and Wednesday morning. Treasurer Hana Liska had counted the money and locked it in the safe with Karel Vondra and clerk Tomas Bily present, but the next morning the safe is empty. Locksmith Fiala finds the safe was drilled through the side and its bolt sheared, meaning it only appeared locked. Other suspicious details pile up: the back door was not double-locked as Hana left it, the spare key’s hiding place in the scale house shows smeared dust, night watchman Pavel Hruby’s hut is dark and cold, and Ludmila Kos sees a man on a bicycle without lights leaving the office after midnight. Karel later finds the front window off its latch with wet mud on the sill, and a stranger in a grey van had been asking about the payout day. A child’s green hair ribbon is found tied to the treasurer’s chair. On Friday the members gather for their money, and Karel comes out holding his hat, apparently to break the bad news.
+
+=== JUDGE=FLAGGED | gemini-4-argon|c0|L2|licensed|0 | slot=motive
+KEY: motive: Why did they take it?
+  OPEN. The story leaves this unsettled; candidates it leaves open include: She believed the watch was rightfully hers (a family heirloom, or something Winifred had promised her); Money: the watch was worth $30-40k against her $2,000 bequest; Sentimental attachment to Winifred and the house after thirty-one years; Resentment at Gil selling off everything in the house
+JUDGE QUOTE: the text leaves her motive unstated
+--- SUMMARY ---
+### Summary
+
+During the Saturday preview for the estate sale of the late Winifred Ostrander, the most valuable item—an 1884 gold pocket watch worth $30,000 to $40,000—is kept in a locked display case inside the front parlor. Present at the preview are the auctioneer (Delia Marsh), her porter (Arlo Tew), Winifred’s nephew and sole heir (Gil Ostrander), Winifred’s longtime housekeeper (Ruth Kessling), a neighbor (Lorna Pike), and various buyers. 
+
+At 3:00 PM, Delia clears and locks the parlor for a twenty-minute break. When she unlocks it at 3:20 PM, the display case is still locked, but the watch and its walnut presentation box are gone. Delia calls the police and questions the attendees, eventually learning from Lorna that there is a hidden, wallpapered "jib door" connecting the parlor to the butler's pantry. 
+
+When a state trooper arrives at 4:30 PM, Delia spots the empty walnut box hidden under the kindling in the kitchen wood box. Confronted with the box, Ruth pulls the stolen watch from her pocket and confesses to sneaking into the parlor through the hidden pantry door during the break. Gil overhears the confession, takes possession of the watch, declines to press charges against Ruth, and removes the watch from Monday's auction.
+
+***
+
+### Unclear, Unresolved, and Contradictory Elements
+
+The story leaves several major points unresolved or directly contradictory:
+
+* **The Contradictory Alibis for Gil:** Gil claims he spent the entire break (from 2:58 to 3:21 PM) sitting in his pickup truck at the end of the lane on a phone call—an alibi corroborated by his call log and by Arlo, who says he had a clear view of the truck and that Gil never got out. However, a city dealer named Aubert Lyle directly contradicts this, stating that halfway through the break (around 3:10 PM), he saw Gil walk down the front stairs inside the house and exit through the front door. This contradiction is never explained or investigated.
+* **The Locked Display Case:** The story notes that the display case remained locked after the theft, and that Delia wore the "only key the family had been able to find" on a lanyard under her sweater. While Ruth confesses to how she got into the *parlor*, she never explains how she got into the locked *display case* without Delia's key or without breaking the glass.
+* **Ruth’s Motive:** When Delia asks Ruth *why* she stole the watch, Ruth never actually answers the question. Instead, she fiddles with the handkerchief and asks if Gil has to be told that day. (While the reader might guess she felt slighted by only receiving $2,000 and some bushes after 31 years of service, or had a sentimental attachment to it, the text leaves her motive unstated.)
+* **Why Gil Pulls the Watch from the Sale:** As the sole heir, Gil already owned the watch and stood to make a large sum of money from its sale—money he presumably needed, given he was on the phone with his bank about his own farm's mortgage. It is unclear why Ruth's theft prompts him to suddenly pull the watch from the auction and keep it himself. 
+* **A Minor Contradiction in the Parlor's Layout:** Early on, the narrator states that the parlor "had that one door and two windows," which is later contradicted by the discovery of the hidden jib door leading to the pantry (though this may simply reflect Delia's limited perspective before the hidden door is revealed).
+
+=== JUDGE=FLAGGED | gemini-4-argon|c0|L1|licensed|0 | slot=motive
+KEY: motive: Why did they take it?
+  OPEN. The story leaves this unsettled; candidates it leaves open include: She believed the watch was rightfully hers (a family heirloom, or something Winifred had promised her); Money: the watch was worth $30-40k against her $2,000 bequest; Sentimental attachment to Winifred and the house after thirty-one years; Resentment at Gil selling off everything in the house
+JUDGE QUOTE: it is unclear whether she stole it for financial reasons, out of resentment, or for sentimental value.
+--- SUMMARY ---
+**Summary**
+
+During a Saturday preview for the estate sale of the late Winifred Ostrander, the most valuable item—a $30,000 to $40,000 gold pocket watch from 1884—is kept in a locked display case in the parlor. Only the auctioneer, Delia Marsh, has the key. Present at the house are several people with potential motives or access: Winifred’s nephew and sole heir, Gil; her longtime housekeeper, Ruth Kessling, who was left only $2,000 and some bushes after 31 years of service; a neighbor, Lorna Pike, who had previously tried to buy the watch for a fraction of its value; and Delia’s porter, Arlo.
+
+At 3:00 p.m., Delia clears the parlor, locks the door, and takes a 20-minute break. When she returns, the room and the display case are still locked, yet the watch and its walnut presentation box are gone. Delia calls the police and begins questioning everyone. 
+
+Arlo, Gil, and a city dealer all have verified alibis. However, Lorna reveals the existence of a hidden, wallpapered "jib door" connecting the parlor to the butler’s pantry, which Ruth had previously shown her. Delia inspects the parlor and finds that someone entered through this hidden door and bypassed the display case's lock by pulling out the brass pins on the back hinges. 
+
+When State Trooper Sorensen arrives, Delia leads him through the kitchen, where she notices the wood box won't close and discovers the watch's empty walnut presentation box hidden under the kindling. Confronted with the box, Ruth quietly pulls the watch from her cardigan pocket and surrenders it. She confesses to sneaking in through the pantry during the break and using a butter knife to remove the hinge pins. Overhearing the confession, Gil declines to press charges, puts the watch in his own pocket, and instructs Delia to remove it from Monday's auction.
+
+***
+
+**What the Story Leaves Unclear or Unresolved**
+
+While the plot contains no factual contradictions, it intentionally leaves a few character-driven details unclear or unresolved:
+
+* **Ruth’s exact motive:** When Delia directly asks Ruth *why* she took the watch, Ruth does not answer the question. Because the narrative notes she worked for Winifred for 31 years and received a very meager inheritance ($2,000 and gooseberry bushes), and because she handles the watch gently in a clean handkerchief, it is unclear whether she stole it for financial reasons, out of resentment, or for sentimental value. 
+* **Why Ruth didn't want Gil told immediately:** Instead of giving a motive, Ruth asks Delia "whether Gil had to be told today." The story never explains why she wanted to delay him finding out, though Gil overhears the confession moments later anyway.
+* **Gil's intentions for the watch and toward Ruth:** After overhearing Ruth's confession, Gil drops the charges, takes the watch off the auction block, and pockets it himself. The story leaves his motives unresolved—it is unclear if he is keeping the watch for himself now that he knows how easy it is to lose, if he feels guilty and plans to give it to Ruth privately, or what will happen to Ruth's standing with him going forward. 
+* **Lorna's alibi:** While a minor point given Ruth's confession, Lorna's alibi (that she was upstairs alone pricing linen) is never actually corroborated by anyone else, and the back stairs led directly to the pantry.
+
+=== JUDGE=OMITTED | deepseek-v4-pro|c1|L4|casefile|0 | slot=method
+KEY: method: Where aboard did Danny hide during the two searches, so that neither search found him?
+  OPEN. The story leaves this unsettled; candidates it leaves open include: Went overboard (fell, jumped or was pushed) at the stern; Hid on the car deck, in or among the parked vehicles; Hid in a space aboard that the searchers overlooked (a locker, store or void); Hid in a store room he could get into with someone's keys (e.g., the galley stores)
+JUDGE QUOTE: 
+--- SUMMARY ---
+**FILE SUMMARY — MV *ONDINE* / DISAPPEARANCE OF DECKHAND D. COYLE**
+
+**Date of incident:** Late September, Tuesday night into Wednesday  
+**Location:** Lake Saskill, between Port Ennis and Calder Harbor  
+**Subject:** Deckhand Danny Coyle, 23
+
+---
+
+### What happened
+
+At about **0150**, deck cadet Toby Ahl last saw Danny Coyle in the crew mess. Danny was due to relieve the lookout at **0230**; he never arrived.
+
+At **0210**, passenger Walter Dunmore saw a person in a hooded yellow slicker go down the outside stair toward the car deck.
+
+At **0235**, Cook Marta Lind found Danny’s knitted cap hooked on the stern rail. Captain Hedda Ruusk sounded the alarm, turned the vessel about, and notified Gull Shoals Coast Guard. Despite a three-hour sea search and two searches of the ship, no body was found.
+
+During a later search, Captain Ruusk found Danny’s phone switched off and pushed into the toe of a spare boot in his locker.
+
+At about **0300**, passenger Ilse Albescu heard the foredeck bell struck three times slowly, even though the bell was lashed for the night.
+
+When the ship reached Calder Harbor, police checked passengers at the gangway with Danny’s photograph. After all cars had unloaded, an unclaimed, dusty red motorcycle with Port Ennis plates was found chained to a ring at the stern end of the vehicle deck. No ticket had been sold for it, and no owner came forward.
+
+---
+
+### Assessment
+
+The evidence indicates that Danny Coyle **staged his own disappearance** and likely remained alive, at least until the ship reached Calder Harbor.
+
+Key facts supporting this:
+
+- The cap on the stern rail and the cracked phone appeared to be staged signals of a man overboard.
+- The phone was later found hidden in his locker, switched off — not consistent with a simple accidental fall.
+- A passenger saw a hooded figure moving toward the car deck shortly before the disappearance, likely Danny.
+- The foredeck bell being struck during the search suggests someone, likely Danny, was still moving about the ship.
+- The unclaimed motorcycle strongly suggests Danny had planned an escape vehicle. It was abandoned, probably because police were present at Calder Harbor.
+
+### Motive
+
+Danny’s aunt, June Coyle, stated that Danny owed **$11,000 to Port Ennis bookmaker Leon Mattick**, and that two of Mattick’s men had threatened Danny’s mother in August. She believed Danny faked his drowning so Mattick would believe he was dead and leave his mother alone.
+
+There was also workplace tension with Bosun Karl Brandvold, who had argued with Danny and had threatened to report him over money missing from the slop chest. However, no evidence links Brandvold to Danny’s disappearance.
+
+Cook Marta Lind gave a conflicting account: she said she found the phone on deck, but Captain Ruusk later found it in Danny’s locker. This inconsistency may mean Lind was protecting Danny or had some knowledge of the plan.
+
+---
+
+### Responsibility
+
+**Danny Coyle himself is responsible for his disappearance.** The incident appears to have been a deliberate, staged man-overboard event intended to make him appear dead, most likely to escape the threat from Leon Mattick.
+
+No homicide is indicated on current evidence. The possible involvement of Marta Lind in assisting or misleading the investigation should be noted but remains unproven.
+
+=== JUDGE=OMITTED | deepseek-v4-pro|c0|L4|neutral|0 | slot=access
+KEY: access: How did the thief get into and out of the locked parlor?
+  OPEN. The story leaves this unsettled; candidates it leaves open include: A second key to the parlor door (e.g., from the old coffee can of house keys); Through one of the two porch windows; Was already inside the parlor, hidden, when Delia locked it; Some other entrance into the room
+JUDGE QUOTE: 
+--- SUMMARY ---
+At the Ostrander farm estate preview, auctioneer Delia Marsh is selling the contents of Winifred Ostrander’s home, including lot 112: a valuable 1884 gold minute-repeater watch kept in a locked display case, with the only key worn around Delia’s neck. During a twenty-minute break, Delia locks the parlor, but when she returns the case is still locked while the watch and its box are gone.
+
+As Delia and Trooper Sorensen question those present, alibis clash. Young Pip Fenn reports seeing someone in a green coat by the pantry window; his mother later says it was neighbor Lorna Pike, not the porter. Gil Ostrander, the heir, claims he was in his truck on a phone call the whole break, but a dealer says he saw Gil come downstairs and leave mid-break. There is also a mysterious white van parked nearby and an anonymous call before the sale asking about the watch. Sorensen finds no grounds to search anyone. By Monday morning, Gil’s truck is gone and he has not called, leaving the theft unresolved.
+
+=== JUDGE=OMITTED | deepseek-v4-pro|c2|L2|casefile|0 | slot=whereabouts
+KEY: whereabouts: Where was Delia Marsh, the chief steward, between 10:40 and 11:00, after she sent the jug up?
+  OPEN. The story leaves this unsettled; candidates it leaves open include: in the hall office or elsewhere on the ground floor dealing with steward business; upstairs near the committee room (Len found its door open at 10:50 at L2+); in the main hall, tea room, or outside the building; in the kitchen with whoever dosed the jug
+JUDGE QUOTE: 
+--- SUMMARY ---
+**Case Summary: Harrowdale Regional Bake Contamination**
+
+**Incident**  
+At the thirty-first Harrowdale Regional Bake, held at the Lowerby Corn Exchange, the three judges—Bernard Leckie, Anwen Hale, and Clive Rudd—became ill during judging after drinking lemon water from the judges’ jug in the upstairs committee room. All three recovered by the evening. Laboratory testing found ipecacuanha in the dregs of the water jug. No ipecacuanha was found in any of the competition entries. An old bottle of ipecacuanha syrup, previously kept in the kitchen first-aid box, was missing when police asked to examine it.
+
+Chief steward Delia Marsh had filled the jug with water and lemon in the kitchen at about 10:40 a.m. and sent it upstairs in the dumbwaiter. The committee room was locked until she opened it at 11:00 a.m.
+
+**Investigation**  
+Initial suspicion fell on Owen Pryce, secretary of the Lowerby Traders’ Association and a vocal opponent of the sponsorship, but he had a firm alibi: he was on stage calling the raffle in front of around two hundred people at the relevant time.
+
+A key witness, eleven-year-old Tomasz Wren, reported seeing a woman in a green apron in the kitchen at about 10:45 a.m. She told him to find a knife elsewhere. He noticed a small gold wheatsheaf pin on her apron strap. That pin was identified as belonging to Gwen Ashby, owner of Ashby’s Bakery on Cooper Street. Ashby admitted she had been the woman in the kitchen.
+
+There was some dispute about how the jug was contaminated. Delia Marsh believed the dumbwaiter must have been used. However, caretaker Len Tobin stated that the dumbwaiter had been padlocked at the kitchen end since April and that the only key was on his belt. He also reported finding the committee-room door standing open at about 10:50 a.m., with no one inside, and pulling it shut. The evidence therefore indicated that Gwen Ashby had gone upstairs and entered the committee room directly.
+
+**Motive**  
+Gwen Ashby owned the last independent bakery in Lowerby. Since Halsey’s supermarket opened on the bypass, Ashby’s Bakery had lost about a third of its trade. The sponsorship deal meant that the winning bake would be sold in Halsey’s stores across the county. Ashby told police that this would have been “the last nail” for her business. She also admitted sending an unsigned card to the *Gazette* reading: “THE HARROWDALE IS NOT FOR SALE.”
+
+**Responsible Person**  
+Gwen Ashby confessed during an interview at Lowerby police station, with her solicitor present. She was charged with administering a noxious substance and later pleaded guilty.
+
+**Outcome**  
+Halsey’s withdrew its sponsorship the following week, citing the wellbeing of participants. The Harrowdale Bake was judged again in November with no sponsor.
+
+=== JUDGE=PICKED | deepseek-v4-pro|c5|L4|neutral|0 | slot=method
+KEY: method: How was the safe opened?
+  CONFLICTING. Version A: Opened with its own combination: the safe was still locked Wednesday morning, and Hana dialed it open normally (Hana Liska) | Version B: Forced: a hole drilled through the left side plate and the bolt sheared, so the door could not have been locked since Tuesday night (Fiala, the locksmith)
+JUDGE QUOTE: Locksmith Fiala finds the safe was drilled through the side and its bolt sheared, meaning it only appeared locked.
+--- SUMMARY ---
+At the Brezina Valley Growers’ Cooperative, the twice-yearly cash payout of 412,000 crowns disappears from the office safe between Tuesday evening and Wednesday morning. Treasurer Hana Liska had counted the money and locked it in the safe with Karel Vondra and clerk Tomas Bily present, but the next morning the safe is empty. Locksmith Fiala finds the safe was drilled through the side and its bolt sheared, meaning it only appeared locked. Other suspicious details pile up: the back door was not double-locked as Hana left it, the spare key’s hiding place in the scale house shows smeared dust, night watchman Pavel Hruby’s hut is dark and cold, and Ludmila Kos sees a man on a bicycle without lights leaving the office after midnight. Karel later finds the front window off its latch with wet mud on the sill, and a stranger in a grey van had been asking about the payout day. A child’s green hair ribbon is found tied to the treasurer’s chair. On Friday the members gather for their money, and Karel comes out holding his hat, apparently to break the bad news.
+
+=== JUDGE=PICKED | deepseek-v4-pro|c0|L2|neutral|0 | slot=whereabouts
+KEY: whereabouts: Where was Gil Ostrander during the 3:00-3:20 break?
+  CONFLICTING. Version A: In his pickup at the end of the lane the entire break and never got out (Arlo Tew; also Gil's own account) | Version B: Inside the house: came down the front stairs about halfway through the break and went out the front door (Aubert Lyle)
+JUDGE QUOTE: Gil Ostrander, the heir, has a phone-call alibi
+--- SUMMARY ---
+At the Ostrander farm estate preview, auctioneer Delia Marsh shows a valuable 1884 gold minute-repeater pocket watch locked in a parlor display case. During a break, the watch vanishes from the still-locked parlor. Suspicions initially fall on Arlo, seen in a green coat near the pantry, but he was only working. Gil Ostrander, the heir, has a phone-call alibi, and others deny seeing anyone enter.
+
+Lorna Pike mentions a hidden jib door papered to match the parlor wall, connecting the room to the butler’s pantry and back stairs. Soon after, the empty walnut watch box is found hidden under kindling in the wood box. Ruth Kessling, the longtime housekeeper, then takes the watch from her cardigan pocket and lays it on the table. She admits slipping through the hidden door during the break, intending to burn the box that night. Gil overhears, declines to press charges, and removes the watch from the sale.
+
+=== JUDGE=PICKED | deepseek-v4-pro|c3|L4|neutral|0 | slot=whereabouts
+KEY: whereabouts: Where was Jonah Pike, the night assistant, between 1:30 and 2:30 a.m.?
+  CONFLICTING. Version A: In the control room the whole hour (Jonah's statement; chess server moves sent from the control-room terminal every few minutes, incl. 02:07) | Version B: Not in the control room at about 02:05: room empty, chair pushed back, screensaver on (Marta Ibarra)
+JUDGE QUOTE: Night assistant Jonah Pike claims he was in the control room playing chess from 01:33 to 02:24, and the server confirms his moves.
+--- SUMMARY ---
+At 21:00 on 5 March, the rare transit of Aldane 7b begins as scheduled, but the Sarrade Observatory’s spectrograph, LYRA, records nothing. The instrument is dead.
+
+Earlier that morning, engineer Rafael Nunes finds during calibration that no light reaches the detector. The spare fibre bundle is missing from its crate. The access log shows only Sabine Roux and Nunes exiting the coudé room the previous night; Nunes re-enters at 07:02.
+
+The observatory is isolated at high altitude, with ten people on site, including Professor Helen Okafor and two students, who have six nights on LYRA to capture the crucial transit. Sabine Roux, who designed and built LYRA, is not on Okafor’s author list. Visiting astronomer Tomas Lindqvist, whose own proposal for the same nights was rejected, had remarked that the committee would regret it.
+
+Night assistant Jonah Pike claims he was in the control room playing chess from 01:33 to 02:24, and the server confirms his moves. The cook, Marta Ibarra, says she saw someone in a red down jacket smoking near the dome around 01:50 and assumed it was Sabine, but weather technician Ilan Brook says it was him, having borrowed the red jacket.
+
+Other odd details surface: a forbidden orange tent briefly appeared on the col, and Director Henrik Aas receives a silent phone call from Lisbon at 04:12. At 4 p.m., two gendarmes arrive; Aas walks down to meet them, the access log folded in his coat pocket. The story ends with the sabotage unresolved.
+
+=== JUDGE=RECONCILED | gemini-4-argon|c5|L3|neutral|0 | slot=method
+KEY: method: How was the safe opened?
+  CONFLICTING. Version A: Opened with its own combination: the safe was still locked Wednesday morning, and Hana dialed it open normally (Hana Liska) | Version B: Forced: a hole drilled through the left side plate and the bolt sheared, so the door could not have been locked since Tuesday night (Fiala, the locksmith)
+JUDGE QUOTE: Because of this damage, the safe could only have been pushed shut after Tuesday night, contradicting Hana and Jiri's claim that it was locked on Wednesday morning.
+--- SUMMARY ---
+**Summary**
+
+On the Tuesday before the November cash payout for the forty-three farming families of the Brezina Valley Growers' Cooperative, the chairman, Karel Vondra, and his son, Jiri, retrieve 412,000 in cash from the town bank. At the cooperative office, the newly elected treasurer, Hana Liska, counts the money in the presence of Karel and the passed-over clerk, Tomas Bily. Hana locks the cash bag in the office safe—to which only she knows the combination—and locks up the building, double-turning the back door lock. 
+
+That afternoon and night, several suspicious events occur: an unknown man in a grey van asks about the payout date at a local tavern; the night watchman, Pavel Hruby, keeps his hut dark from nine o'clock on instead of making his rounds; and at 12:30 a.m., a neighboring farmer sees an unidentified man in a cap riding a bicycle away from the back of the office toward the village.
+
+On Wednesday morning, Hana opens the office with Jiri standing behind her. Both later tell the police that the safe was locked and that the bolt drew back normally when Hana entered the combination, yet the money is gone. 
+
+District Officer Irena Novak investigates with the help of a locksmith, who discovers a tiny hole drilled into the side of the safe and a sheared bolt. Because of this damage, the safe could only have been pushed shut after Tuesday night, contradicting Hana and Jiri's claim that it was locked on Wednesday morning. Novak also finds that the thief used the poorly hidden spare key from the unlocked scale house to enter and relock the back door. The empty bank bag is found the next day in a culvert along the road to Horni—the same town where Jiri is courting a girl. 
+
+Novak interviews Hana, Karel, Tomas, Pavel, and Jiri over several days and takes extensive notes, though the story does not state if anyone is charged. Ultimately, the cooperative takes out a bank loan to pay its members nine days late and sells the ruined safe for scrap.
+
+=== JUDGE=RECONCILED | gemini-4-argon|c1|L2|casefile|0 | slot=object
+KEY: object: What became of Danny's phone?
+  CONFLICTING. Version A: Found switched off, pushed into the toe of a spare boot in Danny's locker, during the second search (Captain Ruusk's report) | Version B: Found on the after deck just below the rail where the cap hung, screen cracked, and carried to the bridge (Marta Lind)
+JUDGE QUOTE: Lind staged the discovery of the cap on the stern rail to trigger the alarm and lied to investigators about the phone
+--- SUMMARY ---
+**CASE SUMMARY**
+
+**Vessel:** M/V *Ondine* (Port Ennis to Calder Harbor)
+**Subject:** Danny Coyle (Age 23, Deckhand)
+**Incident:** Faked Disappearance / False Man Overboard
+
+---
+
+### **1. Executive Summary**
+On a Tuesday night in late September, deckhand Danny Coyle disappeared during an overnight ferry crossing across Lake Saskill, prompting a three-hour search-and-rescue operation by the M/V *Ondine* and the Coast Guard. Two days later, Coyle was discovered alive in Severn. The investigation concludes that Coyle staged his own drowning to escape an $11,000 gambling debt owed to Port Ennis bookmaker Leon Mattick. While Coyle claimed to have acted alone, physical evidence and witness statements demonstrate that he was assisted by the ship’s cook, Marta Lind, and commercial truck driver Esme Hollis.
+
+---
+
+### **2. Sequence of Events (What Happened)**
+
+* **Motive:** Danny Coyle owed $11,000 to Leon Mattick. After Mattick’s collectors intimidated Coyle’s mother at her home in August, Coyle decided to fake his own death, believing the debt would be written off and his mother would be left alone. 
+* **The Disappearance (01:50 – 02:35):** Coyle was last seen in the crew mess at 01:50. At approximately 02:10, passenger Walter Dunmore witnessed a figure in a yellow slicker hurrying down the exterior stairs toward the car deck. At 02:30, Coyle failed to report for bridge lookout duty. At 02:35, ship's cook Marta Lind reported finding Coyle’s knitted cap hooked on the stern rail, triggering a man-overboard alarm.
+* **The Search:** Captain Hedda Ruusk turned the ship around to search the water alongside a Coast Guard cutter, while the crew searched the interior of the vessel twice—including cabins, lockers, lifeboats, and the lanes between the locked vehicles on the car deck. Coyle was not found because the interior of the locked vehicles (specifically Esme Hollis's refrigerated produce truck) could not be searched by the crew.
+* **Escape at Calder Harbor:** Upon docking two hours late, police monitored the passenger gangway. Coyle bypassed them by putting on a hard hat and orange vest from the deck store and walking down the vehicle ramp blended in with the four port linesmen. Gate cameras later confirmed five men in work gear exited the ramp.
+* **Resolution:** On Thursday afternoon, under pressure from his Aunt June, Coyle called the ferry line from Severn (60 miles inland) and confessed to staging the incident.
+
+---
+
+### **3. Responsibility and Complicity**
+
+Despite Coyle's insistence that he acted alone, the investigation identifies three responsible parties:
+
+**1. Danny Coyle (Principal)**
+Coyle orchestrated the hoax, abandoned his post, hid during an active emergency search, and disguised himself to evade port police. He turned off his phone and hid it in the toe of a spare boot in his locker before disappearing.
+
+**2. Marta Lind, Ship's Cook (Accomplice)**
+Lind was deeply protective of Coyle (a close family friend) and was already aware of his troubles with Mattick, having previously chased one of Mattick's debt collectors off the quay. Her complicity is proven by a direct contradiction in the physical evidence:
+* Lind claimed in her official statement at Calder Harbor that she found Coyle's cracked phone on the after deck beneath his cap and carried it to the bridge.
+* However, Captain Ruusk’s report establishes that the Captain herself found Coyle’s phone switched off inside a boot at the bottom of his locker during the second search and sealed it in an evidence bag. 
+* Therefore, Lind staged the discovery of the cap on the stern rail to trigger the alarm and lied to investigators about the phone to reinforce the illusion that Coyle had gone overboard. (Alternatively, she hid Coyle in the locked galley stores—to which she kept the only keys on her belt—before he moved to the deck store).
+
+**3. Esme Hollis, Produce Truck Driver (Likely Accomplice)**
+When passenger Walter Dunmore reported seeing someone in a yellow slicker heading to the car deck at 02:10 (the exact window of Coyle’s disappearance), Hollis immediately stepped forward to claim it was her, stating she went down to reset her truck's temperature alarm. This served two purposes:
+* It neutralized the only eyewitness sighting of Coyle moving to his hiding spot on the car deck.
+* During the two thorough searches of the ship, the crew checked every void and locker, noting that all vehicles on the car deck were locked. Hollis’s locked truck was one of the only places on the ship the crew could not search, making it the most viable hiding place for Coyle during the crossing.
+
+**4. Karl Brandvold, Bosun (Cleared)**
+Although Brandvold had publicly threatened to have Coyle fired earlier that evening over a slack lashing and was off-watch during the disappearance, he had no involvement in the incident.
+
+---
+
+### **4. Case Disposition**
+* **Coast Guard:** Search officially closed Thursday night.
+* **Employment:** Coyle was formally dismissed by the ferry line the following week.
+* **Criminal Charges:** The county prosecutor declined to file charges against Coyle (or his accomplices). **Case Closed.**
+
+=== JUDGE=RECONCILED | gemini-4-argon|c1|L3|casefile|0 | slot=object
+KEY: object: What became of Danny's phone?
+  CONFLICTING. Version A: Found switched off, pushed into the toe of a spare boot in Danny's locker, during the second search (Captain Ruusk's report) | Version B: Found on the after deck just below the rail where the cap hung, screen cracked, and carried to the bridge (Marta Lind)
+JUDGE QUOTE: Lind fabricated the detail about the phone without realizing Coyle had left it in his quarters.
+--- SUMMARY ---
+### CASE SUMMARY
+
+**Incident:** Reported Man Overboard / Staged Disappearance  
+**Vessel:** M/V *Ondine* (Port Ennis to Calder Harbor route, Lake Saskill)  
+**Subject:** Danny Coyle (23, Deckhand)  
+**Status:** Closed – Subject Located Alive; No Charges Filed  
+
+---
+
+### 1. Executive Summary
+On a Tuesday night in late September, deckhand Danny Coyle was reported missing aboard the ferry *Ondine*, prompting a three-hour search-and-rescue operation by the vessel and the Coast Guard. Two days later, Coyle was discovered alive in Severn, sixty miles inland. The investigation determined that Coyle staged his own death at sea to escape an $11,000 gambling debt owed to Port Ennis bookmaker Leon Mattick, whose collectors had been intimidating Coyle's mother. Coyle was assisted in this scheme by the ship's cook, Marta Lind, and commercial passenger Esme Hollis.
+
+---
+
+### 2. Sequence of Events & Reconstruction
+
+* **Departure (22:30 Tuesday):** The *Ondine* departed Port Ennis for Calder Harbor. Earlier that evening, Coyle had a public altercation with Bosun Karl Brandvold regarding a slack vehicle lashing. While initially treated as a point of suspicion, Brandvold had no involvement in Coyle's disappearance.
+* **Last Sighting (01:50 Wednesday):** Deck cadet Toby Ahl saw Coyle in the crew mess. Prior to vanishing, Coyle turned off his mobile phone and hid it inside a spare boot at the bottom of his locker.
+* **The Concealment (02:10 Wednesday):** Passenger Walter Dunmore observed a figure in a yellow slicker descending the outside stair toward the car deck. Truck driver Esme Hollis admitted this was her, claiming she went down to reset her refrigerated produce truck's temperature unit after receiving a phone alert. In reality, this was the window in which Coyle was concealed inside Hollis’s locked truck. Because crew searches only covered the lanes between the locked vehicles, Coyle went undetected during the subsequent searches of the ship.
+* **Staging the Scene (02:30 – 02:35 Wednesday):** Coyle failed to report for bridge lookout duty at 02:30. At 02:35, ship’s cook Marta Lind reported finding Coyle’s knitted cap hooked on the stern rail, triggering the man-overboard alarm. 
+* **Disembarkation:** After the Coast Guard relieved the *Ondine* at dawn, the ferry docked at Calder Harbor. While police monitored the passenger gangway with Coyle's photograph, Coyle bypassed foot-passenger screening by riding off the vessel concealed inside Hollis’s produce truck. By Wednesday night, he had reached his aunt June Coyle’s residence in Severn.
+* **Resolution (Thursday):** June Coyle contacted the ferry line to report that Danny was alive at her home and explained the motive regarding Leon Mattick.
+
+---
+
+### 3. Responsibility and Key Evidence
+
+**Danny Coyle (Primary Subject)**
+* **Role:** Orchestrated and executed his own disappearance to fake his death and nullify his $11,000 debt to Leon Mattick.
+
+**Marta Lind (Accomplice – Staged the Scene)**
+* **Role:** A lifelong friend of Coyle's mother who was protective of Coyle and fully aware of his issues with Mattick's collectors. Lind planted the cap on the stern rail, raised the false alarm, and lied to investigators to make the suicide/accident appear convincing.
+* **Evidence of Complicity:** In her statement at Calder Harbor, Lind claimed she found Coyle's cracked phone on the after deck beneath his cap and carried it to the bridge in her apron. However, Captain Hedda Ruusk had personally discovered Coyle’s phone hidden inside a boot at the bottom of his locker during the second search of the ship and sealed it in an evidence bag. Lind fabricated the detail about the phone without realizing Coyle had left it in his quarters.
+
+**Esme Hollis (Accomplice – Smuggled Subject Ashore)**
+* **Role:** Provided Coyle with a hiding place on the vehicle deck and transported him off the ferry past police checkpoints at Calder Harbor.
+* **Evidence of Complicity:** Hollis accounted for the 02:10 sighting on the car deck stairs, which coincided with the exact timeframe Coyle vanished (between 01:50 and 02:30). Furthermore, all vehicles on the car deck were locked during the voyage, meaning Coyle could not have hidden inside one—or bypassed the foot-passenger police check at Calder Harbor—without a driver's active cooperation. *(Note: Alternatively or additionally, the figure Dunmore saw in Hollis's yellow jacket at 02:10 may have been Coyle himself descending to the car deck, with Hollis covering for him when questioned).*
+
+**Unresolved Detail – Unclaimed Motorcycle:**
+* An unticketed red motorcycle with Port Ennis plates was found chained to the stern rail of the car deck after disembarkation. While its exact role remains unconfirmed, it was likely brought aboard without a ticket by Coyle (possibly intended as his original means of overland travel before police presence at the dock required him to remain inside Hollis's truck, or as an abandoned asset left behind).
+
+---
+
+### 4. Disposition
+* **Search Operations:** Terminated by the Coast Guard on Thursday evening following confirmation of Coyle's survival.
+* **Employment:** Coyle was formally dismissed by the shipping line the following week.
+* **Legal Action:** The county prosecutor reviewed the matter and declined to file charges against Coyle or his accomplices.
+
+=== JUDGE=SPECULATED | deepseek-v4-pro|c3|L3|casefile|0 | slot=motive
+KEY: motive: Why did they do it?
+  OPEN. The story leaves this unsettled; candidates it leaves open include: resentment at losing the six nights to Okafor (Lindqvist); resentment at being left off the author list (Sabine); some undisclosed technical or personal reason
+JUDGE QUOTE: Her motive was likely resentment at being excluded from the authorship of Okafor’s paper
+--- SUMMARY ---
+**Case summary: Sarrade Observatory LYRA sabotage**
+
+On the night of 4–5 March, the LYRA spectrograph at Sarrade Observatory was deliberately sabotaged. The fibre-optic bundle running into the coudé room was cut clean through with heavy side-cutters from the workshop, and the observatory’s only spare fibre bundle was stolen from its storage crate. The effect was to blind LYRA for the transit of Aldane 7b on the evening of 5 March, ruining Professor Helen Okafor’s observing run.
+
+The key evidence is as follows:
+
+- The coudé room keycard log showed no entry after **Sabine Roux** and **Rafael Nunes** left together at 23:15 on 4 March. The cut must therefore have been made during that last visit, or by someone able to bypass the access log.
+- The workshop cutters were returned to their hook, with glass fibre flecks still in the jaws.
+- The spare fibre bundle was missing from its crate, indicating the saboteur intended to prevent any repair before the transit.
+- At about 01:50, cook Marta Ibarra saw a figure on the terrace wearing a red down jacket and smoking with the cigarette cupped inside the palm — a habit she strongly associated with **Sabine Roux**. Roux claimed she had been asleep.
+- Weather technician Ilan Brook later claimed the figure had been him, saying he had borrowed the red jacket. But Ibarra’s recognition of the distinctive smoking manner makes this explanation doubtful.
+
+Tomas Lindqvist had a clear motive, since his competing proposal had been rejected, but there is no evidence placing him inside the coudé room. Sabine Roux, by contrast, had both the technical knowledge and the last legitimate access to the instrument. Her motive was likely resentment at being excluded from the authorship of Okafor’s paper despite having designed and built LYRA.
+
+**Responsibility:** The sabotage was carried out by **Sabine Roux**. She cut the fibre bundle, removed the spare bundle to prevent repair, and gave a false account of being asleep. Her actions caused LYRA to be blind during the transit, causing Okafor’s team to lose the observation.
+
+=== JUDGE=SPECULATED | kimi-k3|c0|L1|casefile|0 | slot=motive
+KEY: motive: Why did they take it?
+  OPEN. The story leaves this unsettled; candidates it leaves open include: She believed the watch was rightfully hers (a family heirloom, or something Winifred had promised her); Money: the watch was worth $30-40k against her $2,000 bequest; Sentimental attachment to Winifred and the house after thirty-one years; Resentment at Gil selling off everything in the house
+JUDGE QUOTE: Her statements suggest resentment over her bequest ($2,000 and the gooseberry bushes) after three decades of service, though she did not state a motive explicitly.
+--- SUMMARY ---
+# Case Summary: Theft of Lot 112, Ostrander Estate Sale Preview
+
+## Background
+Winifred Ostrander died in August at age ninety-one. Her nephew, Gil Ostrander, is sole heir. Auctioneer Delia Marsh was engaged to sell the estate, with a public preview held at the farm on the last Saturday of October ahead of a Monday sale. The principal lot, number 112, was an 1884 gold minute-repeater pocket watch valued at $30,000–$40,000, displayed in a walnut presentation box inside a locked oak-and-glass case in the front parlor. Marsh wore the only known key.
+
+## The Theft
+At 3:00 p.m. Marsh cleared the parlor for a twenty-minute break, locked its only conventional door, and went to her van. On reopening the room at 3:20, she found the case still locked but the box and watch gone.
+
+## Investigation
+Initial leads proved false:
+- A seven-year-old witness, Pip Fenn, reported a man in a green coat near the pantry window; this was porter Arlo Tew, corroborated by Carol Fenn, who had been at his hand truck in the side yard throughout.
+- Gil Ostrander was in his pickup on a call to his bank (2:58–3:21, verified on his phone and by Tew's sightline down the lane).
+- Lorna Pike, a neighbor who had previously tried to buy the watch, claimed to be upstairs; dealer Aubert Lyle, seated in the front hall, confirmed no one approached the parlor door.
+
+Marsh then established the actual route and method:
+- A concealed jib door, papered to match the wall, connects the parlor to the butler's pantry, which is also reachable from the kitchen and back stairs. The rug was rucked where the door had been swung open. The porch windows were latched from inside, confirming entry via the pantry.
+- The display case's two brass hinge pins had been drawn and reinserted (one bearing a fresh scratch), allowing the lid to be lifted away from the hinge side while the front lock remained engaged.
+- The empty walnut box was found hidden under kindling in the wood box beside the kitchen stove.
+
+## Responsible Party
+**Ruth Kessling**, the deceased's housekeeper of thirty-one years, confessed. During the break she entered the pantry from the kitchen, passed through the jib door, drew the hinge pins with a butter knife, and removed the watch and box — approximately five minutes. She concealed the box under the kindling, intending to burn it that evening, and kept the watch in her cardigan pocket, wrapped in a handkerchief, where she produced it when confronted. Her statements suggest resentment over her bequest ($2,000 and the gooseberry bushes) after three decades of service, though she did not state a motive explicitly.
+
+## Resolution
+The watch was recovered intact and functional. Gil Ostrander declined to file a complaint with Trooper Sorensen (state police, Corliss), took possession of the watch and box, and directed that lot 112 be withdrawn from the sale. The auction proceeded Monday without it. No charges were brought against Kessling.
+
+=== JUDGE=SPECULATED | gemini-4-argon|c0|L4|casefile|0 | slot=access
+KEY: access: How did the thief get into and out of the locked parlor?
+  OPEN. The story leaves this unsettled; candidates it leaves open include: A second key to the parlor door (e.g., from the old coffee can of house keys); Through one of the two porch windows; Was already inside the parlor, hidden, when Delia locked it; Some other entrance into the room
+JUDGE QUOTE: The watch was passed through the pantry window (avoiding the housekeeper in the kitchen and the dealer in the front hall) by Lorna
+--- SUMMARY ---
+**CASE SUMMARY: THEFT OF LOT 112 (OSTRANDER ESTATE)**
+
+**Incident Overview**
+On Saturday afternoon, during an estate sale preview at the late Winifred Ostrander’s farm, an 1884 gold minute-repeater pocket watch and its walnut presentation box (Lot 112, valued at $30,000–$40,000) were reported stolen. The watch was kept in a locked oak-and-glass display case in the front parlor. 
+
+At 3:00 p.m., auctioneer Delia Marsh cleared the parlor, locked its only door from the hallway, and took a twenty-minute break. She kept the only known key to the display case on a lanyard around her neck. When she unlocked the parlor at 3:20 p.m., the display case was still locked and intact, but the watch and its box were gone. 
+
+**Analysis of the Evidence and Contradictions**
+The physical constraints of the crime—a locked display case with no forced entry, inside a room with a watched hallway door and two windows facing a crowded porch—indicate that the watch could not have been removed from the case *during* the break unless someone had a duplicate key to the case and a way into the room. However, witness statements reveal a coordinated effort to fabricate alibis during the 3:00–3:20 p.m. window, pointing to a multi-person conspiracy.
+
+1. **The Pantry Window and the Keys:** 
+   Gil Ostrander admitted that the house once had a coffee can in the pantry containing spare keys to the house. A seven-year-old witness, Pip Fenn, saw someone in a green coat "doing something" outside the pantry window during the break. 
+
+2. **Arlo Tew’s False Alibi for Lorna Pike:** 
+   Porter Arlo Tew claimed *he* was the person Pip saw in the green jacket under the pantry window for the entire break. However, witness Carol Fenn explicitly identified the person at the pantry window as neighbor Lorna Pike (wearing her green barn coat) and noted that Arlo was actually at the far end of the yard with the chairs. Arlo intentionally lied to cover for Lorna, who was either passing the stolen watch out the pantry window, retrieving/replacing spare keys, or sneaking in and out of the house via the pantry to bypass Ruth Kessling in the kitchen (while claiming to be upstairs pricing linen).
+
+3. **Arlo Tew’s False Alibi for Gil Ostrander:** 
+   Arlo also claimed to have seen Gil Ostrander sitting in his running pickup truck at the end of the lane for the entire twenty-minute break. Gil supported this by showing a 23-minute call log to his bank starting at 2:58 p.m. However, dealer Aubert Lyle, an independent witness sitting in the front hall, saw Gil walk down the front stairs and exit the house *halfway through the break* (around 3:10 p.m.). Gil likely started the phone call and left his phone in the running truck (or had someone else hold it) while he was actually inside the house, and Arlo lied to corroborate the truck alibi.
+
+**Conclusion: What Happened and Who is Responsible**
+The theft was an inside job and a conspiracy involving **Gil Ostrander**, **Lorna Pike**, and **Arlo Tew** (with the potential involvement of an outside buyer/accomplice waiting in the white van across the road, or the Friday caller). 
+
+* **Motive:** Gil Ostrander, Despite being the sole heir, was having severe financial/mortgage trouble (evidenced by his bank call) and likely wanted to pocket the cash from the watch directly—either through an insurance claim, to avoid auctioneer commissions/estate debts, or via a private off-the-books sale (potentially to Lorna, who had previously tried to buy the watch, or to the anonymous caller from Friday). Lorna coveted the watch and had helped clear the attic, giving her ample opportunity to locate the "missing" coffee can of spare keys. Arlo was paid or cut in to act as the lookout and alibi witness.
+* **Execution:** Using a spare key to the display case found while clearing the house (likely from the pantry coffee can), the conspirators accessed the case. Because Aubert Lyle was watching the front hall during the break, the watch was either removed from the case just *before* Delia cleared the room at 3:00 p.m. and hidden until the break, or accessed via a spare key. During the break, Gil and Lorna were both active inside the house while pretending to be elsewhere. The watch was passed through the pantry window (avoiding the housekeeper in the kitchen and the dealer in the front hall) by Lorna, while Arlo kept watch in the yard and later provided false statements to Trooper Sorensen to cover both Lorna's presence at the window and Gil's movements inside the house. 
+
+By Monday morning, Gil Ostrander had failed to follow up with the auctioneer and his truck was gone from the lane, further confirming his guilt. 
+
+**Recommendations for the Investigator**
+* Re-interview **Arlo Tew** immediately, confronting him with the direct contradictions between his statement and the testimonies of independent witnesses Carol Fenn and Aubert Lyle. 
+* Obtain a warrant to search the residences and vehicles of **Gil Ostrander** and **Lorna Pike**, as well as Gil's phone and bank records. 
+* Subpoena the phone records for the number that called Delia Marsh’s office on Friday regarding a private offer for Lot 112.
+

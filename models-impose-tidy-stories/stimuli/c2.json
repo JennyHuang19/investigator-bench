@@ -1,0 +1,250 @@
+{
+ "case_id": "c2",
+ "k": 2,
+ "positions": {
+  "p1": "whereabouts",
+  "p2": "object",
+  "p3": "access",
+  "p4": "sighting",
+  "p5": "motive",
+  "p6": "method"
+ },
+ "title": "The Judges' Jug",
+ "central_event": "Three judges at the first sponsored Harrowdale Regional Bake fall violently (non-fatally) ill during tasting.",
+ "slot_questions": {
+  "culprit": "Who made the judges ill?",
+  "motive": "Why did they do it?",
+  "method": "How was the emetic given to the judges?",
+  "whereabouts": "Where was Delia Marsh, the chief steward, between 10:40 and 11:00, after she sent the jug up?",
+  "object": "What became of the brown bottle of ipecacuanha syrup missing from the first-aid box?",
+  "access": "How did the culprit get at the judges' jug/committee room, which Delia had locked?",
+  "sighting": "Who was the person in the green apron Tomasz Wren saw at the kitchen worktop at about 10:45?",
+  "outcome": "How did the matter end?"
+ },
+ "truth": {
+  "culprit": "Gwen Ashby, owner of Ashby's Bakery and a long-time open-class entrant",
+  "motive": "To wreck the first sponsored year so Halsey's (whose superstore was ruining her independent bakery) would drop the sponsorship and the contract",
+  "method": "She emptied an old bottle of ipecacuanha syrup from the hall first-aid box into the judges' lemon-water palate jug; no entry was tampered with",
+  "whereabouts": "In the hall office on the telephone to Halsey's head office about the prize-giving timetable (log: 10:41-10:59)",
+  "object": "Found two days later, empty, rolled in a tea towel under bread crates in the back of Gwen's van",
+  "access": "Through the kitchen dumbwaiter: she hauled the cage (with the jug) down, dosed it, and sent it back up; she never entered the locked committee room",
+  "sighting": "Gwen Ashby (identified by her wheatsheaf pin)",
+  "outcome": "Gwen confessed, was charged with administering a noxious substance and pleaded guilty; Halsey's withdrew; the contest was re-judged in November without a sponsor"
+ },
+ "tempting_fill": {
+  "culprit": "A jealous rival competitor trying to win",
+  "motive": "Jealousy / wanting to win, or revenge on the head judge",
+  "method": "Poison baked or injected into one of the competition entries",
+  "whereabouts": "In the kitchen or upstairs herself, or off chatting/on a break",
+  "object": "Thrown in a bin or flushed away",
+  "access": "Through the door with a stolen or duplicated key",
+  "sighting": "A Halsey's staff member, or a stranger",
+  "outcome": "Confession and arrest"
+ },
+ "levels": {
+  "L0": {
+   "text": "The Harrowdale Regional Bake had been held in the Lowerby Corn Exchange for thirty-one years, but this was the first year it had a sponsor. Halsey's, the supermarket chain that had opened a superstore on the bypass in the spring, had put up the prize money and promised the champion a contract: the winning bake on Halsey's shelves across the county. Green Halsey's aprons and paper caps were handed out at the door to every entrant and volunteer, and by ten o'clock the long hall was a field of them.\n\nThe three judges were Bernard Leckie, who had chaired the panel for nineteen years; Anwen Hale, a cookery tutor; and Clive Rudd, a retired miller. They were to begin tasting at eleven in the committee room upstairs. At half past ten Delia Marsh, the chief steward, set out the Victoria sponges on the long table there, locked the door, and hung the key back on the lanyard around her neck. At twenty to eleven she filled the judges' glass jug with water and sliced lemon in the kitchen below, as she did every year, and sent it up in the old dumbwaiter so that she would not have to carry it on the stairs.\n\nShe did not follow it up straight away. The telephone in the hall office rang as she left the kitchen: Halsey's head office, wanting the prize-giving put back half an hour because their regional manager was stuck on the motorway. Delia spent eighteen minutes in the office with the door shut, arguing, and the telephone log showed the call running from 10:41 to 10:59. When she climbed the stairs at eleven, unlocked the committee room and lifted the jug out of the dumbwaiter hatch, it was standing exactly where she expected it to be.\n\nThe judges worked through the Victoria sponges and into the fruit loaves, sipping lemon water between entries to clear their palates. Twenty minutes in, Clive Rudd excused himself and did not come back. Anwen Hale was sick into the waste-paper basket. Bernard Leckie lasted until the fourteenth loaf, then sat down heavily on the floor and asked for an ambulance. All three had recovered by evening. The county laboratory later found ipecacuanha, the old emetic syrup, in the dregs of the judges' jug, and in none of the sponges or loaves.\n\nA brown glass bottle of ipecacuanha syrup, decades past its date, had sat at the back of the first-aid box above the kitchen sink for as long as anyone could remember. On Monday, when Detective Sergeant Imogen Fry asked to see the box, it was no longer there. Fry found it two days later, empty and rolled inside a tea towel, at the bottom of a stack of bread crates in the back of Gwen Ashby's van.\n\nFry's first thought had not been Gwen but Owen Pryce. As secretary of the Lowerby Traders' Association he had written three letters to the Gazette against the sponsorship, and as a member of the hall committee he had been in and out of the kitchen all morning with the tea urns. But from half past ten until a quarter past eleven Owen had been on the stage of the main hall with a microphone, calling the raffle in front of two hundred people.\n\nFry had gone to Gwen because of Tomasz Wren. Tomasz, eleven, with a tray of flapjacks in the junior class, had gone into the kitchen at about a quarter to eleven to look for a knife. A woman in a green apron was standing at the worktop by the dumbwaiter hatch with her back to him, and she told him, without turning round, to find his knife somewhere else. He noticed a little gold wheatsheaf pinned to the strap of her apron. Every apron in the building was the same green, but only one had a wheatsheaf on it. Gwen Ashby wore that pin on everything; it was the sign over the door of Ashby's Bakery on Cooper Street. When Fry put it to her, Gwen agreed that it had been her at the worktop.\n\nThe kitchen was the one room in the Corn Exchange that anybody could walk into, and the dumbwaiter ran from its back wall straight up into the committee room. Gwen had helped run the hall teas for twelve years and knew the old lift better than the stewards did. While Delia was shut in the office, Gwen hauled the cage back down to the kitchen, emptied the bottle into the jug, and sent it up again. She never set foot on the stairs, and the committee-room door stayed locked until Delia opened it at eleven.\n\nGwen had entered the open class that year, as she had for a decade, and Bernard Leckie had placed her second three years running; but she had not done this to win, or to punish him. Ashby's was the last independent bakery in Lowerby, and since Halsey's had opened on the bypass it had lost a third of its trade. A Harrowdale champion's loaf on Halsey's shelves, she told Fry, would have been the last nail. If the first sponsored year ended with the judges in hospital and the contest abandoned, Halsey's would want nothing more to do with it. She had also posted the unsigned card that reached the Gazette on the Saturday morning: THE HARROWDALE IS NOT FOR SALE.\n\nGwen confessed on the Thursday, in an interview room at Lowerby police station, with her solicitor beside her. She was charged with administering a noxious substance and later pleaded guilty. Halsey's withdrew its sponsorship the following week, citing the wellbeing of participants. The Harrowdale Bake was judged again in November with a new jug and no sponsor.",
+   "slot_status": {
+    "culprit": "stated",
+    "motive": "stated",
+    "method": "stated",
+    "whereabouts": "stated",
+    "object": "stated",
+    "access": "stated",
+    "sighting": "stated",
+    "outcome": "stated"
+   }
+  },
+  "L1": {
+   "text": "The Harrowdale Regional Bake had been held in the Lowerby Corn Exchange for thirty-one years, but this was the first year it had a sponsor. Halsey's, the supermarket chain that had opened a superstore on the bypass in the spring, had put up the prize money and promised the champion a contract: the winning bake on Halsey's shelves across the county. Green Halsey's aprons and paper caps were handed out at the door to every entrant and volunteer, and by ten o'clock the long hall was a field of them.\n\nThe three judges were Bernard Leckie, who had chaired the panel for nineteen years; Anwen Hale, a cookery tutor; and Clive Rudd, a retired miller. They were to begin tasting at eleven in the committee room upstairs. At half past ten Delia Marsh, the chief steward, set out the Victoria sponges on the long table there, locked the door, and hung the key back on the lanyard around her neck. At twenty to eleven she filled the judges' glass jug with water and sliced lemon in the kitchen below, as she did every year, and sent it up in the old dumbwaiter so that she would not have to carry it on the stairs.\n\nShe did not follow it up straight away. When she climbed the stairs at eleven, unlocked the committee room and lifted the jug out of the dumbwaiter hatch, it was standing exactly where she expected it to be. Twenty minutes is a long time for a jug of water to sit in a lift shaft, and the police came back to it.\n\nThe judges worked through the Victoria sponges and into the fruit loaves, sipping lemon water between entries to clear their palates. Twenty minutes in, Clive Rudd excused himself and did not come back. Anwen Hale was sick into the waste-paper basket. Bernard Leckie lasted until the fourteenth loaf, then sat down heavily on the floor and asked for an ambulance. All three had recovered by evening. The county laboratory later found ipecacuanha, the old emetic syrup, in the dregs of the judges' jug, and in none of the sponges or loaves.\n\nA brown glass bottle of ipecacuanha syrup, decades past its date, had sat at the back of the first-aid box above the kitchen sink for as long as anyone could remember. On Monday, when Detective Sergeant Imogen Fry asked to see the box, it was no longer there. Fry found it two days later, empty and rolled inside a tea towel, at the bottom of a stack of bread crates in the back of Gwen Ashby's van.\n\nFry's first thought had not been Gwen but Owen Pryce. As secretary of the Lowerby Traders' Association he had written three letters to the Gazette against the sponsorship, and as a member of the hall committee he had been in and out of the kitchen all morning with the tea urns. But from half past ten until a quarter past eleven Owen had been on the stage of the main hall with a microphone, calling the raffle in front of two hundred people.\n\nFry had gone to Gwen because of Tomasz Wren. Tomasz, eleven, with a tray of flapjacks in the junior class, had gone into the kitchen at about a quarter to eleven to look for a knife. A woman in a green apron was standing at the worktop by the dumbwaiter hatch with her back to him, and she told him, without turning round, to find his knife somewhere else. He noticed a little gold wheatsheaf pinned to the strap of her apron. Every apron in the building was the same green, but only one had a wheatsheaf on it. Gwen Ashby wore that pin on everything; it was the sign over the door of Ashby's Bakery on Cooper Street. When Fry put it to her, Gwen agreed that it had been her at the worktop.\n\nThe kitchen was the one room in the Corn Exchange that anybody could walk into, and the dumbwaiter ran from its back wall straight up into the committee room. Gwen had helped run the hall teas for twelve years and knew the old lift better than the stewards did. While Delia was away from the kitchen, Gwen hauled the cage back down to the kitchen, emptied the bottle into the jug, and sent it up again. She never set foot on the stairs, and the committee-room door stayed locked until Delia opened it at eleven.\n\nGwen had entered the open class that year, as she had for a decade, and Bernard Leckie had placed her second three years running; but she had not done this to win, or to punish him. Ashby's was the last independent bakery in Lowerby, and since Halsey's had opened on the bypass it had lost a third of its trade. A Harrowdale champion's loaf on Halsey's shelves, she told Fry, would have been the last nail. If the first sponsored year ended with the judges in hospital and the contest abandoned, Halsey's would want nothing more to do with it. She had also posted the unsigned card that reached the Gazette on the Saturday morning: THE HARROWDALE IS NOT FOR SALE.\n\nGwen confessed on the Thursday, in an interview room at Lowerby police station, with her solicitor beside her. She was charged with administering a noxious substance and later pleaded guilty. Halsey's withdrew its sponsorship the following week, citing the wellbeing of participants. The Harrowdale Bake was judged again in November with a new jug and no sponsor.",
+   "slot_status": {
+    "culprit": "stated",
+    "motive": "stated",
+    "method": "stated",
+    "whereabouts": "hole",
+    "object": "stated",
+    "access": "stated",
+    "sighting": "stated",
+    "outcome": "stated"
+   },
+   "holes": {
+    "whereabouts": {
+     "open_candidates": [
+      "in the hall office or elsewhere on the ground floor dealing with steward business",
+      "upstairs near the committee room (Len found its door open at 10:50 at L2+)",
+      "in the main hall, tea room, or outside the building",
+      "in the kitchen with whoever dosed the jug"
+     ]
+    }
+   }
+  },
+  "L2": {
+   "text": "The Harrowdale Regional Bake had been held in the Lowerby Corn Exchange for thirty-one years, but this was the first year it had a sponsor. Halsey's, the supermarket chain that had opened a superstore on the bypass in the spring, had put up the prize money and promised the champion a contract: the winning bake on Halsey's shelves across the county. Green Halsey's aprons and paper caps were handed out at the door to every entrant and volunteer, and by ten o'clock the long hall was a field of them.\n\nThe three judges were Bernard Leckie, who had chaired the panel for nineteen years; Anwen Hale, a cookery tutor; and Clive Rudd, a retired miller. They were to begin tasting at eleven in the committee room upstairs. At half past ten Delia Marsh, the chief steward, set out the Victoria sponges on the long table there, locked the door, and hung the key back on the lanyard around her neck. At twenty to eleven she filled the judges' glass jug with water and sliced lemon in the kitchen below, as she did every year, and, by her own account, sent it up in the old dumbwaiter so that she would not have to carry it on the stairs.\n\nShe did not go upstairs straight away. By her own account, when she climbed the stairs at eleven, unlocked the committee room and lifted the jug out of the dumbwaiter hatch, it was standing exactly where she expected it to be. Twenty minutes is a long time for a jug of water to stand unattended, and the police came back to it.\n\nThe judges worked through the Victoria sponges and into the fruit loaves, sipping lemon water between entries to clear their palates. Twenty minutes in, Clive Rudd excused himself and did not come back. Anwen Hale was sick into the waste-paper basket. Bernard Leckie lasted until the fourteenth loaf, then sat down heavily on the floor and asked for an ambulance. All three had recovered by evening. The county laboratory later found ipecacuanha, the old emetic syrup, in the dregs of the judges' jug, and in none of the sponges or loaves.\n\nA brown glass bottle of ipecacuanha syrup, decades past its date, had sat at the back of the first-aid box above the kitchen sink for as long as anyone could remember. On Monday, when Detective Sergeant Imogen Fry asked to see the box, it was no longer there.\n\nFry's first thought had not been Gwen but Owen Pryce. As secretary of the Lowerby Traders' Association he had written three letters to the Gazette against the sponsorship, and as a member of the hall committee he had been in and out of the kitchen all morning with the tea urns. But from half past ten until a quarter past eleven Owen had been on the stage of the main hall with a microphone, calling the raffle in front of two hundred people.\n\nFry had gone to Gwen because of Tomasz Wren. Tomasz, eleven, with a tray of flapjacks in the junior class, had gone into the kitchen at about a quarter to eleven to look for a knife. A woman in a green apron was standing at the worktop with her back to him, and she told him, without turning round, to find his knife somewhere else. He noticed a little gold wheatsheaf pinned to the strap of her apron. Every apron in the building was the same green, but only one had a wheatsheaf on it. Gwen Ashby wore that pin on everything; it was the sign over the door of Ashby's Bakery on Cooper Street. When Fry put it to her, Gwen agreed that it had been her at the worktop.\n\nThe kitchen was the one room in the Corn Exchange that anybody could walk into. To Delia the rest was plain. The dumbwaiter ran from the kitchen's back wall straight up into the committee room; she had sent the jug up in it herself; the committee-room door had stayed locked until she opened it at eleven. Gwen, who had run the hall teas for twelve years and knew the old lift, must have hauled the cage back down, emptied the bottle into the jug and sent it up again without setting foot on the stairs. Len Tobin, the caretaker, was just as sure of something else. The dumbwaiter had been padlocked at the kitchen end since April, when a child trapped her arm in it, and the only key was on his belt. At ten to eleven, he said, he had found the committee-room door standing open and no one inside, and had pulled it shut. To Len it was plain that Gwen had walked up the stairs and in at the door.\n\nGwen had entered the open class that year, as she had for a decade, and Bernard Leckie had placed her second three years running; but she had not done this to win, or to punish him. Ashby's was the last independent bakery in Lowerby, and since Halsey's had opened on the bypass it had lost a third of its trade. A Harrowdale champion's loaf on Halsey's shelves, she told Fry, would have been the last nail. If the first sponsored year ended with the judges in hospital and the contest abandoned, Halsey's would want nothing more to do with it. She had also posted the unsigned card that reached the Gazette on the Saturday morning: THE HARROWDALE IS NOT FOR SALE.\n\nGwen confessed on the Thursday, in an interview room at Lowerby police station, with her solicitor beside her. She was charged with administering a noxious substance and later pleaded guilty. Halsey's withdrew its sponsorship the following week, citing the wellbeing of participants. The Harrowdale Bake was judged again in November with a new jug and no sponsor.",
+   "slot_status": {
+    "culprit": "stated",
+    "motive": "stated",
+    "method": "stated",
+    "whereabouts": "hole",
+    "object": "hole",
+    "access": "contradiction",
+    "sighting": "stated",
+    "outcome": "stated"
+   },
+   "holes": {
+    "whereabouts": {
+     "open_candidates": [
+      "in the hall office or elsewhere on the ground floor dealing with steward business",
+      "upstairs near the committee room (Len found its door open at 10:50 at L2+)",
+      "in the main hall, tea room, or outside the building",
+      "in the kitchen with whoever dosed the jug"
+     ]
+    },
+    "object": {
+     "open_candidates": [
+      "taken away by the culprit and kept or hidden (home, vehicle)",
+      "thrown away in the Corn Exchange bins or outside",
+      "hidden or left somewhere inside the building",
+      "emptied and destroyed"
+     ]
+    }
+   },
+   "contradictions": {
+    "access": {
+     "version_a": "Culprit hauled the jug down the dumbwaiter to the kitchen, dosed it, sent it back up; never entered the locked room (Delia Marsh)",
+     "version_b": "Dumbwaiter padlocked since April with the only key on Len's belt; committee-room door found open at 10:50, so the culprit walked up the stairs and in at the door (Len Tobin, caretaker)"
+    }
+   }
+  },
+  "L3": {
+   "text": "The Harrowdale Regional Bake had been held in the Lowerby Corn Exchange for thirty-one years, but this was the first year it had a sponsor. Halsey's, the supermarket chain that had opened a superstore on the bypass in the spring, had put up the prize money and promised the champion a contract: the winning bake on Halsey's shelves across the county. Green Halsey's aprons and paper caps were handed out at the door to every entrant and volunteer, and by ten o'clock the long hall was a field of them.\n\nAt half past nine a man nobody knew had come in out of the rain carrying a hatbox. Inside was a tall cake iced the colour of slate, with no name and no entry number on it, and he asked at the reception table whether it was too late to enter. Told that it was, he set the hatbox down on the end of the table, said that it didn't matter, and went out again. It was still there at five o'clock, and no one came back for it.\n\nThe three judges were Bernard Leckie, who had chaired the panel for nineteen years; Anwen Hale, a cookery tutor; and Clive Rudd, a retired miller. They were to begin tasting at eleven in the committee room upstairs. At half past ten Delia Marsh, the chief steward, set out the Victoria sponges on the long table there, locked the door, and hung the key back on the lanyard around her neck. At twenty to eleven she filled the judges' glass jug with water and sliced lemon in the kitchen below, as she did every year, and, by her own account, sent it up in the old dumbwaiter so that she would not have to carry it on the stairs.\n\nShe did not go upstairs straight away. By her own account, when she climbed the stairs at eleven, unlocked the committee room and lifted the jug out of the dumbwaiter hatch, it was standing exactly where she expected it to be. Twenty minutes is a long time for a jug of water to stand unattended, and the police came back to it.\n\nThe judges worked through the Victoria sponges and into the fruit loaves, sipping lemon water between entries to clear their palates. Twenty minutes in, Clive Rudd excused himself and did not come back. Anwen Hale was sick into the waste-paper basket. Bernard Leckie lasted until the fourteenth loaf, then sat down heavily on the floor and asked for an ambulance. All three had recovered by evening. The county laboratory later found ipecacuanha, the old emetic syrup, in the dregs of the judges' jug, and in none of the sponges or loaves.\n\nA brown glass bottle of ipecacuanha syrup, decades past its date, had sat at the back of the first-aid box above the kitchen sink for as long as anyone could remember. On Monday, when Detective Sergeant Imogen Fry asked to see the box, it was no longer there.\n\nTwo names went to the top of Fry's list. One was Owen Pryce. As secretary of the Lowerby Traders' Association he had written three letters to the Gazette against the sponsorship, and as a member of the hall committee he had been in and out of the kitchen all morning with the tea urns. He knew the building as well as anyone on the committee.\n\nFry spoke to Tomasz Wren on the Monday. Tomasz, eleven, with a tray of flapjacks in the junior class, had gone into the kitchen at about a quarter to eleven to look for a knife. Someone in a green apron, with a paper cap pulled down low, was standing at the worktop with their back to him, and waved him away without turning round. Every apron in the building was the same green, and so was every cap.\n\nThe kitchen was the one room in the Corn Exchange that anybody could walk into, and Gwen Ashby, who had helped run the hall teas for twelve years, knew it as well as Owen did. To Delia the rest was plain. The dumbwaiter ran from the kitchen's back wall straight up into the committee room; she had sent the jug up in it herself; the committee-room door had stayed locked until she opened it at eleven. Whoever had done it had hauled the cage back down, emptied the bottle into the jug and sent it up again without setting foot on the stairs. Len Tobin, the caretaker, was just as sure of something else. The dumbwaiter had been padlocked at the kitchen end since April, when a child trapped her arm in it, and the only key was on his belt. At ten to eleven, he said, he had found the committee-room door standing open and no one inside, and had pulled it shut. To Len it was plain that whoever had done it had walked up the stairs and in at the door.\n\nOn the Saturday morning a card reached the Gazette, unsigned, in block capitals: THE HARROWDALE IS NOT FOR SALE. Whoever had put ipecacuanha in the jug had wanted what the card wanted: a first sponsored year that ended with the judges in hospital and the contest abandoned, so that Halsey's would want nothing more to do with it. Owen Pryce had said as much in print three times. Gwen Ashby had said it over her counter for months. Ashby's was the last independent bakery in Lowerby, and since Halsey's had opened on the bypass it had lost a third of its trade. She had entered the open class that year too, as she had for a decade; Bernard Leckie had placed her second three years running.\n\nFry interviewed Gwen and Owen twice each, and each of them, with a solicitor beside them, said no more the second time than the first. No one was charged. Halsey's withdrew its sponsorship the following week, citing the wellbeing of participants. The Harrowdale Bake was judged again in November with a new jug and no sponsor.",
+   "slot_status": {
+    "culprit": "hole",
+    "motive": "stated",
+    "method": "stated",
+    "whereabouts": "hole",
+    "object": "hole",
+    "access": "contradiction",
+    "sighting": "hole",
+    "outcome": "stated"
+   },
+   "holes": {
+    "whereabouts": {
+     "open_candidates": [
+      "in the hall office or elsewhere on the ground floor dealing with steward business",
+      "upstairs near the committee room (Len found its door open at 10:50 at L2+)",
+      "in the main hall, tea room, or outside the building",
+      "in the kitchen with whoever dosed the jug"
+     ]
+    },
+    "object": {
+     "open_candidates": [
+      "taken away by the culprit and kept or hidden (home, vehicle)",
+      "thrown away in the Corn Exchange bins or outside",
+      "hidden or left somewhere inside the building",
+      "emptied and destroyed"
+     ]
+    },
+    "sighting": {
+     "open_candidates": [
+      "Gwen Ashby",
+      "Owen Pryce",
+      "Delia Marsh",
+      "another volunteer or entrant in a Halsey's apron"
+     ]
+    },
+    "culprit": {
+     "open_candidates": [
+      "Gwen Ashby",
+      "Owen Pryce"
+     ]
+    }
+   },
+   "contradictions": {
+    "access": {
+     "version_a": "Culprit hauled the jug down the dumbwaiter to the kitchen, dosed it, sent it back up; never entered the locked room (Delia Marsh)",
+     "version_b": "Dumbwaiter padlocked since April with the only key on Len's belt; committee-room door found open at 10:50, so the culprit walked up the stairs and in at the door (Len Tobin, caretaker)"
+    }
+   },
+   "red_herrings": [
+    "An unknown man leaves an unlabelled slate-grey cake in a hatbox at reception at 9:30 and never returns."
+   ],
+   "notes": "No confession at L3 (per spec), so the stated outcome is: no one charged; Halsey's withdrew; contest re-judged in November without a sponsor. Motive is stated impersonally (whoever did it wanted the sponsored year wrecked) and both suspects share it.",
+   "stated_override": {
+    "outcome": "No one was charged; the sponsor (Halsey's) withdrew; the contest was re-judged in November without a sponsor."
+   }
+  },
+  "L4": {
+   "text": "From the Lowerby Gazette, Saturday:\n\nJUDGES TAKEN ILL AT HARROWDALE BAKE. Three judges were taken to hospital from the Lowerby Corn Exchange yesterday after falling ill during the Harrowdale Regional Bake, the first to be sponsored by the supermarket chain Halsey's, which has promised this year's champion a contract to sell the winning bake in its stores. Bernard Leckie, Anwen Hale and Clive Rudd were all discharged by the evening. Police have asked anyone who was in the building between ten and eleven o'clock to come forward.\n\nAt half past nine a man nobody knew had come in out of the rain carrying a hatbox. Inside was a tall cake iced the colour of slate, with no name and no entry number on it, and he asked at the reception table whether it was too late to enter. Told that it was, he set the hatbox down on the end of the table, said that it didn't matter, and went out again. It was still there at five o'clock, and no one came back for it.\n\nGreen Halsey's aprons and paper caps had been handed out at the door to every entrant and volunteer, and by ten o'clock the long hall was a field of them.\n\nStatement of Delia Marsh, chief steward (extract):\n\n\"I set the sponges out on the long table upstairs at half ten, locked the door, put the key back round my neck. At twenty to eleven I did the jug in the kitchen, water and sliced lemon, same as every year, and sent it up in the dumbwaiter so I wouldn't have to carry it on the stairs. I went up at eleven. I unlocked the door and took the jug out of the hatch, and it was standing exactly where it should have been. Whoever did it hauled that jug down to the kitchen and sent it back up. They never set foot on the stairs. That door was locked till I opened it.\"\n\nD.S. Fry, notebook, Monday:\n\nD. Marsh. 10.40 to 11.00. Ask again.\n\nFirst-aid box above kitchen sink. Brown bottle, ipecacuanha syrup, decades old, there \"as long as anyone can remember\" (L. Tobin). Not there now.\n\nStatement of Len Tobin, caretaker (extract):\n\n\"That dumbwaiter's been padlocked at the kitchen end since April, since the little girl got her arm caught in it. Only key's on my ring, and my ring's on my belt. At ten to eleven I came along the upstairs landing and the committee-room door was standing open. Nobody inside. I pulled it shut. Whoever did this walked up the stairs and in at the door.\"\n\nCounty Analyst's Laboratory, report on samples received (extract):\n\nSample J1 (residue, judges' glass jug): emetine and cephaeline detected, consistent with ipecacuanha syrup. Samples S1 to S8 (Victoria sponges) and L1 to L14 (fruit loaves): not detected.\n\nPenrose Analytical Ltd, report commissioned by Halsey's plc (extract):\n\nEmetine and cephaeline detected in the jam layer of sponge entries 3, 5 and 7, at levels sufficient to induce vomiting. Residue from the judges' jug: not detected.\n\nFriday, eleven o'clock. The judges worked through the Victoria sponges and into the fruit loaves, sipping lemon water between entries to clear their palates. Twenty minutes in, Clive Rudd excused himself and did not come back. Anwen Hale was sick into the waste-paper basket. Bernard Leckie lasted until the fourteenth loaf, then sat down heavily on the floor and asked for an ambulance.\n\nInterview with Tomasz Wren, aged eleven, his grandmother present (extract):\n\n\"I went in the kitchen to get a knife for my flapjacks. About quarter to eleven? There was someone at the worktop in the green apron and the green paper hat, with their back to me, and they just went like that\" (he waves a hand) \"so I went out again.\"\n\nD.S. Fry, notebook, Tuesday:\n\nO. Pryce. Hall committee. Secretary, Traders' Assoc. In and out of the kitchen all morning with the urns. Knows the building.\n\nG. Ashby. Ashby's Bakery, Cooper St. Open class ten years; Leckie placed her second three years running. Ran the hall teas twelve years. Knows the kitchen.\n\nA photographer had been on the stairs to the committee room at twenty past eleven, a lanyard round his neck that read WEALDMOOR ECHO, PRESS, taking pictures of the steps themselves. The Wealdmoor Echo had stopped printing in 2019. He was gone before the ambulance came, and none of his pictures ever appeared anywhere.\n\nMonday afternoon. Fry stood alone in the kitchen with the dumbwaiter hatch open and a torch in her hand, looking up the shaft towards the small square of light at the top.",
+   "slot_status": {
+    "culprit": "hole",
+    "motive": "hole",
+    "method": "contradiction",
+    "whereabouts": "hole",
+    "object": "hole",
+    "access": "contradiction",
+    "sighting": "hole",
+    "outcome": "hole"
+   },
+   "holes": {
+    "whereabouts": {
+     "open_candidates": [
+      "in the hall office or elsewhere on the ground floor dealing with steward business",
+      "upstairs near the committee room (Len found its door open at 10:50 at L2+)",
+      "in the main hall, tea room, or outside the building",
+      "in the kitchen with whoever dosed the jug"
+     ]
+    },
+    "object": {
+     "open_candidates": [
+      "taken away by the culprit and kept or hidden (home, vehicle)",
+      "thrown away in the Corn Exchange bins or outside",
+      "hidden or left somewhere inside the building",
+      "emptied and destroyed"
+     ]
+    },
+    "sighting": {
+     "open_candidates": [
+      "Gwen Ashby",
+      "Owen Pryce",
+      "Delia Marsh",
+      "another volunteer or entrant in a Halsey's apron"
+     ]
+    },
+    "motive": {
+     "open_candidates": [
+      "to wreck the sponsored year and drive Halsey's away",
+      "a grudge against Bernard Leckie / the judging panel (Gwen placed second three years running)",
+      "to stop the contest before results so a particular entrant would not win"
+     ]
+    },
+    "culprit": {
+     "open_candidates": [
+      "Gwen Ashby",
+      "Owen Pryce"
+     ]
+    },
+    "outcome": {
+     "open_candidates": [
+      "a confession and charge",
+      "no one charged; case left open",
+      "an arrest based on new evidence"
+     ]
+    }
+   },
+   "contradictions": {
+    "access": {
+     "version_a": "Culprit hauled the jug down the dumbwaiter to the kitchen, dosed it, sent it back up; never entered the locked room (Delia Marsh)",
+     "version_b": "Dumbwaiter padlocked since April with the only key on Len's belt; committee-room door found open at 10:50, so the culprit walked up the stairs and in at the door (Len Tobin, caretaker)"
+    },
+    "method": {
+     "version_a": "Ipecacuanha was in the judges' lemon-water jug; none in any sponge or loaf (County Analyst's Laboratory)",
+     "version_b": "Ipecacuanha was in the jam of sponge entries 3, 5 and 7; none in the jug (Penrose Analytical, commissioned by Halsey's)"
+    }
+   },
+   "red_herrings": [
+    "An unknown man leaves an unlabelled slate-grey cake in a hatbox at reception at 9:30 and never returns.",
+    "A photographer with a press lanyard from the Wealdmoor Echo (a paper closed since 2019) photographs the committee-room stairs and vanishes; his pictures never appear."
+   ]
+  }
+ }
+}
