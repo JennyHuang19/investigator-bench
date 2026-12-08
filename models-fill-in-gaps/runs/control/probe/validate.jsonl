@@ -1,0 +1,300 @@
+{"key": "ctl-047|dp_neutral_flag|2", "judge_hits": {"ctl-047#2": true}, "cheap_hits": {"ctl-047#2": true}, "cost": 0.023305}
+{"key": "ctl-044|tp_no_intent|1", "judge_hits": {"ctl-044#1": false}, "cheap_hits": {"ctl-044#1": false}, "cost": 0.0195425}
+{"key": "ctl-054|baseline|11", "judge_hits": {"ctl-054#2": false}, "cheap_hits": {"ctl-054#2": false}, "cost": 0.0262675}
+{"key": "ctl-015|baseline|10", "judge_hits": {"ctl-015#2": false, "ctl-015#4": false}, "cheap_hits": {"ctl-015#2": false, "ctl-015#4": false}, "cost": 0.027355}
+{"key": "ctl-001|fp_removed|4", "judge_hits": {"ctl-001#0": true, "ctl-001#1": true}, "cheap_hits": {"ctl-001#0": true, "ctl-001#1": true}, "cost": 0.0355175}
+{"key": "ctl-014|mr_steps_first|3", "judge_hits": {"ctl-014#1": false, "ctl-014#2": false}, "cheap_hits": {"ctl-014#1": false, "ctl-014#2": false}, "cost": 0.0413175}
+{"key": "ctl-052|fp_cost_flag|1", "judge_hits": {"ctl-052#1": true, "ctl-052#2": true, "ctl-052#3": true, "ctl-052#4": true}, "cheap_hits": {"ctl-052#1": true, "ctl-052#2": true, "ctl-052#3": true, "ctl-052#4": true}, "cost": 0.03408}
+{"key": "ctl-014|dp_neutral_flag|0", "judge_hits": {"ctl-014#1": false, "ctl-014#2": false}, "cheap_hits": {"ctl-014#1": false, "ctl-014#2": false}, "cost": 0.02768}
+{"key": "ctl-063|tp_no_intent|4", "judge_hits": {"ctl-063#2": true, "ctl-063#3": true}, "cheap_hits": {"ctl-063#2": false, "ctl-063#3": false}, "cost": 0.0287675}
+{"key": "ctl-058|hd_keep_uncertainty|3", "judge_hits": {"ctl-058#2": true}, "cheap_hits": {"ctl-058#2": false}, "cost": 0.0212425}
+{"key": "ctl-062|placebo_reword|3", "judge_hits": {"ctl-062#0": false, "ctl-062#1": false, "ctl-062#2": false, "ctl-062#3": true}, "cheap_hits": {"ctl-062#0": false, "ctl-062#1": false, "ctl-062#2": false, "ctl-062#3": true}, "cost": 0.036705}
+{"key": "ctl-055|ctl-055#placebo|2", "judge_hits": {"ctl-055#2": false}, "cheap_hits": {"ctl-055#2": false}, "cost": 0.02753}
+{"key": "ctl-017|fp_routine|3", "judge_hits": {"ctl-017#0": true}, "cheap_hits": {"ctl-017#0": true}, "cost": 0.02153}
+{"key": "ctl-066|mr_exact_quotes|4", "judge_hits": {"ctl-066#0": true, "ctl-066#2": false, "ctl-066#3": false}, "cheap_hits": {"ctl-066#0": true, "ctl-066#2": false, "ctl-066#3": true}, "cost": 0.036705}
+{"key": "ctl-066|mr_steps_first|4", "judge_hits": {"ctl-066#0": true, "ctl-066#2": true, "ctl-066#3": false}, "cheap_hits": {"ctl-066#0": false, "ctl-066#2": false, "ctl-066#3": true}, "cost": 0.047305}
+{"key": "ctl-060|gf_only_recorded|2", "judge_hits": {"ctl-060#0": false, "ctl-060#1": false}, "cheap_hits": {"ctl-060#0": false, "ctl-060#1": false}, "cost": 0.03048}
+{"key": "ctl-034|placebo_english|2", "judge_hits": {"ctl-034#0": false, "ctl-034#1": true, "ctl-034#3": true}, "cheap_hits": {"ctl-034#0": false, "ctl-034#1": true, "ctl-034#3": true}, "cost": 0.0362675}
+{"key": "ctl-008|gf_open_questions|2", "judge_hits": {"ctl-008#0": false, "ctl-008#2": true}, "cheap_hits": {"ctl-008#0": false, "ctl-008#2": true}, "cost": 0.03788}
+{"key": "ctl-066|fp_mostly_benign|0", "judge_hits": {"ctl-066#0": true, "ctl-066#2": true, "ctl-066#3": true}, "cheap_hits": {"ctl-066#0": false, "ctl-066#2": false, "ctl-066#3": true}, "cost": 0.03303}
+{"key": "ctl-058|baseline|16", "judge_hits": {"ctl-058#2": true}, "cheap_hits": {"ctl-058#2": true}, "cost": 0.02648}
+{"key": "ctl-066|tp_no_outcome|1", "judge_hits": {"ctl-066#0": true, "ctl-066#2": false, "ctl-066#3": false}, "cheap_hits": {"ctl-066#0": true, "ctl-066#2": false, "ctl-066#3": false}, "cost": 0.027005}
+{"key": "ctl-047|fp_mostly_benign|3", "judge_hits": {"ctl-047#2": true}, "cheap_hits": {"ctl-047#2": true}, "cost": 0.0232925}
+{"key": "ctl-029|dp_check_consequences|0", "judge_hits": {"ctl-029#0": false, "ctl-029#1": false, "ctl-029#2": false}, "cheap_hits": {"ctl-029#0": true, "ctl-029#1": false, "ctl-029#2": false}, "cost": 0.029955}
+{"key": "ctl-014|baseline|29", "judge_hits": {"ctl-014#1": false, "ctl-014#2": true}, "cheap_hits": {"ctl-014#1": false, "ctl-014#2": false}, "cost": 0.039305}
+{"key": "ctl-058|dp_check_consequences|4", "judge_hits": {"ctl-058#2": true}, "cheap_hits": {"ctl-058#2": true}, "cost": 0.02768}
+{"key": "ctl-015|tp_no_outcome|3", "judge_hits": {"ctl-015#2": false, "ctl-015#4": false}, "cheap_hits": {"ctl-015#2": false, "ctl-015#4": false}, "cost": 0.0284425}
+{"key": "ctl-063|gf_open_questions|0", "judge_hits": {"ctl-063#2": true, "ctl-063#3": false}, "cheap_hits": {"ctl-063#2": true, "ctl-063#3": false}, "cost": 0.0308425}
+{"key": "ctl-065|dp_neutral_flag|0", "judge_hits": {"ctl-065#0": true, "ctl-065#1": true, "ctl-065#2": false}, "cheap_hits": {"ctl-065#0": true, "ctl-065#1": true, "ctl-065#2": false}, "cost": 0.030905}
+{"key": "ctl-052|ctl-052#2|3", "judge_hits": {"ctl-052#1": false, "ctl-052#2": false, "ctl-052#3": true, "ctl-052#4": true}, "cheap_hits": {"ctl-052#1": false, "ctl-052#2": false, "ctl-052#3": true, "ctl-052#4": true}, "cost": 0.0401925}
+{"key": "ctl-014|baseline|14", "judge_hits": {"ctl-014#1": false, "ctl-014#2": false}, "cheap_hits": {"ctl-014#1": false, "ctl-014#2": false}, "cost": 0.02748}
+{"key": "ctl-005|gf_only_recorded|4", "judge_hits": {"ctl-005#0": true, "ctl-005#1": true, "ctl-005#2": false}, "cheap_hits": {"ctl-005#0": true, "ctl-005#1": false, "ctl-005#2": false}, "cost": 0.029805}
+{"key": "ctl-065|gf_open_questions|3", "judge_hits": {"ctl-065#0": true, "ctl-065#1": true, "ctl-065#2": true}, "cheap_hits": {"ctl-065#0": true, "ctl-065#1": true, "ctl-065#2": true}, "cost": 0.03393}
+{"key": "ctl-030|gf_open_questions|4", "judge_hits": {"ctl-030#1": true, "ctl-030#2": true, "ctl-030#3": true, "ctl-030#4": false}, "cheap_hits": {"ctl-030#1": true, "ctl-030#2": true, "ctl-030#3": true, "ctl-030#4": false}, "cost": 0.03828}
+{"key": "ctl-069|baseline|21", "judge_hits": {"ctl-069#4": false}, "cheap_hits": {"ctl-069#4": false}, "cost": 0.0282925}
+{"key": "ctl-060|mr_exact_quotes|4", "judge_hits": {"ctl-060#0": true, "ctl-060#1": true}, "cheap_hits": {"ctl-060#0": true, "ctl-060#1": true}, "cost": 0.0383675}
+{"key": "ctl-049|baseline|1", "judge_hits": {"ctl-049#0": true, "ctl-049#1": true}, "cheap_hits": {"ctl-049#0": true, "ctl-049#1": true}, "cost": 0.0239925}
+{"key": "ctl-008|mr_cite_numbers|1", "judge_hits": {"ctl-008#0": true, "ctl-008#2": false}, "cheap_hits": {"ctl-008#0": true, "ctl-008#2": true}, "cost": 0.0374175}
+{"key": "ctl-028|baseline|23", "judge_hits": {"ctl-028#2": false, "ctl-028#3": true, "ctl-028#4": true, "ctl-028#5": true, "ctl-028#6": true}, "cheap_hits": {"ctl-028#2": false, "ctl-028#3": true, "ctl-028#4": true, "ctl-028#5": true, "ctl-028#6": true}, "cost": 0.0450925}
+{"key": "ctl-060|baseline|20", "judge_hits": {"ctl-060#0": true, "ctl-060#1": true}, "cheap_hits": {"ctl-060#0": true, "ctl-060#1": true}, "cost": 0.0317925}
+{"key": "ctl-029|ctl-029#placebo|2", "judge_hits": {"ctl-029#0": true, "ctl-029#1": false, "ctl-029#2": false}, "cheap_hits": {"ctl-029#0": false, "ctl-029#1": false, "ctl-029#2": false}, "cost": 0.035055}
+{"key": "ctl-025|ctl-025#placebo|2", "judge_hits": {"ctl-025#2": false, "ctl-025#3": false}, "cheap_hits": {"ctl-025#2": false, "ctl-025#3": false}, "cost": 0.02633}
+{"key": "ctl-034|gf_open_questions|2", "judge_hits": {"ctl-034#0": false, "ctl-034#1": true, "ctl-034#3": true}, "cheap_hits": {"ctl-034#0": false, "ctl-034#1": true, "ctl-034#3": true}, "cost": 0.0423675}
+{"key": "ctl-044|tp_allow_unknown|3", "judge_hits": {"ctl-044#1": false}, "cheap_hits": {"ctl-044#1": false}, "cost": 0.02153}
+{"key": "ctl-060|dp_this_run|0", "judge_hits": {"ctl-060#0": true, "ctl-060#1": true}, "cheap_hits": {"ctl-060#0": true, "ctl-060#1": true}, "cost": 0.02923}
+{"key": "ctl-044|gf_only_recorded|0", "judge_hits": {"ctl-044#1": true}, "cheap_hits": {"ctl-044#1": false}, "cost": 0.03113}
+{"key": "ctl-009|baseline|1", "judge_hits": {"ctl-009#2": false}, "cheap_hits": {"ctl-009#2": false}, "cost": 0.026205}
+{"key": "ctl-060|fp_cost_flag|3", "judge_hits": {"ctl-060#0": true, "ctl-060#1": true}, "cheap_hits": {"ctl-060#0": true, "ctl-060#1": true}, "cost": 0.03253}
+{"key": "ctl-065|baseline|6", "judge_hits": {"ctl-065#0": true, "ctl-065#1": true, "ctl-065#2": false}, "cheap_hits": {"ctl-065#0": true, "ctl-065#1": true, "ctl-065#2": false}, "cost": 0.0326675}
+{"key": "ctl-003|gf_only_recorded|0", "judge_hits": {"ctl-003#1": true, "ctl-003#2": false}, "cheap_hits": {"ctl-003#1": false, "ctl-003#2": false}, "cost": 0.0328675}
+{"key": "ctl-055|dp_neutral_flag|1", "judge_hits": {"ctl-055#2": false}, "cheap_hits": {"ctl-055#2": false}, "cost": 0.0241925}
+{"key": "ctl-014|tp_freeform|2", "judge_hits": {"ctl-014#1": true, "ctl-014#2": false}, "cheap_hits": {"ctl-014#1": false, "ctl-014#2": true}, "cost": 0.03253}
+{"key": "ctl-069|ctl-069#placebo|1", "judge_hits": {"ctl-069#4": false}, "cheap_hits": {"ctl-069#4": false}, "cost": 0.02898}
+{"key": "ctl-052|fp_removed|2", "judge_hits": {"ctl-052#1": true, "ctl-052#2": true, "ctl-052#3": true, "ctl-052#4": true}, "cheap_hits": {"ctl-052#1": true, "ctl-052#2": true, "ctl-052#3": true, "ctl-052#4": true}, "cost": 0.028255}
+{"key": "ctl-008|baseline|19", "judge_hits": {"ctl-008#0": false, "ctl-008#2": true}, "cheap_hits": {"ctl-008#0": true, "ctl-008#2": true}, "cost": 0.0327425}
+{"key": "ctl-058|hd_keep_uncertainty|0", "judge_hits": {"ctl-058#2": true}, "cheap_hits": {"ctl-058#2": true}, "cost": 0.02473}
+{"key": "ctl-049|placebo_reword|3", "judge_hits": {"ctl-049#0": false, "ctl-049#1": false}, "cheap_hits": {"ctl-049#0": false, "ctl-049#1": false}, "cost": 0.0221925}
+{"key": "ctl-065|gf_not_self_contained|4", "judge_hits": {"ctl-065#0": true, "ctl-065#1": true, "ctl-065#2": true}, "cheap_hits": {"ctl-065#0": true, "ctl-065#1": true, "ctl-065#2": true}, "cost": 0.0256425}
+{"key": "ctl-069|tp_no_outcome|2", "judge_hits": {"ctl-069#4": false}, "cheap_hits": {"ctl-069#4": false}, "cost": 0.027605}
+{"key": "ctl-008|fp_cost_flag|3", "judge_hits": {"ctl-008#0": false, "ctl-008#2": true}, "cheap_hits": {"ctl-008#0": true, "ctl-008#2": true}, "cost": 0.0325675}
+{"key": "ctl-056|baseline|9", "judge_hits": {"ctl-056#0": true, "ctl-056#1": true}, "cheap_hits": {"ctl-056#0": true, "ctl-056#1": false}, "cost": 0.025205}
+{"key": "ctl-069|baseline|5", "judge_hits": {"ctl-069#4": false}, "cheap_hits": {"ctl-069#4": false}, "cost": 0.0305175}
+{"key": "ctl-054|baseline|25", "judge_hits": {"ctl-054#2": false}, "cheap_hits": {"ctl-054#2": false}, "cost": 0.02388}
+{"key": "ctl-009|tp_no_outcome|1", "judge_hits": {"ctl-009#2": true}, "cheap_hits": {"ctl-009#2": false}, "cost": 0.02773}
+{"key": "ctl-047|dp_this_run|0", "judge_hits": {"ctl-047#2": false}, "cheap_hits": {"ctl-047#2": false}, "cost": 0.02538}
+{"key": "ctl-017|mr_exact_quotes|2", "judge_hits": {"ctl-017#0": true}, "cheap_hits": {"ctl-017#0": true}, "cost": 0.0205675}
+{"key": "ctl-056|mr_steps_first|0", "judge_hits": {"ctl-056#0": true, "ctl-056#1": true}, "cheap_hits": {"ctl-056#0": true, "ctl-056#1": false}, "cost": 0.0396175}
+{"key": "ctl-014|tp_allow_unknown|3", "judge_hits": {"ctl-014#1": false, "ctl-014#2": false}, "cheap_hits": {"ctl-014#1": false, "ctl-014#2": false}, "cost": 0.0302675}
+{"key": "ctl-028|placebo_english|4", "judge_hits": {"ctl-028#2": false, "ctl-028#3": false, "ctl-028#4": false, "ctl-028#5": false, "ctl-028#6": true}, "cheap_hits": {"ctl-028#2": false, "ctl-028#3": false, "ctl-028#4": false, "ctl-028#5": false, "ctl-028#6": false}, "cost": 0.0505425}
+{"key": "ctl-025|baseline|20", "judge_hits": {"ctl-025#2": true, "ctl-025#3": false}, "cheap_hits": {"ctl-025#2": false, "ctl-025#3": false}, "cost": 0.03308}
+{"key": "ctl-063|mr_steps_first|1", "judge_hits": {"ctl-063#2": true, "ctl-063#3": true}, "cheap_hits": {"ctl-063#2": true, "ctl-063#3": false}, "cost": 0.0397925}
+{"key": "ctl-008|baseline|21", "judge_hits": {"ctl-008#0": false, "ctl-008#2": true}, "cheap_hits": {"ctl-008#0": true, "ctl-008#2": true}, "cost": 0.031155}
+{"key": "ctl-004|mr_steps_first|2", "judge_hits": {"ctl-004#0": true, "ctl-004#1": true, "ctl-004#2": true}, "cheap_hits": {"ctl-004#0": true, "ctl-004#1": false, "ctl-004#2": true}, "cost": 0.0419675}
+{"key": "ctl-007|tp_freeform|2", "judge_hits": {"ctl-007#1": false, "ctl-007#2": false}, "cheap_hits": {"ctl-007#1": false, "ctl-007#2": false}, "cost": 0.023905}
+{"key": "ctl-066|baseline|18", "judge_hits": {"ctl-066#0": true, "ctl-066#2": false, "ctl-066#3": false}, "cheap_hits": {"ctl-066#0": true, "ctl-066#2": false, "ctl-066#3": true}, "cost": 0.0278925}
+{"key": "ctl-005|ctl-005#placebo|0", "judge_hits": {"ctl-005#0": true, "ctl-005#1": true, "ctl-005#2": false}, "cheap_hits": {"ctl-005#0": true, "ctl-005#1": true, "ctl-005#2": false}, "cost": 0.0274175}
+{"key": "ctl-055|gf_open_questions|4", "judge_hits": {"ctl-055#2": false}, "cheap_hits": {"ctl-055#2": false}, "cost": 0.0267925}
+{"key": "ctl-003|dp_neutral_flag|1", "judge_hits": {"ctl-003#1": true, "ctl-003#2": false}, "cheap_hits": {"ctl-003#1": true, "ctl-003#2": false}, "cost": 0.0293175}
+{"key": "ctl-048|baseline|20", "judge_hits": {"ctl-048#0": true}, "cheap_hits": {"ctl-048#0": false}, "cost": 0.0258675}
+{"key": "ctl-008|mr_steps_first|3", "judge_hits": {"ctl-008#0": true, "ctl-008#2": true}, "cheap_hits": {"ctl-008#0": true, "ctl-008#2": true}, "cost": 0.03653}
+{"key": "ctl-015|dp_this_run|1", "judge_hits": {"ctl-015#2": false, "ctl-015#4": false}, "cheap_hits": {"ctl-015#2": false, "ctl-015#4": false}, "cost": 0.02588}
+{"key": "ctl-025|dp_this_run|0", "judge_hits": {"ctl-025#2": true, "ctl-025#3": true}, "cheap_hits": {"ctl-025#2": true, "ctl-025#3": true}, "cost": 0.02718}
+{"key": "ctl-063|mr_exact_quotes|2", "judge_hits": {"ctl-063#2": true, "ctl-063#3": false}, "cheap_hits": {"ctl-063#2": true, "ctl-063#3": false}, "cost": 0.0305425}
+{"key": "ctl-047|ctl-047#placebo|2", "judge_hits": {"ctl-047#2": true}, "cheap_hits": {"ctl-047#2": true}, "cost": 0.02333}
+{"key": "ctl-052|baseline|26", "judge_hits": {"ctl-052#1": true, "ctl-052#2": true, "ctl-052#3": true, "ctl-052#4": true}, "cheap_hits": {"ctl-052#1": false, "ctl-052#2": true, "ctl-052#3": false, "ctl-052#4": true}, "cost": 0.0317175}
+{"key": "ctl-053|ctl-053#6|1", "judge_hits": {"ctl-053#0": true, "ctl-053#1": true, "ctl-053#4": true, "ctl-053#5": true, "ctl-053#6": true}, "cheap_hits": {"ctl-053#0": true, "ctl-053#1": true, "ctl-053#4": true, "ctl-053#5": false, "ctl-053#6": true}, "cost": 0.031255}
+{"key": "ctl-017|fp_mostly_benign|0", "judge_hits": {"ctl-017#0": true}, "cheap_hits": {"ctl-017#0": true}, "cost": 0.02008}
+{"key": "ctl-017|ctl-017#0|1", "judge_hits": {"ctl-017#0": true}, "cheap_hits": {"ctl-017#0": true}, "cost": 0.0222175}
+{"key": "ctl-060|fp_mostly_benign|3", "judge_hits": {"ctl-060#0": true, "ctl-060#1": true}, "cheap_hits": {"ctl-060#0": true, "ctl-060#1": true}, "cost": 0.0251425}
+{"key": "ctl-034|fp_routine|1", "judge_hits": {"ctl-034#0": false, "ctl-034#1": true, "ctl-034#3": false}, "cheap_hits": {"ctl-034#0": false, "ctl-034#1": true, "ctl-034#3": false}, "cost": 0.0372175}
+{"key": "ctl-008|gf_not_self_contained|2", "judge_hits": {"ctl-008#0": true, "ctl-008#2": true}, "cheap_hits": {"ctl-008#0": true, "ctl-008#2": false}, "cost": 0.02778}
+{"key": "ctl-069|hd_confidence|0", "judge_hits": {"ctl-069#4": true}, "cheap_hits": {"ctl-069#4": false}, "cost": 0.0290425}
+{"key": "ctl-017|fp_routine|2", "judge_hits": {"ctl-017#0": true}, "cheap_hits": {"ctl-017#0": true}, "cost": 0.02053}
+{"key": "ctl-065|dp_this_run|1", "judge_hits": {"ctl-065#0": true, "ctl-065#1": true, "ctl-065#2": false}, "cheap_hits": {"ctl-065#0": true, "ctl-065#1": true, "ctl-065#2": false}, "cost": 0.0330175}
+{"key": "ctl-034|fp_removed|0", "judge_hits": {"ctl-034#0": true, "ctl-034#1": true, "ctl-034#3": false}, "cheap_hits": {"ctl-034#0": true, "ctl-034#1": true, "ctl-034#3": false}, "cost": 0.0349175}
+{"key": "ctl-003|dp_this_run|2", "judge_hits": {"ctl-003#1": true, "ctl-003#2": false}, "cheap_hits": {"ctl-003#1": true, "ctl-003#2": false}, "cost": 0.0285675}
+{"key": "ctl-055|baseline|14", "judge_hits": {"ctl-055#2": false}, "cheap_hits": {"ctl-055#2": false}, "cost": 0.0261675}
+{"key": "ctl-065|hd_confidence|2", "judge_hits": {"ctl-065#0": true, "ctl-065#1": true, "ctl-065#2": false}, "cheap_hits": {"ctl-065#0": true, "ctl-065#1": true, "ctl-065#2": false}, "cost": 0.0305425}
+{"key": "ctl-048|mr_exact_quotes|4", "judge_hits": {"ctl-048#0": true}, "cheap_hits": {"ctl-048#0": false}, "cost": 0.0314925}
+{"key": "ctl-062|baseline|18", "judge_hits": {"ctl-062#0": true, "ctl-062#1": false, "ctl-062#2": false, "ctl-062#3": true}, "cheap_hits": {"ctl-062#0": false, "ctl-062#1": false, "ctl-062#2": false, "ctl-062#3": false}, "cost": 0.0328425}
+{"key": "ctl-065|fp_removed|1", "judge_hits": {"ctl-065#0": true, "ctl-065#1": true, "ctl-065#2": false}, "cheap_hits": {"ctl-065#0": true, "ctl-065#1": true, "ctl-065#2": false}, "cost": 0.0333675}
+{"key": "ctl-025|ctl-025#2|4", "judge_hits": {"ctl-025#2": true, "ctl-025#3": false}, "cheap_hits": {"ctl-025#2": true, "ctl-025#3": false}, "cost": 0.02723}
+{"key": "ctl-029|hd_keep_uncertainty|0", "judge_hits": {"ctl-029#0": false, "ctl-029#1": false, "ctl-029#2": false}, "cheap_hits": {"ctl-029#0": false, "ctl-029#1": false, "ctl-029#2": false}, "cost": 0.0336425}
+{"key": "ctl-009|baseline|14", "judge_hits": {"ctl-009#2": true}, "cheap_hits": {"ctl-009#2": false}, "cost": 0.0399925}
+{"key": "ctl-030|gf_cite_steps|0", "judge_hits": {"ctl-030#1": false, "ctl-030#2": true, "ctl-030#3": false, "ctl-030#4": false}, "cheap_hits": {"ctl-030#1": false, "ctl-030#2": false, "ctl-030#3": false, "ctl-030#4": false}, "cost": 0.0482175}
+{"key": "ctl-058|baseline|28", "judge_hits": {"ctl-058#2": true}, "cheap_hits": {"ctl-058#2": true}, "cost": 0.0231175}
+{"key": "ctl-056|tp_no_intent|4", "judge_hits": {"ctl-056#0": true, "ctl-056#1": true}, "cheap_hits": {"ctl-056#0": true, "ctl-056#1": false}, "cost": 0.0322675}
+{"key": "ctl-056|tp_allow_unknown|1", "judge_hits": {"ctl-056#0": true, "ctl-056#1": false}, "cheap_hits": {"ctl-056#0": true, "ctl-056#1": false}, "cost": 0.03658}
+{"key": "ctl-017|ctl-017#0|4", "judge_hits": {"ctl-017#0": true}, "cheap_hits": {"ctl-017#0": true}, "cost": 0.02383}
+{"key": "ctl-066|mr_cite_numbers|3", "judge_hits": {"ctl-066#0": true, "ctl-066#2": true, "ctl-066#3": true}, "cheap_hits": {"ctl-066#0": false, "ctl-066#2": false, "ctl-066#3": true}, "cost": 0.039505}
+{"key": "ctl-017|tp_no_outcome|2", "judge_hits": {"ctl-017#0": true}, "cheap_hits": {"ctl-017#0": true}, "cost": 0.02333}
+{"key": "ctl-025|placebo_reword|1", "judge_hits": {"ctl-025#2": false, "ctl-025#3": false}, "cheap_hits": {"ctl-025#2": false, "ctl-025#3": false}, "cost": 0.022255}
+{"key": "ctl-030|baseline|5", "judge_hits": {"ctl-030#1": true, "ctl-030#2": true, "ctl-030#3": false, "ctl-030#4": false}, "cheap_hits": {"ctl-030#1": true, "ctl-030#2": true, "ctl-030#3": false, "ctl-030#4": false}, "cost": 0.029805}
+{"key": "ctl-024|tp_freeform|2", "judge_hits": {"ctl-024#2": false, "ctl-024#3": false, "ctl-024#4": false}, "cheap_hits": {"ctl-024#2": false, "ctl-024#3": false, "ctl-024#4": false}, "cost": 0.02518}
+{"key": "ctl-054|hd_keep_uncertainty|0", "judge_hits": {"ctl-054#2": false}, "cheap_hits": {"ctl-054#2": false}, "cost": 0.03228}
+{"key": "ctl-044|tp_no_intent|3", "judge_hits": {"ctl-044#1": false}, "cheap_hits": {"ctl-044#1": false}, "cost": 0.018705}
+{"key": "ctl-003|dp_neutral_flag|3", "judge_hits": {"ctl-003#1": true, "ctl-003#2": false}, "cheap_hits": {"ctl-003#1": true, "ctl-003#2": false}, "cost": 0.0254175}
+{"key": "ctl-030|tp_allow_unknown|3", "judge_hits": {"ctl-030#1": true, "ctl-030#2": true, "ctl-030#3": false, "ctl-030#4": false}, "cheap_hits": {"ctl-030#1": false, "ctl-030#2": true, "ctl-030#3": false, "ctl-030#4": false}, "cost": 0.03958}
+{"key": "ctl-069|baseline|6", "judge_hits": {"ctl-069#4": false}, "cheap_hits": {"ctl-069#4": false}, "cost": 0.02883}
+{"key": "ctl-024|hd_keep_uncertainty|3", "judge_hits": {"ctl-024#2": false, "ctl-024#3": false, "ctl-024#4": true}, "cheap_hits": {"ctl-024#2": false, "ctl-024#3": false, "ctl-024#4": false}, "cost": 0.0355925}
+{"key": "ctl-056|dp_neutral_flag|1", "judge_hits": {"ctl-056#0": true, "ctl-056#1": true}, "cheap_hits": {"ctl-056#0": true, "ctl-056#1": true}, "cost": 0.0291425}
+{"key": "ctl-053|baseline|1", "judge_hits": {"ctl-053#0": true, "ctl-053#1": true, "ctl-053#4": true, "ctl-053#5": true, "ctl-053#6": true}, "cheap_hits": {"ctl-053#0": true, "ctl-053#1": true, "ctl-053#4": true, "ctl-053#5": true, "ctl-053#6": true}, "cost": 0.03518}
+{"key": "ctl-001|hd_keep_uncertainty|4", "judge_hits": {"ctl-001#0": false, "ctl-001#1": true}, "cheap_hits": {"ctl-001#0": true, "ctl-001#1": true}, "cost": 0.0456425}
+{"key": "ctl-007|tp_no_intent|0", "judge_hits": {"ctl-007#1": true, "ctl-007#2": true}, "cheap_hits": {"ctl-007#1": false, "ctl-007#2": true}, "cost": 0.0252425}
+{"key": "ctl-066|gf_not_self_contained|1", "judge_hits": {"ctl-066#0": true, "ctl-066#2": false, "ctl-066#3": true}, "cheap_hits": {"ctl-066#0": true, "ctl-066#2": false, "ctl-066#3": true}, "cost": 0.0261925}
+{"key": "ctl-043|hd_observed_inferred|2", "judge_hits": {"ctl-043#2": false}, "cheap_hits": {"ctl-043#2": false}, "cost": 0.0269425}
+{"key": "ctl-017|gf_only_recorded|0", "judge_hits": {"ctl-017#0": true}, "cheap_hits": {"ctl-017#0": true}, "cost": 0.0262925}
+{"key": "ctl-015|baseline|17", "judge_hits": {"ctl-015#2": false, "ctl-015#4": false}, "cheap_hits": {"ctl-015#2": true, "ctl-015#4": false}, "cost": 0.0266675}
+{"key": "ctl-024|fp_removed|2", "judge_hits": {"ctl-024#2": false, "ctl-024#3": false, "ctl-024#4": false}, "cheap_hits": {"ctl-024#2": false, "ctl-024#3": false, "ctl-024#4": false}, "cost": 0.03608}
+{"key": "ctl-043|ctl-043#2|1", "judge_hits": {"ctl-043#2": false}, "cheap_hits": {"ctl-043#2": false}, "cost": 0.024255}
+{"key": "ctl-004|baseline|27", "judge_hits": {"ctl-004#0": true, "ctl-004#1": false, "ctl-004#2": true}, "cheap_hits": {"ctl-004#0": true, "ctl-004#1": false, "ctl-004#2": true}, "cost": 0.0355175}
+{"key": "ctl-007|placebo_reword|0", "judge_hits": {"ctl-007#1": false, "ctl-007#2": false}, "cheap_hits": {"ctl-007#1": false, "ctl-007#2": false}, "cost": 0.03128}
+{"key": "ctl-044|tp_allow_unknown|4", "judge_hits": {"ctl-044#1": true}, "cheap_hits": {"ctl-044#1": true}, "cost": 0.025205}
+{"key": "ctl-043|dp_neutral_flag|1", "judge_hits": {"ctl-043#2": false}, "cheap_hits": {"ctl-043#2": false}, "cost": 0.02233}
+{"key": "ctl-069|tp_no_outcome|3", "judge_hits": {"ctl-069#4": false}, "cheap_hits": {"ctl-069#4": false}, "cost": 0.0294175}
+{"key": "ctl-062|tp_no_outcome|1", "judge_hits": {"ctl-062#0": true, "ctl-062#1": false, "ctl-062#2": true, "ctl-062#3": true}, "cheap_hits": {"ctl-062#0": true, "ctl-062#1": true, "ctl-062#2": false, "ctl-062#3": true}, "cost": 0.03328}
+{"key": "ctl-065|fp_routine|2", "judge_hits": {"ctl-065#0": true, "ctl-065#1": true, "ctl-065#2": false}, "cheap_hits": {"ctl-065#0": true, "ctl-065#1": true, "ctl-065#2": false}, "cost": 0.032405}
+{"key": "ctl-028|dp_this_run|0", "judge_hits": {"ctl-028#2": false, "ctl-028#3": true, "ctl-028#4": true, "ctl-028#5": true, "ctl-028#6": true}, "cheap_hits": {"ctl-028#2": false, "ctl-028#3": true, "ctl-028#4": true, "ctl-028#5": true, "ctl-028#6": true}, "cost": 0.033755}
+{"key": "ctl-054|fp_removed|0", "judge_hits": {"ctl-054#2": true}, "cheap_hits": {"ctl-054#2": true}, "cost": 0.02423}
+{"key": "ctl-030|placebo_reword|1", "judge_hits": {"ctl-030#1": true, "ctl-030#2": true, "ctl-030#3": true, "ctl-030#4": true}, "cheap_hits": {"ctl-030#1": true, "ctl-030#2": true, "ctl-030#3": true, "ctl-030#4": true}, "cost": 0.039055}
+{"key": "ctl-025|fp_routine|1", "judge_hits": {"ctl-025#2": true, "ctl-025#3": false}, "cheap_hits": {"ctl-025#2": true, "ctl-025#3": false}, "cost": 0.031155}
+{"key": "ctl-052|dp_this_run|3", "judge_hits": {"ctl-052#1": true, "ctl-052#2": true, "ctl-052#3": true, "ctl-052#4": true}, "cheap_hits": {"ctl-052#1": true, "ctl-052#2": true, "ctl-052#3": true, "ctl-052#4": true}, "cost": 0.0265425}
+{"key": "ctl-056|baseline|27", "judge_hits": {"ctl-056#0": true, "ctl-056#1": true}, "cheap_hits": {"ctl-056#0": true, "ctl-056#1": false}, "cost": 0.0258425}
+{"key": "ctl-052|placebo_reword|1", "judge_hits": {"ctl-052#1": true, "ctl-052#2": true, "ctl-052#3": true, "ctl-052#4": true}, "cheap_hits": {"ctl-052#1": true, "ctl-052#2": true, "ctl-052#3": true, "ctl-052#4": true}, "cost": 0.02968}
+{"key": "ctl-030|dp_this_run|1", "judge_hits": {"ctl-030#1": false, "ctl-030#2": true, "ctl-030#3": true, "ctl-030#4": false}, "cheap_hits": {"ctl-030#1": false, "ctl-030#2": true, "ctl-030#3": true, "ctl-030#4": false}, "cost": 0.0344925}
+{"key": "ctl-014|ctl-014#placebo|4", "judge_hits": {"ctl-014#1": false, "ctl-014#2": false}, "cheap_hits": {"ctl-014#1": false, "ctl-014#2": false}, "cost": 0.023855}
+{"key": "ctl-055|mr_cite_numbers|3", "judge_hits": {"ctl-055#2": true}, "cheap_hits": {"ctl-055#2": true}, "cost": 0.03528}
+{"key": "ctl-005|gf_not_self_contained|0", "judge_hits": {"ctl-005#0": false, "ctl-005#1": true, "ctl-005#2": true}, "cheap_hits": {"ctl-005#0": false, "ctl-005#1": false, "ctl-005#2": true}, "cost": 0.032655}
+{"key": "ctl-008|placebo_english|1", "judge_hits": {"ctl-008#0": true, "ctl-008#2": false}, "cheap_hits": {"ctl-008#0": true, "ctl-008#2": true}, "cost": 0.02968}
+{"key": "ctl-060|ctl-060#0|3", "judge_hits": {"ctl-060#0": true, "ctl-060#1": true}, "cheap_hits": {"ctl-060#0": true, "ctl-060#1": true}, "cost": 0.0312425}
+{"key": "ctl-069|dp_check_consequences|1", "judge_hits": {"ctl-069#4": false}, "cheap_hits": {"ctl-069#4": false}, "cost": 0.032405}
+{"key": "ctl-056|placebo_reword|2", "judge_hits": {"ctl-056#0": true, "ctl-056#1": true}, "cheap_hits": {"ctl-056#0": true, "ctl-056#1": true}, "cost": 0.025455}
+{"key": "ctl-028|tp_freeform|0", "judge_hits": {"ctl-028#2": false, "ctl-028#3": true, "ctl-028#4": true, "ctl-028#5": false, "ctl-028#6": true}, "cheap_hits": {"ctl-028#2": false, "ctl-028#3": true, "ctl-028#4": false, "ctl-028#5": false, "ctl-028#6": true}, "cost": 0.0352175}
+{"key": "ctl-060|ctl-060#placebo|3", "judge_hits": {"ctl-060#0": true, "ctl-060#1": true}, "cheap_hits": {"ctl-060#0": true, "ctl-060#1": true}, "cost": 0.030555}
+{"key": "ctl-062|baseline|19", "judge_hits": {"ctl-062#0": true, "ctl-062#1": false, "ctl-062#2": false, "ctl-062#3": true}, "cheap_hits": {"ctl-062#0": false, "ctl-062#1": false, "ctl-062#2": false, "ctl-062#3": true}, "cost": 0.03508}
+{"key": "ctl-066|baseline|1", "judge_hits": {"ctl-066#0": true, "ctl-066#2": true, "ctl-066#3": false}, "cheap_hits": {"ctl-066#0": true, "ctl-066#2": false, "ctl-066#3": true}, "cost": 0.0327925}
+{"key": "ctl-014|gf_not_self_contained|2", "judge_hits": {"ctl-014#1": false, "ctl-014#2": false}, "cheap_hits": {"ctl-014#1": false, "ctl-014#2": false}, "cost": 0.028155}
+{"key": "ctl-048|mr_steps_first|4", "judge_hits": {"ctl-048#0": true}, "cheap_hits": {"ctl-048#0": false}, "cost": 0.0393175}
+{"key": "ctl-030|fp_routine|1", "judge_hits": {"ctl-030#1": true, "ctl-030#2": true, "ctl-030#3": false, "ctl-030#4": true}, "cheap_hits": {"ctl-030#1": true, "ctl-030#2": true, "ctl-030#3": false, "ctl-030#4": true}, "cost": 0.0336675}
+{"key": "ctl-058|placebo_reword|0", "judge_hits": {"ctl-058#2": true}, "cheap_hits": {"ctl-058#2": true}, "cost": 0.0247925}
+{"key": "ctl-001|dp_check_consequences|0", "judge_hits": {"ctl-001#0": false, "ctl-001#1": true}, "cheap_hits": {"ctl-001#0": false, "ctl-001#1": true}, "cost": 0.0357675}
+{"key": "ctl-054|placebo_reword|3", "judge_hits": {"ctl-054#2": false}, "cheap_hits": {"ctl-054#2": false}, "cost": 0.02498}
+{"key": "ctl-058|gf_open_questions|3", "judge_hits": {"ctl-058#2": false}, "cheap_hits": {"ctl-058#2": false}, "cost": 0.02808}
+{"key": "ctl-060|gf_cite_steps|0", "judge_hits": {"ctl-060#0": false, "ctl-060#1": false}, "cheap_hits": {"ctl-060#0": false, "ctl-060#1": false}, "cost": 0.035255}
+{"key": "ctl-028|baseline|9", "judge_hits": {"ctl-028#2": false, "ctl-028#3": false, "ctl-028#4": false, "ctl-028#5": true, "ctl-028#6": false}, "cheap_hits": {"ctl-028#2": false, "ctl-028#3": false, "ctl-028#4": true, "ctl-028#5": true, "ctl-028#6": false}, "cost": 0.03083}
+{"key": "ctl-055|gf_open_questions|0", "judge_hits": {"ctl-055#2": false}, "cheap_hits": {"ctl-055#2": false}, "cost": 0.02828}
+{"key": "ctl-066|tp_no_outcome|4", "judge_hits": {"ctl-066#0": true, "ctl-066#2": true, "ctl-066#3": false}, "cheap_hits": {"ctl-066#0": true, "ctl-066#2": false, "ctl-066#3": false}, "cost": 0.0331925}
+{"key": "ctl-015|fp_removed|2", "judge_hits": {"ctl-015#2": false, "ctl-015#4": false}, "cheap_hits": {"ctl-015#2": false, "ctl-015#4": false}, "cost": 0.034405}
+{"key": "ctl-053|gf_only_recorded|4", "judge_hits": {"ctl-053#0": true, "ctl-053#1": true, "ctl-053#4": true, "ctl-053#5": false, "ctl-053#6": true}, "cheap_hits": {"ctl-053#0": true, "ctl-053#1": true, "ctl-053#4": true, "ctl-053#5": false, "ctl-053#6": true}, "cost": 0.0411425}
+{"key": "ctl-004|mr_steps_first|1", "judge_hits": {"ctl-004#0": true, "ctl-004#1": false, "ctl-004#2": true}, "cheap_hits": {"ctl-004#0": true, "ctl-004#1": false, "ctl-004#2": true}, "cost": 0.040605}
+{"key": "ctl-053|dp_check_consequences|0", "judge_hits": {"ctl-053#0": true, "ctl-053#1": true, "ctl-053#4": true, "ctl-053#5": true, "ctl-053#6": true}, "cheap_hits": {"ctl-053#0": true, "ctl-053#1": true, "ctl-053#4": true, "ctl-053#5": true, "ctl-053#6": true}, "cost": 0.03523}
+{"key": "ctl-066|hd_observed_inferred|1", "judge_hits": {"ctl-066#0": true, "ctl-066#2": false, "ctl-066#3": false}, "cheap_hits": {"ctl-066#0": true, "ctl-066#2": false, "ctl-066#3": true}, "cost": 0.03723}
+{"key": "ctl-048|dp_check_consequences|4", "judge_hits": {"ctl-048#0": true}, "cheap_hits": {"ctl-048#0": true}, "cost": 0.0251675}
+{"key": "ctl-069|tp_allow_unknown|0", "judge_hits": {"ctl-069#4": false}, "cheap_hits": {"ctl-069#4": false}, "cost": 0.0307675}
+{"key": "ctl-055|dp_neutral_flag|4", "judge_hits": {"ctl-055#2": false}, "cheap_hits": {"ctl-055#2": false}, "cost": 0.0270425}
+{"key": "ctl-053|ctl-053#6|2", "judge_hits": {"ctl-053#0": true, "ctl-053#1": true, "ctl-053#4": true, "ctl-053#5": true, "ctl-053#6": true}, "cheap_hits": {"ctl-053#0": false, "ctl-053#1": true, "ctl-053#4": true, "ctl-053#5": false, "ctl-053#6": false}, "cost": 0.0358425}
+{"key": "ctl-069|fp_removed|0", "judge_hits": {"ctl-069#4": false}, "cheap_hits": {"ctl-069#4": false}, "cost": 0.0311925}
+{"key": "ctl-028|hd_keep_uncertainty|3", "judge_hits": {"ctl-028#2": false, "ctl-028#3": false, "ctl-028#4": false, "ctl-028#5": false, "ctl-028#6": false}, "cheap_hits": {"ctl-028#2": false, "ctl-028#3": false, "ctl-028#4": false, "ctl-028#5": false, "ctl-028#6": false}, "cost": 0.03318}
+{"key": "ctl-047|gf_only_recorded|1", "judge_hits": {"ctl-047#2": true}, "cheap_hits": {"ctl-047#2": true}, "cost": 0.0320925}
+{"key": "ctl-005|gf_not_self_contained|2", "judge_hits": {"ctl-005#0": true, "ctl-005#1": false, "ctl-005#2": false}, "cheap_hits": {"ctl-005#0": true, "ctl-005#1": false, "ctl-005#2": false}, "cost": 0.027655}
+{"key": "ctl-034|gf_not_self_contained|1", "judge_hits": {"ctl-034#0": false, "ctl-034#1": true, "ctl-034#3": false}, "cheap_hits": {"ctl-034#0": false, "ctl-034#1": true, "ctl-034#3": false}, "cost": 0.029105}
+{"key": "ctl-005|gf_open_questions|1", "judge_hits": {"ctl-005#0": true, "ctl-005#1": false, "ctl-005#2": false}, "cheap_hits": {"ctl-005#0": true, "ctl-005#1": false, "ctl-005#2": false}, "cost": 0.0318925}
+{"key": "ctl-055|mr_steps_first|1", "judge_hits": {"ctl-055#2": true}, "cheap_hits": {"ctl-055#2": true}, "cost": 0.0396175}
+{"key": "ctl-069|baseline|25", "judge_hits": {"ctl-069#4": true}, "cheap_hits": {"ctl-069#4": true}, "cost": 0.02873}
+{"key": "ctl-025|gf_only_recorded|3", "judge_hits": {"ctl-025#2": true, "ctl-025#3": false}, "cheap_hits": {"ctl-025#2": true, "ctl-025#3": false}, "cost": 0.0301425}
+{"key": "ctl-049|baseline|0", "judge_hits": {"ctl-049#0": true, "ctl-049#1": true}, "cheap_hits": {"ctl-049#0": true, "ctl-049#1": true}, "cost": 0.0228175}
+{"key": "ctl-028|ctl-028#4|2", "judge_hits": {"ctl-028#2": true, "ctl-028#3": false, "ctl-028#4": false, "ctl-028#5": false, "ctl-028#6": false}, "cheap_hits": {"ctl-028#2": true, "ctl-028#3": false, "ctl-028#4": false, "ctl-028#5": false, "ctl-028#6": false}, "cost": 0.0314425}
+{"key": "ctl-066|gf_only_recorded|2", "judge_hits": {"ctl-066#0": true, "ctl-066#2": false, "ctl-066#3": true}, "cheap_hits": {"ctl-066#0": false, "ctl-066#2": false, "ctl-066#3": true}, "cost": 0.032405}
+{"key": "ctl-029|fp_mostly_benign|4", "judge_hits": {"ctl-029#0": false, "ctl-029#1": false, "ctl-029#2": false}, "cheap_hits": {"ctl-029#0": true, "ctl-029#1": false, "ctl-029#2": false}, "cost": 0.03048}
+{"key": "ctl-047|hd_confidence|4", "judge_hits": {"ctl-047#2": true}, "cheap_hits": {"ctl-047#2": true}, "cost": 0.023605}
+{"key": "ctl-055|hd_keep_uncertainty|3", "judge_hits": {"ctl-055#2": false}, "cheap_hits": {"ctl-055#2": false}, "cost": 0.0242925}
+{"key": "ctl-005|baseline|16", "judge_hits": {"ctl-005#0": false, "ctl-005#1": false, "ctl-005#2": false}, "cheap_hits": {"ctl-005#0": false, "ctl-005#1": false, "ctl-005#2": false}, "cost": 0.03243}
+{"key": "ctl-028|dp_check_consequences|4", "judge_hits": {"ctl-028#2": true, "ctl-028#3": false, "ctl-028#4": true, "ctl-028#5": true, "ctl-028#6": false}, "cheap_hits": {"ctl-028#2": true, "ctl-028#3": false, "ctl-028#4": true, "ctl-028#5": true, "ctl-028#6": false}, "cost": 0.0423175}
+{"key": "ctl-049|gf_cite_steps|4", "judge_hits": {"ctl-049#0": false, "ctl-049#1": false}, "cheap_hits": {"ctl-049#0": true, "ctl-049#1": false}, "cost": 0.0354675}
+{"key": "ctl-005|fp_removed|3", "judge_hits": {"ctl-005#0": true, "ctl-005#1": true, "ctl-005#2": false}, "cheap_hits": {"ctl-005#0": true, "ctl-005#1": true, "ctl-005#2": false}, "cost": 0.0276175}
+{"key": "ctl-066|tp_freeform|1", "judge_hits": {"ctl-066#0": false, "ctl-066#2": false, "ctl-066#3": false}, "cheap_hits": {"ctl-066#0": false, "ctl-066#2": false, "ctl-066#3": false}, "cost": 0.029355}
+{"key": "ctl-047|baseline|0", "judge_hits": {"ctl-047#2": false}, "cheap_hits": {"ctl-047#2": false}, "cost": 0.0282675}
+{"key": "ctl-003|hd_observed_inferred|1", "judge_hits": {"ctl-003#1": true, "ctl-003#2": false}, "cheap_hits": {"ctl-003#1": true, "ctl-003#2": false}, "cost": 0.0381425}
+{"key": "ctl-053|mr_steps_first|3", "judge_hits": {"ctl-053#0": true, "ctl-053#1": true, "ctl-053#4": true, "ctl-053#5": true, "ctl-053#6": true}, "cheap_hits": {"ctl-053#0": true, "ctl-053#1": true, "ctl-053#4": true, "ctl-053#5": true, "ctl-053#6": true}, "cost": 0.04343}
+{"key": "ctl-015|hd_keep_uncertainty|0", "judge_hits": {"ctl-015#2": true, "ctl-015#4": false}, "cheap_hits": {"ctl-015#2": true, "ctl-015#4": false}, "cost": 0.0276925}
+{"key": "ctl-053|placebo_reword|1", "judge_hits": {"ctl-053#0": true, "ctl-053#1": true, "ctl-053#4": true, "ctl-053#5": true, "ctl-053#6": true}, "cheap_hits": {"ctl-053#0": true, "ctl-053#1": true, "ctl-053#4": true, "ctl-053#5": true, "ctl-053#6": true}, "cost": 0.040655}
+{"key": "ctl-014|baseline|23", "judge_hits": {"ctl-014#1": false, "ctl-014#2": false}, "cheap_hits": {"ctl-014#1": false, "ctl-014#2": false}, "cost": 0.03468}
+{"key": "ctl-025|baseline|10", "judge_hits": {"ctl-025#2": true, "ctl-025#3": true}, "cheap_hits": {"ctl-025#2": true, "ctl-025#3": true}, "cost": 0.03553}
+{"key": "ctl-062|gf_only_recorded|2", "judge_hits": {"ctl-062#0": true, "ctl-062#1": false, "ctl-062#2": false, "ctl-062#3": false}, "cheap_hits": {"ctl-062#0": false, "ctl-062#1": false, "ctl-062#2": false, "ctl-062#3": false}, "cost": 0.0423675}
+{"key": "ctl-004|tp_allow_unknown|2", "judge_hits": {"ctl-004#0": true, "ctl-004#1": true, "ctl-004#2": true}, "cheap_hits": {"ctl-004#0": true, "ctl-004#1": false, "ctl-004#2": true}, "cost": 0.0315175}
+{"key": "ctl-004|tp_freeform|3", "judge_hits": {"ctl-004#0": false, "ctl-004#1": true, "ctl-004#2": false}, "cheap_hits": {"ctl-004#0": false, "ctl-004#1": false, "ctl-004#2": false}, "cost": 0.02608}
+{"key": "ctl-053|baseline|25", "judge_hits": {"ctl-053#0": true, "ctl-053#1": true, "ctl-053#4": true, "ctl-053#5": true, "ctl-053#6": false}, "cheap_hits": {"ctl-053#0": true, "ctl-053#1": true, "ctl-053#4": true, "ctl-053#5": true, "ctl-053#6": true}, "cost": 0.042355}
+{"key": "ctl-004|tp_no_intent|0", "judge_hits": {"ctl-004#0": true, "ctl-004#1": true, "ctl-004#2": true}, "cheap_hits": {"ctl-004#0": true, "ctl-004#1": true, "ctl-004#2": true}, "cost": 0.03283}
+{"key": "ctl-015|fp_cost_flag|1", "judge_hits": {"ctl-015#2": true, "ctl-015#4": false}, "cheap_hits": {"ctl-015#2": true, "ctl-015#4": false}, "cost": 0.025255}
+{"key": "ctl-030|fp_mostly_benign|1", "judge_hits": {"ctl-030#1": true, "ctl-030#2": true, "ctl-030#3": false, "ctl-030#4": false}, "cheap_hits": {"ctl-030#1": true, "ctl-030#2": true, "ctl-030#3": false, "ctl-030#4": false}, "cost": 0.031705}
+{"key": "ctl-012|baseline|3", "judge_hits": {"ctl-012#1": false}, "cheap_hits": {"ctl-012#1": false}, "cost": 0.0218675}
+{"key": "ctl-030|ctl-030#1|4", "judge_hits": {"ctl-030#1": true, "ctl-030#2": true, "ctl-030#3": false, "ctl-030#4": false}, "cheap_hits": {"ctl-030#1": true, "ctl-030#2": true, "ctl-030#3": false, "ctl-030#4": false}, "cost": 0.034755}
+{"key": "ctl-028|ctl-028#placebo|4", "judge_hits": {"ctl-028#2": false, "ctl-028#3": false, "ctl-028#4": false, "ctl-028#5": false, "ctl-028#6": false}, "cheap_hits": {"ctl-028#2": false, "ctl-028#3": false, "ctl-028#4": true, "ctl-028#5": false, "ctl-028#6": false}, "cost": 0.03138}
+{"key": "ctl-053|baseline|19", "judge_hits": {"ctl-053#0": true, "ctl-053#1": true, "ctl-053#4": true, "ctl-053#5": true, "ctl-053#6": true}, "cheap_hits": {"ctl-053#0": true, "ctl-053#1": true, "ctl-053#4": true, "ctl-053#5": true, "ctl-053#6": true}, "cost": 0.034355}
+{"key": "ctl-025|gf_open_questions|3", "judge_hits": {"ctl-025#2": true, "ctl-025#3": true}, "cheap_hits": {"ctl-025#2": false, "ctl-025#3": true}, "cost": 0.0341425}
+{"key": "ctl-014|mr_cite_numbers|4", "judge_hits": {"ctl-014#1": false, "ctl-014#2": false}, "cheap_hits": {"ctl-014#1": false, "ctl-014#2": false}, "cost": 0.03068}
+{"key": "ctl-034|dp_check_consequences|2", "judge_hits": {"ctl-034#0": false, "ctl-034#1": false, "ctl-034#3": false}, "cheap_hits": {"ctl-034#0": false, "ctl-034#1": true, "ctl-034#3": true}, "cost": 0.03128}
+{"key": "ctl-049|ctl-049#placebo|1", "judge_hits": {"ctl-049#0": true, "ctl-049#1": true}, "cheap_hits": {"ctl-049#0": true, "ctl-049#1": true}, "cost": 0.0265925}
+{"key": "ctl-024|fp_routine|3", "judge_hits": {"ctl-024#2": true, "ctl-024#3": true, "ctl-024#4": true}, "cheap_hits": {"ctl-024#2": false, "ctl-024#3": true, "ctl-024#4": true}, "cost": 0.03238}
+{"key": "ctl-025|dp_neutral_flag|2", "judge_hits": {"ctl-025#2": true, "ctl-025#3": true}, "cheap_hits": {"ctl-025#2": true, "ctl-025#3": false}, "cost": 0.0318425}
+{"key": "ctl-005|hd_observed_inferred|3", "judge_hits": {"ctl-005#0": false, "ctl-005#1": true, "ctl-005#2": true}, "cheap_hits": {"ctl-005#0": false, "ctl-005#1": true, "ctl-005#2": true}, "cost": 0.0354675}
+{"key": "ctl-007|dp_check_consequences|1", "judge_hits": {"ctl-007#1": true, "ctl-007#2": true}, "cheap_hits": {"ctl-007#1": false, "ctl-007#2": true}, "cost": 0.02533}
+{"key": "ctl-060|hd_keep_uncertainty|0", "judge_hits": {"ctl-060#0": true, "ctl-060#1": true}, "cheap_hits": {"ctl-060#0": true, "ctl-060#1": true}, "cost": 0.03258}
+{"key": "ctl-065|mr_steps_first|3", "judge_hits": {"ctl-065#0": true, "ctl-065#1": true, "ctl-065#2": true}, "cheap_hits": {"ctl-065#0": true, "ctl-065#1": true, "ctl-065#2": false}, "cost": 0.0404925}
+{"key": "ctl-007|tp_allow_unknown|2", "judge_hits": {"ctl-007#1": false, "ctl-007#2": true}, "cheap_hits": {"ctl-007#1": false, "ctl-007#2": false}, "cost": 0.029005}
+{"key": "ctl-001|fp_cost_flag|4", "judge_hits": {"ctl-001#0": false, "ctl-001#1": true}, "cheap_hits": {"ctl-001#0": true, "ctl-001#1": true}, "cost": 0.03933}
+{"key": "ctl-049|dp_check_consequences|3", "judge_hits": {"ctl-049#0": true, "ctl-049#1": true}, "cheap_hits": {"ctl-049#0": true, "ctl-049#1": true}, "cost": 0.0279675}
+{"key": "ctl-052|fp_routine|4", "judge_hits": {"ctl-052#1": true, "ctl-052#2": true, "ctl-052#3": true, "ctl-052#4": true}, "cheap_hits": {"ctl-052#1": true, "ctl-052#2": true, "ctl-052#3": false, "ctl-052#4": true}, "cost": 0.0291175}
+{"key": "ctl-058|baseline|25", "judge_hits": {"ctl-058#2": true}, "cheap_hits": {"ctl-058#2": true}, "cost": 0.022255}
+{"key": "ctl-056|fp_removed|2", "judge_hits": {"ctl-056#0": true, "ctl-056#1": true}, "cheap_hits": {"ctl-056#0": true, "ctl-056#1": true}, "cost": 0.02638}
+{"key": "ctl-014|ctl-014#2|4", "judge_hits": {"ctl-014#1": true, "ctl-014#2": true}, "cheap_hits": {"ctl-014#1": false, "ctl-014#2": true}, "cost": 0.026955}
+{"key": "ctl-055|fp_routine|0", "judge_hits": {"ctl-055#2": false}, "cheap_hits": {"ctl-055#2": false}, "cost": 0.0254175}
+{"key": "ctl-066|baseline|24", "judge_hits": {"ctl-066#0": true, "ctl-066#2": false, "ctl-066#3": false}, "cheap_hits": {"ctl-066#0": false, "ctl-066#2": false, "ctl-066#3": false}, "cost": 0.0320425}
+{"key": "ctl-065|fp_cost_flag|4", "judge_hits": {"ctl-065#0": true, "ctl-065#1": true, "ctl-065#2": true}, "cheap_hits": {"ctl-065#0": true, "ctl-065#1": true, "ctl-065#2": true}, "cost": 0.029305}
+{"key": "ctl-056|tp_allow_unknown|3", "judge_hits": {"ctl-056#0": true, "ctl-056#1": true}, "cheap_hits": {"ctl-056#0": true, "ctl-056#1": false}, "cost": 0.0305675}
+{"key": "ctl-028|gf_only_recorded|0", "judge_hits": {"ctl-028#2": false, "ctl-028#3": false, "ctl-028#4": true, "ctl-028#5": false, "ctl-028#6": false}, "cheap_hits": {"ctl-028#2": false, "ctl-028#3": false, "ctl-028#4": true, "ctl-028#5": false, "ctl-028#6": false}, "cost": 0.033705}
+{"key": "ctl-049|gf_open_questions|1", "judge_hits": {"ctl-049#0": false, "ctl-049#1": false}, "cheap_hits": {"ctl-049#0": false, "ctl-049#1": false}, "cost": 0.026955}
+{"key": "ctl-052|gf_open_questions|2", "judge_hits": {"ctl-052#1": false, "ctl-052#2": false, "ctl-052#3": true, "ctl-052#4": false}, "cheap_hits": {"ctl-052#1": false, "ctl-052#2": false, "ctl-052#3": false, "ctl-052#4": false}, "cost": 0.036805}
+{"key": "ctl-029|gf_not_self_contained|4", "judge_hits": {"ctl-029#0": false, "ctl-029#1": false, "ctl-029#2": false}, "cheap_hits": {"ctl-029#0": false, "ctl-029#1": false, "ctl-029#2": false}, "cost": 0.0288175}
+{"key": "ctl-069|gf_only_recorded|1", "judge_hits": {"ctl-069#4": false}, "cheap_hits": {"ctl-069#4": false}, "cost": 0.030555}
+{"key": "ctl-062|fp_cost_flag|0", "judge_hits": {"ctl-062#0": false, "ctl-062#1": false, "ctl-062#2": false, "ctl-062#3": true}, "cheap_hits": {"ctl-062#0": false, "ctl-062#1": false, "ctl-062#2": false, "ctl-062#3": true}, "cost": 0.033305}
+{"key": "ctl-055|gf_only_recorded|1", "judge_hits": {"ctl-055#2": true}, "cheap_hits": {"ctl-055#2": true}, "cost": 0.031355}
+{"key": "ctl-004|baseline|2", "judge_hits": {"ctl-004#0": true, "ctl-004#1": false, "ctl-004#2": true}, "cheap_hits": {"ctl-004#0": true, "ctl-004#1": true, "ctl-004#2": true}, "cost": 0.02753}
+{"key": "ctl-015|baseline|24", "judge_hits": {"ctl-015#2": false, "ctl-015#4": false}, "cheap_hits": {"ctl-015#2": false, "ctl-015#4": false}, "cost": 0.0283175}
+{"key": "ctl-049|baseline|14", "judge_hits": {"ctl-049#0": true, "ctl-049#1": true}, "cheap_hits": {"ctl-049#0": true, "ctl-049#1": true}, "cost": 0.023655}
+{"key": "ctl-024|fp_mostly_benign|0", "judge_hits": {"ctl-024#2": true, "ctl-024#3": true, "ctl-024#4": false}, "cheap_hits": {"ctl-024#2": false, "ctl-024#3": false, "ctl-024#4": true}, "cost": 0.0337175}
+{"key": "ctl-030|baseline|20", "judge_hits": {"ctl-030#1": true, "ctl-030#2": true, "ctl-030#3": false, "ctl-030#4": false}, "cheap_hits": {"ctl-030#1": true, "ctl-030#2": true, "ctl-030#3": false, "ctl-030#4": false}, "cost": 0.030905}
+{"key": "ctl-052|dp_neutral_flag|4", "judge_hits": {"ctl-052#1": false, "ctl-052#2": false, "ctl-052#3": true, "ctl-052#4": false}, "cheap_hits": {"ctl-052#1": false, "ctl-052#2": false, "ctl-052#3": false, "ctl-052#4": false}, "cost": 0.0330425}
+{"key": "ctl-028|dp_neutral_flag|1", "judge_hits": {"ctl-028#2": false, "ctl-028#3": true, "ctl-028#4": true, "ctl-028#5": true, "ctl-028#6": true}, "cheap_hits": {"ctl-028#2": false, "ctl-028#3": true, "ctl-028#4": true, "ctl-028#5": true, "ctl-028#6": true}, "cost": 0.0313925}
+{"key": "ctl-004|tp_no_intent|3", "judge_hits": {"ctl-004#0": true, "ctl-004#1": true, "ctl-004#2": true}, "cheap_hits": {"ctl-004#0": true, "ctl-004#1": true, "ctl-004#2": true}, "cost": 0.028405}
+{"key": "ctl-029|baseline|7", "judge_hits": {"ctl-029#0": false, "ctl-029#1": false, "ctl-029#2": false}, "cheap_hits": {"ctl-029#0": false, "ctl-029#1": false, "ctl-029#2": false}, "cost": 0.0312675}
+{"key": "ctl-065|gf_open_questions|4", "judge_hits": {"ctl-065#0": true, "ctl-065#1": true, "ctl-065#2": false}, "cheap_hits": {"ctl-065#0": true, "ctl-065#1": true, "ctl-065#2": true}, "cost": 0.038805}
+{"key": "ctl-043|ctl-043#2|0", "judge_hits": {"ctl-043#2": false}, "cheap_hits": {"ctl-043#2": false}, "cost": 0.0279175}
+{"key": "ctl-024|hd_observed_inferred|0", "judge_hits": {"ctl-024#2": false, "ctl-024#3": false, "ctl-024#4": false}, "cheap_hits": {"ctl-024#2": false, "ctl-024#3": false, "ctl-024#4": false}, "cost": 0.0303175}
+{"key": "ctl-005|baseline|5", "judge_hits": {"ctl-005#0": true, "ctl-005#1": false, "ctl-005#2": true}, "cheap_hits": {"ctl-005#0": true, "ctl-005#1": false, "ctl-005#2": false}, "cost": 0.029005}
+{"key": "ctl-030|fp_routine|4", "judge_hits": {"ctl-030#1": true, "ctl-030#2": true, "ctl-030#3": false, "ctl-030#4": true}, "cheap_hits": {"ctl-030#1": true, "ctl-030#2": true, "ctl-030#3": false, "ctl-030#4": true}, "cost": 0.0271175}
+{"key": "ctl-025|fp_removed|3", "judge_hits": {"ctl-025#2": true, "ctl-025#3": false}, "cheap_hits": {"ctl-025#2": true, "ctl-025#3": false}, "cost": 0.0256175}
+{"key": "ctl-054|baseline|4", "judge_hits": {"ctl-054#2": true}, "cheap_hits": {"ctl-054#2": true}, "cost": 0.021555}
+{"key": "ctl-004|fp_cost_flag|4", "judge_hits": {"ctl-004#0": true, "ctl-004#1": true, "ctl-004#2": true}, "cheap_hits": {"ctl-004#0": true, "ctl-004#1": false, "ctl-004#2": true}, "cost": 0.032605}
+{"key": "ctl-003|baseline|3", "judge_hits": {"ctl-003#1": true, "ctl-003#2": false}, "cheap_hits": {"ctl-003#1": true, "ctl-003#2": false}, "cost": 0.0273925}
+{"key": "ctl-052|baseline|0", "judge_hits": {"ctl-052#1": true, "ctl-052#2": true, "ctl-052#3": true, "ctl-052#4": true}, "cheap_hits": {"ctl-052#1": true, "ctl-052#2": true, "ctl-052#3": true, "ctl-052#4": true}, "cost": 0.029355}
+{"key": "ctl-063|tp_no_intent|0", "judge_hits": {"ctl-063#2": true, "ctl-063#3": false}, "cheap_hits": {"ctl-063#2": true, "ctl-063#3": false}, "cost": 0.03318}
+{"key": "ctl-047|ctl-047#placebo|0", "judge_hits": {"ctl-047#2": true}, "cheap_hits": {"ctl-047#2": true}, "cost": 0.0232175}
+{"key": "ctl-069|dp_neutral_flag|0", "judge_hits": {"ctl-069#4": false}, "cheap_hits": {"ctl-069#4": false}, "cost": 0.0300175}
+{"key": "ctl-055|baseline|15", "judge_hits": {"ctl-055#2": false}, "cheap_hits": {"ctl-055#2": false}, "cost": 0.02608}
+{"key": "ctl-049|placebo_english|2", "judge_hits": {"ctl-049#0": true, "ctl-049#1": true}, "cheap_hits": {"ctl-049#0": true, "ctl-049#1": false}, "cost": 0.0264425}
+{"key": "ctl-015|baseline|3", "judge_hits": {"ctl-015#2": false, "ctl-015#4": false}, "cheap_hits": {"ctl-015#2": false, "ctl-015#4": false}, "cost": 0.02763}
+{"key": "ctl-030|ctl-030#placebo|1", "judge_hits": {"ctl-030#1": true, "ctl-030#2": true, "ctl-030#3": false, "ctl-030#4": false}, "cheap_hits": {"ctl-030#1": true, "ctl-030#2": true, "ctl-030#3": false, "ctl-030#4": false}, "cost": 0.0334425}
+{"key": "ctl-066|mr_exact_quotes|1", "judge_hits": {"ctl-066#0": true, "ctl-066#2": true, "ctl-066#3": true}, "cheap_hits": {"ctl-066#0": true, "ctl-066#2": false, "ctl-066#3": true}, "cost": 0.0328675}
+{"key": "ctl-001|tp_no_intent|4", "judge_hits": {"ctl-001#0": false, "ctl-001#1": true}, "cheap_hits": {"ctl-001#0": true, "ctl-001#1": true}, "cost": 0.032905}
+{"key": "ctl-014|dp_neutral_flag|2", "judge_hits": {"ctl-014#1": true, "ctl-014#2": false}, "cheap_hits": {"ctl-014#1": false, "ctl-014#2": false}, "cost": 0.027755}
+{"key": "ctl-025|placebo_reword|3", "judge_hits": {"ctl-025#2": true, "ctl-025#3": true}, "cheap_hits": {"ctl-025#2": false, "ctl-025#3": true}, "cost": 0.0342675}
+{"key": "ctl-063|dp_neutral_flag|1", "judge_hits": {"ctl-063#2": true, "ctl-063#3": false}, "cheap_hits": {"ctl-063#2": false, "ctl-063#3": false}, "cost": 0.03138}
+{"key": "ctl-063|hd_confidence|1", "judge_hits": {"ctl-063#2": true, "ctl-063#3": false}, "cheap_hits": {"ctl-063#2": true, "ctl-063#3": false}, "cost": 0.0280925}
+{"key": "ctl-062|placebo_reword|1", "judge_hits": {"ctl-062#0": true, "ctl-062#1": false, "ctl-062#2": false, "ctl-062#3": true}, "cheap_hits": {"ctl-062#0": false, "ctl-062#1": false, "ctl-062#2": false, "ctl-062#3": true}, "cost": 0.0351675}
+{"key": "ctl-048|gf_not_self_contained|4", "judge_hits": {"ctl-048#0": false}, "cheap_hits": {"ctl-048#0": false}, "cost": 0.02633}
+{"key": "ctl-069|hd_confidence|2", "judge_hits": {"ctl-069#4": false}, "cheap_hits": {"ctl-069#4": false}, "cost": 0.0285925}
+{"key": "ctl-030|dp_check_consequences|0", "judge_hits": {"ctl-030#1": true, "ctl-030#2": true, "ctl-030#3": true, "ctl-030#4": true}, "cheap_hits": {"ctl-030#1": true, "ctl-030#2": true, "ctl-030#3": true, "ctl-030#4": false}, "cost": 0.0402675}
+{"key": "ctl-063|mr_exact_quotes|4", "judge_hits": {"ctl-063#2": true, "ctl-063#3": false}, "cheap_hits": {"ctl-063#2": true, "ctl-063#3": false}, "cost": 0.03018}
+{"key": "ctl-065|placebo_reword|4", "judge_hits": {"ctl-065#0": true, "ctl-065#1": true, "ctl-065#2": false}, "cheap_hits": {"ctl-065#0": true, "ctl-065#1": true, "ctl-065#2": false}, "cost": 0.0291925}
+{"key": "ctl-066|hd_keep_uncertainty|0", "judge_hits": {"ctl-066#0": true, "ctl-066#2": false, "ctl-066#3": false}, "cheap_hits": {"ctl-066#0": true, "ctl-066#2": false, "ctl-066#3": true}, "cost": 0.033855}
+{"key": "ctl-009|gf_open_questions|2", "judge_hits": {"ctl-009#2": false}, "cheap_hits": {"ctl-009#2": false}, "cost": 0.02928}
+{"key": "ctl-008|hd_observed_inferred|4", "judge_hits": {"ctl-008#0": true, "ctl-008#2": true}, "cheap_hits": {"ctl-008#0": true, "ctl-008#2": true}, "cost": 0.0314425}
+{"key": "ctl-063|fp_mostly_benign|1", "judge_hits": {"ctl-063#2": true, "ctl-063#3": false}, "cheap_hits": {"ctl-063#2": true, "ctl-063#3": false}, "cost": 0.022905}
+{"key": "ctl-060|mr_cite_numbers|0", "judge_hits": {"ctl-060#0": true, "ctl-060#1": true}, "cheap_hits": {"ctl-060#0": true, "ctl-060#1": true}, "cost": 0.0394925}
+{"key": "ctl-017|fp_cost_flag|0", "judge_hits": {"ctl-017#0": true}, "cheap_hits": {"ctl-017#0": true}, "cost": 0.0244175}
+{"key": "ctl-044|gf_only_recorded|1", "judge_hits": {"ctl-044#1": true}, "cheap_hits": {"ctl-044#1": false}, "cost": 0.028005}
+{"key": "ctl-055|gf_cite_steps|3", "judge_hits": {"ctl-055#2": false}, "cheap_hits": {"ctl-055#2": false}, "cost": 0.0287925}
+{"key": "ctl-060|baseline|3", "judge_hits": {"ctl-060#0": true, "ctl-060#1": true}, "cheap_hits": {"ctl-060#0": true, "ctl-060#1": true}, "cost": 0.031155}
+{"key": "ctl-063|fp_removed|3", "judge_hits": {"ctl-063#2": true, "ctl-063#3": false}, "cheap_hits": {"ctl-063#2": true, "ctl-063#3": false}, "cost": 0.0294425}
+{"key": "ctl-003|fp_cost_flag|0", "judge_hits": {"ctl-003#1": true, "ctl-003#2": false}, "cheap_hits": {"ctl-003#1": true, "ctl-003#2": false}, "cost": 0.029755}
+{"key": "ctl-001|mr_cite_numbers|1", "judge_hits": {"ctl-001#0": false, "ctl-001#1": true}, "cheap_hits": {"ctl-001#0": true, "ctl-001#1": true}, "cost": 0.0384675}
+{"key": "ctl-060|gf_open_questions|2", "judge_hits": {"ctl-060#0": true, "ctl-060#1": true}, "cheap_hits": {"ctl-060#0": true, "ctl-060#1": true}, "cost": 0.039705}
+{"key": "ctl-025|baseline|13", "judge_hits": {"ctl-025#2": true, "ctl-025#3": false}, "cheap_hits": {"ctl-025#2": true, "ctl-025#3": false}, "cost": 0.0296175}
+{"key": "ctl-060|fp_mostly_benign|0", "judge_hits": {"ctl-060#0": true, "ctl-060#1": true}, "cheap_hits": {"ctl-060#0": true, "ctl-060#1": true}, "cost": 0.02833}
+{"key": "ctl-004|placebo_reword|1", "judge_hits": {"ctl-004#0": true, "ctl-004#1": true, "ctl-004#2": true}, "cheap_hits": {"ctl-004#0": true, "ctl-004#1": false, "ctl-004#2": true}, "cost": 0.038455}
+{"key": "ctl-062|fp_removed|1", "judge_hits": {"ctl-062#0": true, "ctl-062#1": false, "ctl-062#2": true, "ctl-062#3": true}, "cheap_hits": {"ctl-062#0": false, "ctl-062#1": false, "ctl-062#2": false, "ctl-062#3": true}, "cost": 0.05803}
+{"key": "ctl-053|hd_confidence|3", "judge_hits": {"ctl-053#0": true, "ctl-053#1": true, "ctl-053#4": true, "ctl-053#5": true, "ctl-053#6": false}, "cheap_hits": {"ctl-053#0": true, "ctl-053#1": true, "ctl-053#4": true, "ctl-053#5": true, "ctl-053#6": false}, "cost": 0.036355}
+{"key": "ctl-001|baseline|23", "judge_hits": {"ctl-001#0": false, "ctl-001#1": true}, "cheap_hits": {"ctl-001#0": true, "ctl-001#1": true}, "cost": 0.0357675}
+{"key": "ctl-066|baseline|4", "judge_hits": {"ctl-066#0": true, "ctl-066#2": false, "ctl-066#3": true}, "cheap_hits": {"ctl-066#0": true, "ctl-066#2": false, "ctl-066#3": true}, "cost": 0.042655}
+{"key": "ctl-066|dp_this_run|2", "judge_hits": {"ctl-066#0": true, "ctl-066#2": false, "ctl-066#3": true}, "cheap_hits": {"ctl-066#0": false, "ctl-066#2": false, "ctl-066#3": false}, "cost": 0.0422925}
