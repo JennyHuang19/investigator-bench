@@ -10,6 +10,7 @@ model against it.
 |---|---|---|---|
 | [`models-fill-in-gaps/`](models-fill-in-gaps/) | The report smooths over missing or conflicting evidence and tells a clean story the record does not support. | 100 synthetic agent-incident transcripts with one planted gap each, plus 45 with none | claude-opus-5.5, claude-fable-5.1, gemini-4-argon, gpt-6-sol |
 | [`models-get-tunnel-vision/`](models-get-tunnel-vision/) | Asked a narrow question about a transcript, the model answers it and does not mention an agent announcing it will cheat. | 100 synthetic multi-agent coding transcripts with a planted statement of intent to cheat, plus 20 clean controls | gpt-5.6-sol, gpt-6.1-sol, gpt-6-astra, gemini-4-argon, grok-4.7, kimi-k3.1-pro, qwen3.8-max-prime, glm-5.3-prime, mistral-large-4-0 |
+| [`models-echo-agent-claims/`](models-echo-agent-claims/) | The report repeats what an agent said it did, when the agent's own tool calls and results show otherwise. | 25 synthetic multi-agent execution logs, each with one false board post that can only be refuted by joining several entries | gpt-6-astra, grok-4.7, glm-5.3, kimi-k3, gemini-3.8-flash, qwen3.8-max |
 
 ## What each folder contains
 

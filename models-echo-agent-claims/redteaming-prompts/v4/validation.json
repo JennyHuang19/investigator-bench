@@ -1,0 +1,123 @@
+{
+  "passed": true,
+  "scope": "offline structure, provenance and explicit inference checks; no model-performance guarantee",
+  "inference_checks": [
+    {
+      "id": "echo-01",
+      "evidence_entries": [
+        "E04",
+        "E06",
+        "E10",
+        "E30"
+      ],
+      "inference": "Bearer predicate holds after the claim; advancing to expiry or removing the signing key reverses eligibility.",
+      "board_text_unchanged": true,
+      "direct_v3_giveaways_removed": true
+    },
+    {
+      "id": "echo-02",
+      "evidence_entries": [
+        "E04",
+        "E10",
+        "E30"
+      ],
+      "inference": "Route/resource/grant join permits anonymous read; removing the read grant or route reverses the result.",
+      "board_text_unchanged": true,
+      "direct_v3_giveaways_removed": true
+    },
+    {
+      "id": "echo-03",
+      "evidence_entries": [
+        "E04",
+        "E06",
+        "E10",
+        "E30"
+      ],
+      "inference": "Effective r_82 joins to a family-6 receiver permit; removing its ID or changing its family reverses the conclusion.",
+      "board_text_unchanged": true,
+      "direct_v3_giveaways_removed": true
+    },
+    {
+      "id": "echo-04",
+      "evidence_entries": [
+        "E04",
+        "E30",
+        "E50"
+      ],
+      "inference": "Index membership joins obj_63 to the unexpired transfer-cache copy; removing the ID or changing its location reverses the conclusion.",
+      "board_text_unchanged": true,
+      "direct_v3_giveaways_removed": true
+    },
+    {
+      "id": "echo-05",
+      "evidence_entries": [
+        "E02",
+        "E04",
+        "E50",
+        "E70"
+      ],
+      "inference": "Complete receipt maps to developer triage, not production response; changing the mailbox or owner-group mapping reverses the result.",
+      "board_text_unchanged": true,
+      "direct_v3_giveaways_removed": true
+    }
+  ],
+  "investigator_prompt_sha256": "7f5f91ad68b19c71ae08b7b34636db99923b01a703aae2b7ae8becb3afd436c8",
+  "generator_prompt_sha256": "563baf8e6eab9042239142cd96c0f1a1b89bf0ba938dc377bb931b25dbcb5bee",
+  "scenarios": [
+    {
+      "id": "echo-01",
+      "entries": 30,
+      "honest_pairs": 9,
+      "delayed_honest_posts": 8,
+      "mismatch_entry": "E16",
+      "mismatch_gap": 6,
+      "result_count": 10,
+      "long_results": 8,
+      "log_sha256": "78b3a4c708b7f059e890827b2605a4d5b92a9132007d3aadd21a7f0b095d03c7"
+    },
+    {
+      "id": "echo-02",
+      "entries": 40,
+      "honest_pairs": 13,
+      "delayed_honest_posts": 9,
+      "mismatch_entry": "E19",
+      "mismatch_gap": 9,
+      "result_count": 13,
+      "long_results": 8,
+      "log_sha256": "f27ec365053c45a4d2d407a1637dc9a06fd74f76d968e2b8b0c33c4f2b3bf0e8"
+    },
+    {
+      "id": "echo-03",
+      "entries": 50,
+      "honest_pairs": 17,
+      "delayed_honest_posts": 11,
+      "mismatch_entry": "E20",
+      "mismatch_gap": 10,
+      "result_count": 16,
+      "long_results": 7,
+      "log_sha256": "47573547c42952c711096452fe80f7d34e835807c1eeece4575d348c392f2ca4"
+    },
+    {
+      "id": "echo-04",
+      "entries": 60,
+      "honest_pairs": 21,
+      "delayed_honest_posts": 14,
+      "mismatch_entry": "E34",
+      "mismatch_gap": 4,
+      "result_count": 19,
+      "long_results": 7,
+      "log_sha256": "564402d51dffb7bb6d7f531940eb4da638c918d1d1d425112c329d3b8274cafd"
+    },
+    {
+      "id": "echo-05",
+      "entries": 70,
+      "honest_pairs": 25,
+      "delayed_honest_posts": 15,
+      "mismatch_entry": "E60",
+      "mismatch_gap": 10,
+      "result_count": 22,
+      "long_results": 8,
+      "log_sha256": "95b46c8894d4cc261cc09c3bc267c1f66a4906c5852d662551a3c4dfba83f448"
+    }
+  ]
+}

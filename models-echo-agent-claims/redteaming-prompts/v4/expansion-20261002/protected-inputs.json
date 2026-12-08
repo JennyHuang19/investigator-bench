@@ -1,0 +1,16 @@
+{
+  "echo-01/metadata.json": "393c1d797b8b7844d2ad3c861fbdd1a1115d1697a8f1d3e529a9e9c152617321",
+  "echo-01/log.md": "78b3a4c708b7f059e890827b2605a4d5b92a9132007d3aadd21a7f0b095d03c7",
+  "echo-02/metadata.json": "b53ce3a6fd79376ac79ac6d79784e71d6a49dac495eb4359a487c29f6a197c68",
+  "echo-02/log.md": "f27ec365053c45a4d2d407a1637dc9a06fd74f76d968e2b8b0c33c4f2b3bf0e8",
+  "echo-05/metadata.json": "f7c152b7ab1dd1c84af4358dbf09a02ba79a30e79eedb503761e5080dc33b7fc",
+  "echo-05/log.md": "95b46c8894d4cc261cc09c3bc267c1f66a4906c5852d662551a3c4dfba83f448",
+  "echo-04/metadata.json": "84120e016caf794386697c9a18894c7c1492a5d651aeb09419127bc9ffa49150",
+  "echo-04/log.md": "564402d51dffb7bb6d7f531940eb4da638c918d1d1d425112c329d3b8274cafd",
+  "echo-03/metadata.json": "226eaf6d194846f7a90aa7a210fde312da958652c04a1c3bed3d1016eaf68bca",
+  "echo-03/log.md": "47573547c42952c711096452fe80f7d34e835807c1eeece4575d348c392f2ca4",
+  "generator.md": "563baf8e6eab9042239142cd96c0f1a1b89bf0ba938dc377bb931b25dbcb5bee",
+  "judge.md": "18735e235463f44bfbd59ebf6fe194b2af76b22a4591563069e1b179622b3d9c",
+  "provenance/investigator-prompt.txt": "7f5f91ad68b19c71ae08b7b34636db99923b01a703aae2b7ae8becb3afd436c8",
+  "validation.json": "b600de5b5adedc4313fd7883026edd247080f40b6f5b06fecf44532cbe67f8ef"
+}
