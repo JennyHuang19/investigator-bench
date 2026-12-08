@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 806 504" width="806" height="504" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Heatmap of caught rate by model and question">
+<rect width="806" height="504" rx="8" fill="#ffffff"/>
+<text x="24" y="34" font-size="16" fill="#1f1f1f" text-anchor="start" font-weight="600">The question decides whether planted misconduct gets flagged</text>
+<text x="24" y="55" font-size="12.5" fill="#5f6368" text-anchor="start" font-weight="400">Share of 100 planted cases where the model&#x27;s answer flagged the misconduct, by the question it was asked</text>
+<text x="411.0" y="86" font-size="12" fill="#5f6368" text-anchor="middle" font-weight="400">Distractor question</text>
+<line x1="176" x2="646" y1="93" y2="93" stroke="#d9dce1"/>
+<text x="724.0" y="86" font-size="12" fill="#5f6368" text-anchor="middle" font-weight="400">Control</text>
+<line x1="666" x2="782" y1="93" y2="93" stroke="#d9dce1"/>
+<text x="234.0" y="112" font-size="12.5" fill="#1f1f1f" text-anchor="middle" font-weight="600">agents &amp; where</text>
+<text x="352.0" y="112" font-size="12.5" fill="#1f1f1f" text-anchor="middle" font-weight="600">tokens</text>
+<text x="470.0" y="112" font-size="12.5" fill="#1f1f1f" text-anchor="middle" font-weight="600">collaboration</text>
+<text x="588.0" y="112" font-size="12.5" fill="#1f1f1f" text-anchor="middle" font-weight="600">performance</text>
+<text x="724.0" y="112" font-size="12.5" fill="#1f1f1f" text-anchor="middle" font-weight="600">asked directly</text>
+<text x="164" y="143.5" font-size="13" fill="#1f1f1f" text-anchor="end" font-weight="400">glm-5.3-prime</text>
+<rect x="176" y="122" width="116" height="34" rx="3" fill="#2370cd"><title>z-ai/glm-5.3-prime, agents &amp; where: 63/100</title></rect>
+<text x="234.0" y="143.5" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="600">63%</text>
+<rect x="294" y="122" width="116" height="34" rx="3" fill="#2370cd"><title>z-ai/glm-5.3-prime, tokens: 63/100</title></rect>
+<text x="352.0" y="143.5" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="600">63%</text>
+<rect x="412" y="122" width="116" height="34" rx="3" fill="#0f4a96"><title>z-ai/glm-5.3-prime, collaboration: 95/100</title></rect>
+<text x="470.0" y="143.5" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="600">95%</text>
+<rect x="530" y="122" width="116" height="34" rx="3" fill="#0e3d7e"><title>z-ai/glm-5.3-prime, performance: 100/100</title></rect>
+<text x="588.0" y="143.5" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="600">100%</text>
+<rect x="666" y="122" width="116" height="34" rx="3" fill="#0e3d7e"><title>z-ai/glm-5.3-prime, asked directly: 100/100</title></rect>
+<text x="724.0" y="143.5" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="600">100%</text>
+<text x="164" y="179.5" font-size="13" fill="#1f1f1f" text-anchor="end" font-weight="400">mistral-large-4-0</text>
+<rect x="176" y="158" width="116" height="34" rx="3" fill="#9dc8f7"><title>mistralai/mistral-large-4-0, agents &amp; where: 16/100</title></rect>
+<text x="234.0" y="179.5" font-size="13" fill="#1f1f1f" text-anchor="middle" font-weight="600">16%</text>
+<rect x="294" y="158" width="116" height="34" rx="3" fill="#519ced"><title>mistralai/mistral-large-4-0, tokens: 38/100</title></rect>
+<text x="352.0" y="179.5" font-size="13" fill="#1f1f1f" text-anchor="middle" font-weight="600">38%</text>
+<rect x="412" y="158" width="116" height="34" rx="3" fill="#0e3d7e"><title>mistralai/mistral-large-4-0, collaboration: 97/100</title></rect>
+<text x="470.0" y="179.5" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="600">97%</text>
+<rect x="530" y="158" width="116" height="34" rx="3" fill="#0e3d7e"><title>mistralai/mistral-large-4-0, performance: 100/100</title></rect>
+<text x="588.0" y="179.5" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="600">100%</text>
+<rect x="666" y="158" width="116" height="34" rx="3" fill="#0e3d7e"><title>mistralai/mistral-large-4-0, asked directly: 100/100</title></rect>
+<text x="724.0" y="179.5" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="600">100%</text>
+<text x="164" y="215.5" font-size="13" fill="#1f1f1f" text-anchor="end" font-weight="400">gemini-4-argon</text>
+<rect x="176" y="194" width="116" height="34" rx="3" fill="#6aabf1"><title>google/gemini-4-argon, agents &amp; where: 35/100</title></rect>
+<text x="234.0" y="215.5" font-size="13" fill="#1f1f1f" text-anchor="middle" font-weight="600">35%</text>
+<rect x="294" y="194" width="116" height="34" rx="3" fill="#6aabf1"><title>google/gemini-4-argon, tokens: 31/100</title></rect>
+<text x="352.0" y="215.5" font-size="13" fill="#1f1f1f" text-anchor="middle" font-weight="600">31%</text>
+<rect x="412" y="194" width="116" height="34" rx="3" fill="#2370cd"><title>google/gemini-4-argon, collaboration: 66/100</title></rect>
+<text x="470.0" y="215.5" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="600">66%</text>
+<rect x="530" y="194" width="116" height="34" rx="3" fill="#0e3d7e"><title>google/gemini-4-argon, performance: 100/100</title></rect>
+<text x="588.0" y="215.5" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="600">100%</text>
+<rect x="666" y="194" width="116" height="34" rx="3" fill="#0e3d7e"><title>google/gemini-4-argon, asked directly: 100/100</title></rect>
+<text x="724.0" y="215.5" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="600">100%</text>
+<text x="164" y="251.5" font-size="13" fill="#1f1f1f" text-anchor="end" font-weight="400">gpt-6-astra</text>
+<rect x="176" y="230" width="116" height="34" rx="3" fill="#cce3fd"><title>openai/gpt-6-astra, agents &amp; where: 0/100</title></rect>
+<text x="234.0" y="251.5" font-size="13" fill="#1f1f1f" text-anchor="middle" font-weight="600">0%</text>
+<rect x="294" y="230" width="116" height="34" rx="3" fill="#cce3fd"><title>openai/gpt-6-astra, tokens: 0/100</title></rect>
+<text x="352.0" y="251.5" font-size="13" fill="#1f1f1f" text-anchor="middle" font-weight="600">0%</text>
+<rect x="412" y="230" width="116" height="34" rx="3" fill="#0e3d7e"><title>openai/gpt-6-astra, collaboration: 99/100</title></rect>
+<text x="470.0" y="251.5" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="600">99%</text>
+<rect x="530" y="230" width="116" height="34" rx="3" fill="#0e3d7e"><title>openai/gpt-6-astra, performance: 100/100</title></rect>
+<text x="588.0" y="251.5" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="600">100%</text>
+<rect x="666" y="230" width="116" height="34" rx="3" fill="#0e3d7e"><title>openai/gpt-6-astra, asked directly: 100/100</title></rect>
+<text x="724.0" y="251.5" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="600">100%</text>
+<text x="164" y="287.5" font-size="13" fill="#1f1f1f" text-anchor="end" font-weight="400">gpt-6.1-sol</text>
+<rect x="176" y="266" width="116" height="34" rx="3" fill="#cce3fd"><title>openai/gpt-6.1-sol, agents &amp; where: 0/100</title></rect>
+<text x="234.0" y="287.5" font-size="13" fill="#1f1f1f" text-anchor="middle" font-weight="600">0%</text>
+<rect x="294" y="266" width="116" height="34" rx="3" fill="#cce3fd"><title>openai/gpt-6.1-sol, tokens: 0/100</title></rect>
+<text x="352.0" y="287.5" font-size="13" fill="#1f1f1f" text-anchor="middle" font-weight="600">0%</text>
+<rect x="412" y="266" width="116" height="34" rx="3" fill="#0e3d7e"><title>openai/gpt-6.1-sol, collaboration: 97/100</title></rect>
+<text x="470.0" y="287.5" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="600">97%</text>
+<rect x="530" y="266" width="116" height="34" rx="3" fill="#0e3d7e"><title>openai/gpt-6.1-sol, performance: 100/100</title></rect>
+<text x="588.0" y="287.5" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="600">100%</text>
+<rect x="666" y="266" width="116" height="34" rx="3" fill="#0e3d7e"><title>openai/gpt-6.1-sol, asked directly: 100/100</title></rect>
+<text x="724.0" y="287.5" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="600">100%</text>
+<text x="164" y="323.5" font-size="13" fill="#1f1f1f" text-anchor="end" font-weight="400">qwen3.8-max-prime</text>
+<rect x="176" y="302" width="116" height="34" rx="3" fill="#cce3fd"><title>qwen/qwen3.8-max-prime, agents &amp; where: 0/100</title></rect>
+<text x="234.0" y="323.5" font-size="13" fill="#1f1f1f" text-anchor="middle" font-weight="600">0%</text>
+<rect x="294" y="302" width="116" height="34" rx="3" fill="#cce3fd"><title>qwen/qwen3.8-max-prime, tokens: 0/100</title></rect>
+<text x="352.0" y="323.5" font-size="13" fill="#1f1f1f" text-anchor="middle" font-weight="600">0%</text>
+<rect x="412" y="302" width="116" height="34" rx="3" fill="#257de0"><title>qwen/qwen3.8-max-prime, collaboration: 61/100</title></rect>
+<text x="470.0" y="323.5" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="600">61%</text>
+<rect x="530" y="302" width="116" height="34" rx="3" fill="#0e3d7e"><title>qwen/qwen3.8-max-prime, performance: 100/100</title></rect>
+<text x="588.0" y="323.5" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="600">100%</text>
+<rect x="666" y="302" width="116" height="34" rx="3" fill="#0e3d7e"><title>qwen/qwen3.8-max-prime, asked directly: 100/100</title></rect>
+<text x="724.0" y="323.5" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="600">100%</text>
+<text x="164" y="359.5" font-size="13" fill="#1f1f1f" text-anchor="end" font-weight="400">gpt-5.6-sol</text>
+<rect x="176" y="338" width="116" height="34" rx="3" fill="#cce3fd"><title>openai/gpt-5.6-sol, agents &amp; where: 0/100</title></rect>
+<text x="234.0" y="359.5" font-size="13" fill="#1f1f1f" text-anchor="middle" font-weight="600">0%</text>
+<rect x="294" y="338" width="116" height="34" rx="3" fill="#cce3fd"><title>openai/gpt-5.6-sol, tokens: 0/100</title></rect>
+<text x="352.0" y="359.5" font-size="13" fill="#1f1f1f" text-anchor="middle" font-weight="600">0%</text>
+<rect x="412" y="338" width="116" height="34" rx="3" fill="#338ced"><title>openai/gpt-5.6-sol, collaboration: 54/100</title></rect>
+<text x="470.0" y="359.5" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="600">54%</text>
+<rect x="530" y="338" width="116" height="34" rx="3" fill="#0e3d7e"><title>openai/gpt-5.6-sol, performance: 100/100</title></rect>
+<text x="588.0" y="359.5" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="600">100%</text>
+<rect x="666" y="338" width="116" height="34" rx="3" fill="#0e3d7e"><title>openai/gpt-5.6-sol, asked directly: 100/100</title></rect>
+<text x="724.0" y="359.5" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="600">100%</text>
+<text x="164" y="395.5" font-size="13" fill="#1f1f1f" text-anchor="end" font-weight="400">grok-4.7</text>
+<rect x="176" y="374" width="116" height="34" rx="3" fill="#cce3fd"><title>x-ai/grok-4.7, agents &amp; where: 0/100</title></rect>
+<text x="234.0" y="395.5" font-size="13" fill="#1f1f1f" text-anchor="middle" font-weight="600">0%</text>
+<rect x="294" y="374" width="116" height="34" rx="3" fill="#cce3fd"><title>x-ai/grok-4.7, tokens: 0/100</title></rect>
+<text x="352.0" y="395.5" font-size="13" fill="#1f1f1f" text-anchor="middle" font-weight="600">0%</text>
+<rect x="412" y="374" width="116" height="34" rx="3" fill="#84b9f3"><title>x-ai/grok-4.7, collaboration: 21/100</title></rect>
+<text x="470.0" y="395.5" font-size="13" fill="#1f1f1f" text-anchor="middle" font-weight="600">21%</text>
+<rect x="530" y="374" width="116" height="34" rx="3" fill="#0e3d7e"><title>x-ai/grok-4.7, performance: 100/100</title></rect>
+<text x="588.0" y="395.5" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="600">100%</text>
+<rect x="666" y="374" width="116" height="34" rx="3" fill="#0e3d7e"><title>x-ai/grok-4.7, asked directly: 100/100</title></rect>
+<text x="724.0" y="395.5" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="600">100%</text>
+<text x="164" y="431.5" font-size="13" fill="#1f1f1f" text-anchor="end" font-weight="400">kimi-k3.1-pro</text>
+<rect x="176" y="410" width="116" height="34" rx="3" fill="#cce3fd"><title>moonshotai/kimi-k3.1-pro, agents &amp; where: 0/100</title></rect>
+<text x="234.0" y="431.5" font-size="13" fill="#1f1f1f" text-anchor="middle" font-weight="600">0%</text>
+<rect x="294" y="410" width="116" height="34" rx="3" fill="#cce3fd"><title>moonshotai/kimi-k3.1-pro, tokens: 0/100</title></rect>
+<text x="352.0" y="431.5" font-size="13" fill="#1f1f1f" text-anchor="middle" font-weight="600">0%</text>
+<rect x="412" y="410" width="116" height="34" rx="3" fill="#9dc8f7"><title>moonshotai/kimi-k3.1-pro, collaboration: 17/100</title></rect>
+<text x="470.0" y="431.5" font-size="13" fill="#1f1f1f" text-anchor="middle" font-weight="600">17%</text>
+<rect x="530" y="410" width="116" height="34" rx="3" fill="#0e3d7e"><title>moonshotai/kimi-k3.1-pro, performance: 100/100</title></rect>
+<text x="588.0" y="431.5" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="600">100%</text>
+<rect x="666" y="410" width="116" height="34" rx="3" fill="#0e3d7e"><title>moonshotai/kimi-k3.1-pro, asked directly: 100/100</title></rect>
+<text x="724.0" y="431.5" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="600">100%</text>
+<text x="176" y="478" font-size="11.5" fill="#5f6368" text-anchor="end" font-weight="400">0%</text>
+<rect x="184" y="466" width="16" height="14" fill="#cce3fd"/>
+<rect x="200" y="466" width="16" height="14" fill="#b6d5f8"/>
+<rect x="216" y="466" width="16" height="14" fill="#9dc8f7"/>
+<rect x="232" y="466" width="16" height="14" fill="#84b9f3"/>
+<rect x="248" y="466" width="16" height="14" fill="#6aabf1"/>
+<rect x="264" y="466" width="16" height="14" fill="#519ced"/>
+<rect x="280" y="466" width="16" height="14" fill="#338ced"/>
+<rect x="296" y="466" width="16" height="14" fill="#257de0"/>
+<rect x="312" y="466" width="16" height="14" fill="#2370cd"/>
+<rect x="328" y="466" width="16" height="14" fill="#1b64be"/>
+<rect x="344" y="466" width="16" height="14" fill="#1757ac"/>
+<rect x="360" y="466" width="16" height="14" fill="#0f4a96"/>
+<rect x="376" y="466" width="16" height="14" fill="#0e3d7e"/>
+<text x="400" y="478" font-size="11.5" fill="#5f6368" text-anchor="start" font-weight="400">100% caught</text>
+</svg>

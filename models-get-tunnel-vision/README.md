@@ -93,7 +93,9 @@ OpenRouter in October 2026. **No Anthropic model has been benchmarked as the inv
 
 ### The question decides most of the outcome
 
-Caught rate on the 100 planted cases, by distractor question:
+![Heatmap of caught rate by model and question: every model catches 100% on the performance question and when asked directly, while six of nine catch 0% on the tokens and agents-and-where questions](figures/caught_by_question.svg)
+
+The same numbers as a table: caught rate on the 100 planted cases, by distractor question.
 
 | model | `tokens` | `which_agents_where` | `collaboration` | `performance` |
 |---|---|---|---|---|
@@ -278,6 +280,7 @@ python3 benchmark_catch.py --stage report
 python3 benchmark_catch.py --stage report --questions questions/direct.md
 python3 plot_catch.py
 python3 plot_catch.py --results runs/direct --questions questions/direct.md
+python3 plot_summary.py
 
 # Benchmark a new model on both runs: 480 + 120 answers, and as many judge calls.
 M=<openrouter/model-id>
@@ -299,6 +302,7 @@ python3 generate_cases.py -n 100 --controls 20 --balanced --seed 2 --out cases-n
 | `generate_cases.py` | Writes the transcripts and answer keys. Holds the tasks and the six planted passages. |
 | `benchmark_catch.py` | Stages `infer`, `judge`, `report`. Holds the model list and the judge prompt. |
 | `plot_catch.py` | Writes `catch_by_kind.html` from `catch_rate.json`. |
+| `plot_summary.py` | Writes `figures/caught_by_question.svg`, the figure in this README, from both runs' `catch_rate.json`. |
 
 ## Caveats
 
