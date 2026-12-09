@@ -1,4 +1,4 @@
-# investigation-bench: rethinking evaluations for slop-vestigators + a tool-kit for investigations
+# investigation-bench: targeting the failure modes of language models as investigators
 
 ## Motivation
 
