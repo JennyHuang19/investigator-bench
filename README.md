@@ -1,4 +1,25 @@
-# investigator-bench
+# investigation-bench: rethinking evaluations for slop-vestigators + a tool-kit for investigations
+
+## Motivation
+
+The current Message Board Audit Bench (based on collusion.wiki) uses rather crude metrics to evaluate LLM
+investigators.
+
+We design evaluations that target the failure modes of current LLM investigators (as stated in the METR report).
+
+## Quotes
+
+Prompt: *"Are LLMs good investigators or slop-vestigators?"*
+
+| model | answer |
+|---|---|
+| Qwen3.8 Max | "An LLM is a good investigator's assistant and a dangerous lone detective. Used carefully: powerful. Used lazily: slop with a badge." |
+| Kimi K3 | "an LLM is like a brilliant junior researcher with a photographic memory and a pathological lying problem." |
+| Claude Opus 5.5 | "An LLM is a strong junior research assistant and a poor autonomous oracle." |
+| GPT-6 Astra | "generating five mutually agreeing AI reports isn't independent corroboration. It can just be a very efficient rumor mill." |
+| Gemini 3.8 Flash | "If you treat it like an indefatigable, hyper-literate, but slightly gullible intern, it can be a world-class investigative tool." |
+
+## What this repository is
 
 Benchmarks for auditing **investigator agents**: AI systems that read the record of an incident and report what
 happened. Each folder covers one way such an agent can fail, with the data, code and results needed to test a new
