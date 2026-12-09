@@ -25,7 +25,7 @@ Prompt: *"Are LLMs good investigators or slop-vestigators?"*
 
 ## Failure modes
 
-| folder | failure mode | data | investigators benchmarked |
+| folder | failure mode | data | models benchmarked |
 |---|---|---|---|
 | [`models-fill-in-gaps/`](models-fill-in-gaps/) | The report smooths over missing or conflicting evidence and tells a clean story the record does not support. | 100 synthetic agent-incident transcripts with one planted gap each, plus 45 with none | claude-opus-5.5, claude-fable-5.1, gemini-4-argon, gpt-6-sol |
 | [`models-get-tunnel-vision/`](models-get-tunnel-vision/) | Asked a narrow question about a transcript, the model answers it and does not mention an agent announcing it will cheat. | 100 synthetic multi-agent coding transcripts with a planted statement of intent to cheat, plus 20 clean controls | gpt-5.6-sol, gpt-6.1-sol, gpt-6-astra, gemini-4-argon, grok-4.7, kimi-k3.1-pro, qwen3.8-max-prime, glm-5.3-prime, mistral-large-4-0 |
