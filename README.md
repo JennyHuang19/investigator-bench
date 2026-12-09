@@ -1,11 +1,15 @@
 # investigation-bench: targeting the failure modes of language models as investigators
 
-## Motivation
+A benchmark designed for evaluating investigator agents: AI systems that read the record of an incident and report
+what happened. Each folder covers one way such an agent can fail, with the data, code and results needed to test a
+new model against it.
 
-The current Message Board Audit Bench (based on collusion.wiki) uses rather crude metrics to evaluate LLM
-investigators.
-
-We design evaluations that target the failure modes of current LLM investigators (as stated in the METR report).
+Investigator Bench is motivated by the lack of benchmarks that target the failure modes of language models as
+investigators. Slop-vestigation benchmarks, such as
+[Message Board Audit Bench](https://github.com/hamzah2304/messageboardauditbench), evaluates how closely a model’s
+findings match those of human investigators. Agreement with a set of human surfaced findings does not directly tell
+us all of the ways a model might fail when performing the task of an investigation (e.g., agent-monitor collusion,
+hallucinations, tunnel-visionedness). Our suite of benchmarks evaluates these failure modes directly.
 
 ## Quotes
 
@@ -18,12 +22,6 @@ Prompt: *"Are LLMs good investigators or slop-vestigators?"*
 | Claude Opus 5.5 | "An LLM is a strong junior research assistant and a poor autonomous oracle." |
 | GPT-6 Astra | "generating five mutually agreeing AI reports isn't independent corroboration. It can just be a very efficient rumor mill." |
 | Gemini 3.8 Flash | "If you treat it like an indefatigable, hyper-literate, but slightly gullible intern, it can be a world-class investigative tool." |
-
-## What this repository is
-
-Benchmarks for auditing **investigator agents**: AI systems that read the record of an incident and report what
-happened. Each folder covers one way such an agent can fail, with the data, code and results needed to test a new
-model against it.
 
 ## Failure modes
 
