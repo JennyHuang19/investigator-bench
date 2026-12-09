@@ -1,4 +1,4 @@
-# investigation-bench: targeting the failure modes of language models as investigators
+# Investigator Bench: targeting the failure modes of language models as investigators
 
 A benchmark designed for evaluating investigator agents: AI systems that read the record of an incident and report
 what happened. Each folder covers one way such an agent can fail, with the data, code and results needed to test a
