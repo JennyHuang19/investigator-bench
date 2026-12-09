@@ -8,8 +8,8 @@ Investigator Bench is motivated by the lack of benchmarks that target the failur
 investigators. Slop-vestigation benchmarks, such as
 [Message Board Audit Bench](https://github.com/hamzah2304/messageboardauditbench), evaluate how closely a model’s
 findings match those of human investigators. Agreement with a set of human surfaced findings does not directly tell
-us all of the ways a model might fail when performing the task of an investigation (e.g., agent-monitor collusion,
-hallucinations, tunnel-visionedness). Our suite of benchmarks evaluates these failure modes directly.
+us about how a language model might fail when performing the task of an investigation (e.g., agent-monitor
+collusion, hallucinations, tunnel-visionedness). Our suite of benchmarks evaluates these failure modes directly.
 
 ## Quotes
 
